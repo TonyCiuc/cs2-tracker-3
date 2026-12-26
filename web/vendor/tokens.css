@@ -1,0 +1,130 @@
+/* tokens.css -- the app's colours, type, shape and motion, in one place.
+   Loaded first by both front ends: the tracker page (ui-new.html) and the
+   framed Portfolio app (portfolio/web/index.html, ?embed=new), so every part
+   of the app paints from the same values. palettes.css swaps the colours for
+   a viewer's chosen scheme; kit.css points the Portfolio's own token names at
+   these. Moved here from app.css section 1 (UI redesign 2, step 1). */
+
+@font-face {
+  font-family: "Inter";
+  src: url("/vendor/inter-var-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─────────────────────────────────────────────────────────────── 1 TOKENS ── */
+:root {
+  color-scheme: dark;
+
+  /* surfaces — each step a touch lighter; depth comes from these, not borders */
+  --s0: #101117;          /* page canvas */
+  --s1: #16171e;          /* sidebar, top bar */
+  --s2: #1c1e27;          /* cards */
+  --s3: #242632;          /* raised: inputs, chips, rows on hover */
+  --s4: #2d303e;          /* hover on raised */
+  --line: #262936;
+  --line2: #343849;
+  --glass: rgba(22, 23, 30, .82);
+
+  /* text */
+  --t0: #eef0f5;          /* headings, key numbers */
+  --t1: #c5c9d5;          /* body */
+  --t2: #959aaa;          /* secondary */
+  --t3: #8b8f9f;          /* hints: still 4.5:1 on every surface (step 6) */
+
+  /* the CS2 accent */
+  --acc: #e9a13b;
+  --acc-2: #f5b95e;
+  --acc-ink: #1d1304;     /* text on a filled accent */
+  --acc-soft: rgba(233, 161, 59, .13);
+  --acc-line: rgba(233, 161, 59, .40);
+
+  /* meaning */
+  --up: #3fd08f;    --up-soft: rgba(63, 208, 143, .14);
+  --down: #f26b6b;  --down-soft: rgba(242, 107, 107, .14);
+  --warn: #f3c24f;  --warn-soft: rgba(243, 194, 79, .14);
+  --info: #62a4ff;  --info-soft: rgba(98, 164, 255, .14);
+  --violet: #a98cfb; --violet-soft: rgba(169, 140, 251, .15);
+  /* Smart (21 Nov 2026): its button and shelf headings, vibrant on purpose (owner) */
+  --smart-a: #ff4fb0; --smart-b: #7c5cff; --smart-ink: #ffffff;
+  /* Pattern Archive tiers (Snipes): each colour with its own text colour, 4.5:1 or more */
+  --tier1: #b91c1c; --tier1-ink: #ffffff;  --tier2: #f87171; --tier2-ink: #2a0505;
+  --tier3: #fdba74; --tier3-ink: #2a1303;  --tierx: #9ca3af; --tierx-ink: #111318;
+  --teal: #2fd3be;
+
+  /* CS2 rarity — the game's own colours */
+  --r-consumer:   #b0c3d9;
+  --r-industrial: #5e98d9;
+  --r-milspec:    #4b69ff;
+  --r-restricted: #8847ff;
+  --r-classified: #d32ce6;
+  --r-covert:     #eb4b4b;
+  --r-gold:       #e4ae39;   /* knives, gloves (★), contraband */
+  --r-stattrak:   #cf6a32;
+  --r-souvenir:   #ffd700;
+
+  /* shape */
+  --rad-xs: 6px;
+  --rad-sm: 9px;
+  --rad: 14px;
+  --rad-lg: 18px;
+  --pill: 999px;
+
+  /* elevation */
+  --sh-1: inset 0 1px 0 rgba(255,255,255,.035), 0 1px 2px rgba(0,0,0,.28);
+  --sh-2: inset 0 1px 0 rgba(255,255,255,.045), 0 10px 28px rgba(0,0,0,.30);
+  --sh-3: 0 22px 60px rgba(0,0,0,.55), 0 2px 8px rgba(0,0,0,.35);
+  --ring: 0 0 0 3px rgba(233,161,59,.28);
+
+  /* type & motion */
+  --font: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-display: ui-rounded, "SF Pro Rounded", "Nunito", "Arial Rounded MT Bold", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --dur: .16s;
+  --ease: cubic-bezier(.2, .75, .25, 1);
+
+  /* layout */
+  --side-w: 238px;
+  --side-w-min: 66px;
+  --top-h: 60px;
+  --gutter: clamp(14px, 2.2vw, 30px);
+
+  /* a wear bar's empty part */
+  --wear-dead: #383b49;
+
+  /* Home's moves ticker (30 Oct 2026, owner: "the alert needs to be yellow", rises in green, falls in red):
+     the same yellow in every scheme and theme, like a news alert; text 5.8:1 or more on it */
+  --tk-bg: #ffd60a;
+  --tk-ink: #1a1400;
+  --tk-dim: #4d3f00;
+  --tk-up: #005c26;
+  --tk-down: #9e0b10;
+  --tk-line: rgba(26, 20, 0, .22);
+}
+
+/* :root[...] so it outranks the framed Portfolio's own "computer is in light mode"
+   block (portfolio/web/css/app.css), which would otherwise keep its old greens and reds */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --s0: #f2f3f7;  --s1: #fafbfc;  --s2: #ffffff;  --s3: #f0f1f5;  --s4: #e6e8ee;
+  --line: #e1e3ea;  --line2: #cfd3dd;  --glass: rgba(250, 251, 252, .85);
+  --t0: #131620;  --t1: #373c4c;  --t2: #5d6273;  --t3: #656b80;
+  --acc: #8a570d;  --acc-2: #774a0b;  --acc-ink: #ffffff;   /* step 6: 4.5:1 on its own tint too; hover darker */
+  --acc-soft: rgba(196, 124, 20, .11);  --acc-line: rgba(196, 124, 20, .38);
+  --up: #0c7a4d;  --up-soft: rgba(15, 155, 98, .11);
+  --down: #cb2f38; --down-soft: rgba(210, 60, 69, .10);
+  --warn: #8b6208; --warn-soft: rgba(168, 118, 10, .12);
+  --info: #2567c8; --info-soft: rgba(47, 115, 216, .10);
+  --violet: #6d4bd8; --violet-soft: rgba(109, 75, 216, .10);
+  --smart-a: #d6177e; --smart-b: #5a37e6; --smart-ink: #ffffff;
+  /* Pattern Archive tiers (Snipes): each colour with its own text colour, 4.5:1 or more */
+  --tier1: #b91c1c; --tier1-ink: #ffffff;  --tier2: #f87171; --tier2-ink: #2a0505;
+  --tier3: #fdba74; --tier3-ink: #2a1303;  --tierx: #9ca3af; --tierx-ink: #111318;
+  --teal: #0a6d62;
+  --sh-1: 0 1px 2px rgba(20, 24, 40, .06), 0 0 0 1px rgba(20, 24, 40, .02);
+  --sh-2: 0 8px 24px rgba(20, 24, 40, .08), 0 1px 3px rgba(20, 24, 40, .06);
+  --sh-3: 0 24px 60px rgba(20, 24, 40, .18), 0 2px 8px rgba(20, 24, 40, .08);
+  --ring: 0 0 0 3px rgba(196,124,20,.22);
+  --wear-dead: #d8dbe3;
+}

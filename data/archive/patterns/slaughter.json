@@ -1,0 +1,1565 @@
+{
+  "finish_family": "slaughter",
+  "finish": "Slaughter",
+  "pattern_basis": "paint_seed",
+  "seed_url_template": "https://csfloat.com/search?category=1&type=buy_now&def_index={def_index}&paint_index={paint_index}&paint_seed={seed}",
+  "description": "Slaughter motifs by paint seed, per knife. 10 of 18 weapons have published seed lists; the rest show the documented ranking only. Seeds are never shared between knife models — the texture is shared but each knife's UV layout differs.",
+  "count": 18,
+  "entries": [
+    {
+      "id": "slaughter-bayonet",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Bayonet",
+      "def_index": 500,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Bayonet Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond + Double Heart — Tier 1 (diamond dead-centre)",
+          "seeds": [
+            2,
+            32,
+            566,
+            753,
+            765,
+            916,
+            996
+          ],
+          "count": 7,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Diamond + Double Heart — Tier 2",
+          "seeds": [
+            129,
+            285,
+            303,
+            592,
+            754,
+            828
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Diamond + Heart — Tier 1",
+          "seeds": [
+            37,
+            120,
+            290,
+            335,
+            402,
+            666,
+            693,
+            727,
+            881
+          ],
+          "count": 9,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 4,
+          "label": "Diamond + Heart — Tier 2",
+          "seeds": [
+            7,
+            9,
+            97,
+            291,
+            294,
+            386,
+            515,
+            647,
+            698,
+            842,
+            955,
+            969
+          ],
+          "count": 12,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Double Diamond — Tier 1",
+          "seeds": [
+            90,
+            124,
+            652
+          ],
+          "count": 3,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 6,
+          "label": "Double Diamond — Tier 2",
+          "seeds": [
+            216,
+            280,
+            331,
+            385,
+            447,
+            699,
+            846,
+            959
+          ],
+          "count": 8,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "high"
+        },
+        {
+          "rank": 7,
+          "label": "Dogbone — notable collector pattern",
+          "seeds": [
+            19
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Bayonet%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=500&paint_index=59"
+      },
+      "confidence": "verified",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3580332424"
+      ]
+    },
+    {
+      "id": "slaughter-bowie-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Bowie Knife",
+      "def_index": 514,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 175,
+      "description": "Bowie Knife Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first. Bowie #175 is the Phoenix reference pattern.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Phoenix — reference pattern",
+          "seeds": [
+            175
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Operation Wildfire Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Bowie%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=514&paint_index=59"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2566200984"
+      ]
+    },
+    {
+      "id": "slaughter-butterfly-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Butterfly Knife",
+      "def_index": 515,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Butterfly Knife Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first. #734 Heart is the seed collectors specifically single out on the Butterfly.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Named patterns (narrow blade — full motifs are hard to place)",
+          "seeds": [
+            734,
+            22,
+            12,
+            91,
+            486,
+            393
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high",
+          "seed_names": {
+            "734": "Heart",
+            "22": "Diamond",
+            "12": "Half Diamond",
+            "91": "Reverse Angel",
+            "486": "Helmet",
+            "393": "Butterfly"
+          }
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Operation Breakout Weapon Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Butterfly%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=515&paint_index=59"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2566200984"
+      ]
+    },
+    {
+      "id": "slaughter-falchion-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Falchion Knife",
+      "def_index": 512,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Falchion Knife Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond — documented high tier",
+          "seeds": [
+            66,
+            302,
+            744,
+            919,
+            995
+          ],
+          "count": 5,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Falchion Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Falchion%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=512&paint_index=59"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2566200984"
+      ]
+    },
+    {
+      "id": "slaughter-flip-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Flip Knife",
+      "def_index": 505,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Flip Knife Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond + Heart (Legendary) — ranked #1-#6",
+          "seeds": [
+            72,
+            483,
+            931,
+            551,
+            152,
+            724
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Lozenge Diamond (Rare) — ranked #1-#5",
+          "seeds": [
+            293,
+            217,
+            412,
+            74,
+            606
+          ],
+          "count": 5,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Diamond (Rare) — best centred, ranked #1-#6",
+          "seeds": [
+            37,
+            753,
+            765,
+            2,
+            566,
+            32
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 4,
+          "label": "Diamond (Rare) — all documented (mostly off-centre)",
+          "seeds": [
+            6,
+            7,
+            9,
+            52,
+            92,
+            93,
+            129,
+            208,
+            223,
+            241,
+            242,
+            285,
+            308,
+            348,
+            420,
+            448,
+            459,
+            461,
+            498,
+            504,
+            516,
+            520,
+            528,
+            561,
+            571,
+            587,
+            592,
+            627,
+            656,
+            684,
+            695,
+            718,
+            721,
+            722,
+            769,
+            779,
+            788,
+            828,
+            866,
+            867,
+            892,
+            898,
+            906,
+            915,
+            965
+          ],
+          "count": 45,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "medium"
+        },
+        {
+          "rank": 5,
+          "label": "Heart (Uncommon) — genuine hearts only, not teardrops",
+          "seeds": [
+            102,
+            108,
+            115,
+            116,
+            185,
+            209,
+            240,
+            294,
+            331,
+            386,
+            436,
+            447,
+            577,
+            613,
+            652,
+            666,
+            669,
+            692,
+            700,
+            846,
+            958,
+            959,
+            969
+          ],
+          "count": 23,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "high"
+        },
+        {
+          "rank": 6,
+          "label": "Older guide — Tier 1 (additional)",
+          "seeds": [
+            875,
+            916,
+            953,
+            996
+          ],
+          "count": 4,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "medium"
+        },
+        {
+          "rank": 7,
+          "label": "Older guide — Tier 2 (additional)",
+          "seeds": [
+            120,
+            215,
+            238,
+            647,
+            727,
+            754,
+            842,
+            914
+          ],
+          "count": 8,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "low"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Flip%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=505&paint_index=59"
+      },
+      "confidence": "verified",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3572572686"
+      ]
+    },
+    {
+      "id": "slaughter-gut-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Gut Knife",
+      "def_index": 506,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Gut Knife Slaughter. Placement is set by the paint seed; no seed list sourced yet. Supports the same motifs, but no defensible seed-by-seed list was found.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A clean diamond formation — top Slaughter pattern.",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Heart",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A heart-shaped marbling.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Angel",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Angel/wings-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Phoenix",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Phoenix-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Web",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Web-like marbling.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Gut%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=506&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": []
+    },
+    {
+      "id": "slaughter-huntsman-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Huntsman Knife",
+      "def_index": 509,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 19,
+      "description": "Huntsman Knife Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first. Huntsman #19 is used as the Angel reference in the current Slaughter guide.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Angel — reference pattern",
+          "seeds": [
+            19
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Huntsman Weapon Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Huntsman%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=509&paint_index=59"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2566200984"
+      ]
+    },
+    {
+      "id": "slaughter-karambit",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Karambit",
+      "def_index": 507,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Karambit Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first. A second source lists 13, 33, 105, 225, 349, 948 as its best centred Diamonds; only 349 and 948 appear in both, so the narrower hierarchy above is used.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond — Tier 1",
+          "seeds": [
+            229,
+            349,
+            355,
+            948
+          ],
+          "count": 4,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Diamond — Tier 2",
+          "seeds": [
+            333,
+            422,
+            470,
+            677,
+            806,
+            815,
+            930
+          ],
+          "count": 7,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "high"
+        },
+        {
+          "rank": 3,
+          "label": "Diamond — Tier 3 / partial",
+          "seeds": [
+            367,
+            434,
+            451,
+            539,
+            790,
+            836,
+            863,
+            925,
+            986,
+            995,
+            997
+          ],
+          "count": 11,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "medium"
+        },
+        {
+          "rank": 4,
+          "label": "Diamond + Heart",
+          "seeds": [
+            174,
+            199,
+            616,
+            845,
+            885,
+            909,
+            979
+          ],
+          "count": 7,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 5,
+          "label": "Heart — Tier 1",
+          "seeds": [
+            466,
+            585,
+            655,
+            689,
+            912,
+            973
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "high"
+        },
+        {
+          "rank": 6,
+          "label": "Heart — Tier 2",
+          "seeds": [
+            159,
+            297,
+            310,
+            330,
+            341,
+            479,
+            602,
+            734
+          ],
+          "count": 8,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "medium"
+        },
+        {
+          "rank": 7,
+          "label": "Heart — smaller placements",
+          "seeds": [
+            85,
+            147,
+            167,
+            188,
+            507,
+            532,
+            537,
+            541,
+            554,
+            603,
+            710,
+            721,
+            854
+          ],
+          "count": 13,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "low"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Karambit%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=507&paint_index=59"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3599271558"
+      ]
+    },
+    {
+      "id": "slaughter-kukri-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Kukri Knife",
+      "def_index": 526,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Kukri Knife Slaughter. Placement is set by the paint seed; no seed list sourced yet. No reliable exhaustive classification found.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A clean diamond formation — top Slaughter pattern.",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Heart",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A heart-shaped marbling.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Angel",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Angel/wings-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Phoenix",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Phoenix-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Web",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Web-like marbling.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Kilowatt Case",
+          "Gallery Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Kukri%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=526&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": []
+    },
+    {
+      "id": "slaughter-m9-bayonet",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "M9 Bayonet",
+      "def_index": 508,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 358,
+      "description": "M9 Bayonet Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first. The Diamond trio 70 / 389 / 772 is externally confirmed as the sought-after M9 Slaughter Diamond set; the other motifs come from the same collector table. Still no exhaustive all-1,000 M9 classification exists.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond + Angel — combined motif",
+          "seeds": [
+            358
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Double Diamond",
+          "seeds": [
+            29
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Diamond",
+          "seeds": [
+            70,
+            389,
+            772
+          ],
+          "count": 3,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        },
+        {
+          "rank": 4,
+          "label": "Heart",
+          "seeds": [
+            55
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Angel",
+          "seeds": [
+            25
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "very high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=M9%20Bayonet%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=508&paint_index=59"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2566200984"
+      ]
+    },
+    {
+      "id": "slaughter-nomad-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Nomad Knife",
+      "def_index": 521,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Nomad Knife Slaughter. Placement is set by the paint seed; no seed list sourced yet. No trustworthy exhaustive classification found.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A clean diamond formation — top Slaughter pattern.",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Heart",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A heart-shaped marbling.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Angel",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Angel/wings-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Phoenix",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Phoenix-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Web",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Web-like marbling.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Nomad%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=521&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": []
+    },
+    {
+      "id": "slaughter-paracord-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Paracord Knife",
+      "def_index": 517,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Paracord Knife Slaughter — the RANKING below is documented, but no trustworthy seed-by-seed list exists for this knife yet.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond / Diamond + Heart — rarest",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Ranking is documented; exact seeds are not published yet.",
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Heart — second rarest",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Ranking is documented; exact seeds are not published yet.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Dogbone / Phoenix — lower-tier motifs",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Ranking is documented; exact seeds are not published yet.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Paracord%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=517&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)"
+      ]
+    },
+    {
+      "id": "slaughter-shadow-daggers",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Shadow Daggers",
+      "def_index": 516,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 940,
+      "description": "Shadow Daggers Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first. Shadow Daggers #940 is the Heart reference pattern.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Heart — reference pattern",
+          "seeds": [
+            940
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shadow Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Shadow%20Daggers%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=516&paint_index=59"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2566200984"
+      ]
+    },
+    {
+      "id": "slaughter-skeleton-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Skeleton Knife",
+      "def_index": 525,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Skeleton Knife Slaughter. Placement is set by the paint seed; no seed list sourced yet. No reliable exhaustive classification found.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A clean diamond formation — top Slaughter pattern.",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Heart",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A heart-shaped marbling.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Angel",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Angel/wings-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Phoenix",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Phoenix-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Web",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Web-like marbling.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Skeleton%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=525&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": []
+    },
+    {
+      "id": "slaughter-stiletto-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Stiletto Knife",
+      "def_index": 522,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Stiletto Knife Slaughter — the RANKING below is documented, but no trustworthy seed-by-seed list exists for this knife yet.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond / Diamond + Heart — rarest",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Ranking is documented; exact seeds are not published yet.",
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Heart — second rarest",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Ranking is documented; exact seeds are not published yet.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Dogbone / Angel — lower-tier motifs",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Ranking is documented; exact seeds are not published yet.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Horizon Case",
+          "Danger Zone Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Stiletto%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=522&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)"
+      ]
+    },
+    {
+      "id": "slaughter-survival-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Survival Knife",
+      "def_index": 518,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 44,
+      "description": "Survival Knife Slaughter — the motif (Diamond, Diamond + Heart, Heart, Angel, Phoenix, Dogbone) and how well it is placed are set by the paint seed. Tiers best-first. Seed 44 comes from a comment on an older Diamond guide, not a classified database — treat as a lead, not a confirmed Diamond.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond — CANDIDATE, unverified",
+          "seeds": [
+            44
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "note": "",
+          "premium": "low"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Survival%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=518&paint_index=59"
+      },
+      "confidence": "community",
+      "sources": [
+        "Community Slaughter pattern guides (user-supplied research, cross-checked)",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2566200984"
+      ]
+    },
+    {
+      "id": "slaughter-talon-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Talon Knife",
+      "def_index": 523,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Talon Knife Slaughter. Placement is set by the paint seed; no seed list sourced yet. Hearts are documented on Talon Slaughters, but no comprehensive Diamond/Heart table exists.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A clean diamond formation — top Slaughter pattern.",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Heart",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A heart-shaped marbling.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Angel",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Angel/wings-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Phoenix",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Phoenix-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Web",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Web-like marbling.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Horizon Case",
+          "Danger Zone Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Talon%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=523&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": []
+    },
+    {
+      "id": "slaughter-ursus-knife",
+      "finish": "Slaughter",
+      "finish_family": "slaughter",
+      "weapon": "Ursus Knife",
+      "def_index": 519,
+      "paint_index": 59,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.01,
+        "max": 0.26
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": null,
+      "description": "Ursus Knife Slaughter. Placement is set by the paint seed; no seed list sourced yet. Phoenix placements are actively argued over — 468 and 504 have been floated — but the classification is disputed, so no seeds are recorded here.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Diamond",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A clean diamond formation — top Slaughter pattern.",
+          "premium": "very high"
+        },
+        {
+          "rank": 2,
+          "label": "Heart",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "A heart-shaped marbling.",
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Angel",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Angel/wings-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Phoenix",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Phoenix-like formation.",
+          "premium": "high"
+        },
+        {
+          "rank": 5,
+          "label": "Web",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "note": "Web-like marbling.",
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Horizon Case",
+          "Danger Zone Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Ursus%20Knife%20Slaughter",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=519&paint_index=59"
+      },
+      "confidence": "seeds_pending",
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+/* Portfolio Smart (js/portfolio-smart.js, 23 Nov 2026): three shelves of Moves' cards (css/moves-list.css),
+   Sell NOW! red, Good Sell orange, Hold grey and faded. Shared tokens only; 44 px targets on touch,
+   no text under 13 px, no sideways scroll at 360 px. */
+.psm { display: block; min-width: 0; color: var(--t0);
+  --psm-a: var(--smart-a, #ff3d7f); --psm-b: var(--smart-b, #ff9a3d);
+  --psm-now: var(--down); --psm-good: var(--warn); --psm-hold: var(--t2); }
+.psm-head { margin-bottom: 10px; }
+.psm-title { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 19px; font-weight: 800;
+  background: linear-gradient(135deg, var(--psm-a), var(--psm-b)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.psm-title i { color: var(--psm-a); font-size: 21px; }
+.psm-note { margin: 4px 0 0; color: var(--t2); font-size: 14px; line-height: 1.45; }
+.psm-bar { margin-bottom: 14px; }
+.psm-bar .psm-find { flex: 1 1 260px; width: auto; max-width: 560px; }
+.psm-bar .psm-find input { width: 0; }
+.psm.psm-busy .psm-shelves { opacity: .6; transition: opacity .15s; }
+.psm-shelves { display: flex; flex-direction: column; gap: 18px; }
+.psm-shelf { min-width: 0; padding: 12px; border-radius: var(--rad); border: 1px solid var(--line);
+  border-left: 4px solid var(--psm-c); background: var(--s1); }
+.psm-s-now { --psm-c: var(--psm-now); }
+.psm-s-good { --psm-c: var(--psm-good); }
+.psm-s-hold { --psm-c: var(--psm-hold); }
+.psm-shelf-h { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 16px; font-weight: 800; color: var(--psm-c); }
+.psm-n { padding: 1px 8px; border-radius: var(--pill); background: color-mix(in srgb, var(--psm-c) 16%, transparent);
+  font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.psm-empty { margin: 4px 0; font-size: 14px; color: var(--t2); }
+.psm-card { border-top: 3px solid var(--psm-c); }
+.psm-s-hold .psm-card { opacity: .72; }
+.psm-s-hold .psm-card:hover, .psm-s-hold .psm-card:focus-within { opacity: 1; }
+.psm-locked .mvl-pic { filter: grayscale(.6); }
+.psm-lock { color: var(--warn); }
+.psm-why { margin-top: 4px; font-size: 13px; line-height: 1.35; color: var(--t1);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.psm-profit { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.psm-profit b { margin-right: 4px; font-size: 16px; font-weight: 750; }
+.psm-profit.pm-up { color: var(--up); }
+.psm-profit.pm-down { color: var(--down); }
+.psm-profit.psm-flat { color: var(--t2); }
+.psm-hid { color: var(--t2); }
+.psm-basis { margin: 12px 0 0; font-size: 13px; line-height: 1.45; color: var(--t2); }
+@media (pointer: coarse) {
+  .psm-bar .k-chip, .psm-bar .k-select, .psm .mvl-foot .k-btn { min-height: 44px; }
+}
+@media (max-width: 640px) {
+  .psm .psm-bar { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding: 0; }
+  .psm .psm-bar .psm-find { flex: 1 1 100%; max-width: none; }
+  .psm-bar .k-select, .psm-bar .k-chip { flex: 1; min-height: 44px; }
+  .psm-shelf { padding: 10px 8px; }
+}
+:root:not(.embed) .psm {
+  --t0: var(--text0); --t1: var(--text1); --t2: var(--text2);
+  --s1: var(--bg1); --s2: var(--bg2); --s3: var(--bg2); --s4: var(--bg3);
+  --line: var(--border); --line2: var(--border2); --acc: var(--accent);
+}
+/* the Smart tab's button: vibrant, as Market Search's Smart */
+.pf-views .k-tab.psm-tab { color: var(--smart-ink, #fff); font-weight: 800;
+  background: linear-gradient(135deg, var(--smart-a, #ff3d7f), var(--smart-b, #ff9a3d)); }
+.pf-views .k-tab.psm-tab[aria-selected="true"] { box-shadow: 0 2px 10px color-mix(in srgb, var(--smart-a, #ff3d7f) 40%, transparent); }
+
+/* 25 Nov 2026: the Sell window card: chip, graph, and the marketplace link under the card */
+.psm-chip { background: var(--down); color: var(--bg0, #fff); }
+.psm-spark { width: 100%; height: 36px; margin-top: 6px; }
+.psm-s-all { fill: none; stroke: var(--t2); stroke-width: 1.2; vector-effect: non-scaling-stroke; opacity: .7; }
+.psm-s-7 { fill: none; stroke: var(--down); stroke-width: 2.4; vector-effect: non-scaling-stroke; }
+.psm-s-dot { fill: var(--down); }
+.psm-sell { display: flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; padding: 0 10px;
+  border-top: 1px solid var(--line); color: var(--acc); font-size: 14px; font-weight: 600; text-decoration: none; text-align: center; }
+.psm-sell:hover { background: var(--s4); }
+.psm-sell:focus-visible { outline: none; box-shadow: inset var(--ring); }
+.psm-shelf-top { margin: 0 0 12px; }
+.psm-shelf-top[hidden] { display: none; }
+.psm-window .psm-why, .psm-now .psm-why { -webkit-line-clamp: 4; }
+.psm-sell { display: block; padding: 10px; line-height: 1.3; }
+.psm-sell i { margin-left: 2px; vertical-align: -1px; }
+.psm-shelf-top .mvl-grid { grid-template-columns: repeat(auto-fill, minmax(196px, 230px)); }
+@media (max-width: 640px) { .psm-shelf-top .mvl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

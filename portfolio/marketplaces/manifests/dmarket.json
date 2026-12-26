@@ -1,0 +1,187 @@
+{
+  "id": "dmarket",
+  "title": "DMarket",
+  "homepage": "https://dmarket.com",
+  "docs_url": "https://docs.dmarket.com/v1/swagger.html",
+  "documented": true,
+  "checked": "2026-10-02",
+  "logo": {
+    "bundled": "dmarket.png",
+    "fallback_letter": "D",
+    "color": "#3d5afe"
+  },
+  "auth": {
+    "style": "dmarket_ed25519",
+    "fields": [
+      {
+        "name": "public_key",
+        "label": "Public key"
+      },
+      {
+        "name": "secret_key",
+        "label": "Secret key"
+      }
+    ],
+    "header": "X-Api-Key",
+    "format": "X-Api-Key: public key (lowercase hex); X-Sign-Date: unix seconds, under 2 minutes old; X-Request-Sign: 'dmar ed25519 ' + hex(Ed25519 signature of METHOD + path + query + body + timestamp)",
+    "source": "https://docs.dmarket.com/v1/swagger.html",
+    "key_shape": {
+      "parts": 2,
+      "patterns": {
+        "public_key": "^[0-9a-f]{64}$",
+        "secret_key": "^[0-9a-f]{128}$"
+      },
+      "hint": "a public key (64 hex characters) and a secret key (128 hex characters)",
+      "source": "https://github.com/dmarket/dm-trading-tools/blob/master/ci/verify_signing.py"
+    }
+  },
+  "base_url": "https://api.dmarket.com",
+  "rate_limits": [
+    {
+      "scope": "Last sales (signed in)",
+      "requests": 6,
+      "per_s": 1,
+      "source": "https://support.dmarket.com/hc/en-us/articles/25269064897297-What-are-the-rate-limits-for-requests"
+    },
+    {
+      "scope": "Market items (signed in)",
+      "requests": 10,
+      "per_s": 1,
+      "source": "https://support.dmarket.com/hc/en-us/articles/25269064897297-What-are-the-rate-limits-for-requests"
+    },
+    {
+      "scope": "Other methods, cumulative (signed in)",
+      "requests": 20,
+      "per_s": 1,
+      "source": "https://support.dmarket.com/hc/en-us/articles/25269064897297-What-are-the-rate-limits-for-requests"
+    }
+  ],
+  "retry_after": "not documented; every reply carries RateLimit-Reset and X-RateLimit-Remaining-Second (support article). A 429 starts the usual wait.",
+  "fees": [],
+  "fees_note": "DMarket's fee comes from its own API (GET /exchange/v1/customized-fees, signed), read with the prices: the default fee, rounded up to the cent. Items it lists with a reduced fee keep the default and are flagged: the docs don't give the units of the price range a reduced fee applies to.",
+  "capabilities": {
+    "prices": {
+      "method": "POST",
+      "path": "/marketplace-api/v1/aggregated-prices",
+      "auth": true,
+      "bulk": true,
+      "body": {
+        "filter": {
+          "game": "a8db",
+          "titles": "{titles}"
+        },
+        "limit": "{count}"
+      },
+      "batch": {
+        "max": 100,
+        "why": "100 is the limit in DMarket's own request sample"
+      },
+      "source": "https://docs.dmarket.com/v1/swagger.html",
+      "mapping": {
+        "rows": "aggregatedPrices",
+        "item_key": "title",
+        "points": [
+          {
+            "kind": "ask",
+            "price": "offerBestPrice.Amount",
+            "transform": "cents_to_units",
+            "currency": "offerBestPrice.Currency",
+            "quantity": "offerCount"
+          }
+        ]
+      }
+    },
+    "fees": {
+      "method": "GET",
+      "path": "/exchange/v1/customized-fees",
+      "auth": true,
+      "params": {
+        "gameId": "a8db",
+        "offerType": "dmarket",
+        "limit": "100",
+        "offset": "0"
+      },
+      "why": "'Get the list of items with lower fees': defaultFee {fraction, minAmount} and reducedFees [{title, fraction, minPrice, maxPrice, expiresAt}]. limit defaults to 10 and has no documented maximum: 100, as for prices.",
+      "source": "https://docs.dmarket.com/v1/swagger.html"
+    },
+    "sales_history": {
+      "method": "GET",
+      "path": "/trade-aggregator/v1/last-sales",
+      "auth": true,
+      "per_item": true,
+      "params": {
+        "gameId": "a8db",
+        "title": "{name}",
+        "limit": "20"
+      },
+      "every_s": 86400,
+      "why": "Last sales of one held item (up to 20 a request, up to 12 months): {sales: [{price (dollars, as text), date (unix seconds), txOperationType}]}, rolled into one row a day.",
+      "source": "https://docs.dmarket.com/v1/swagger.html",
+      "daily": {
+        "rows": "sales",
+        "price": "price",
+        "ts": "date",
+        "currency_fixed": "USD",
+        "kind": "sale_daily"
+      }
+    },
+    "listings": {
+      "method": "GET",
+      "path": "/marketplace-api/v2/offers",
+      "auth": true,
+      "per_item": true,
+      "params": {
+        "gameId": "a8db",
+        "title": "{name}",
+        "orderBy": "price",
+        "orderDir": "asc",
+        "limit": "100",
+        "offerType": "all"
+      },
+      "why": "Floats (30 Oct 2026): one item's cheapest offers, up to 100 (title is a prefix filter: the exact name is kept on the Pi), each with attributes.cs2.float, paintSeed, phase and inspectInGameUri; priceCents in US cents. Read only when owner asks in Market Search's Floats panel. offerType all: DMarket's bots and peer-to-peer sellers.",
+      "source": "https://docs.dmarket.com/v1/trading.swagger.json"
+    },
+    "whoami": {
+      "method": "GET",
+      "path": "/account/v1/user",
+      "auth": true,
+      "source": "https://docs.dmarket.com/v1/swagger.html"
+    },
+    "trades": {
+      "method": "GET",
+      "path": "/marketplace-api/v1/user-offers/closed",
+      "auth": true,
+      "params": {
+        "Limit": "100",
+        "OrderDir": "asc",
+        "OfferClosed.From": "{since}"
+      },
+      "own_limit": {
+        "requests": 1,
+        "per_s": 10,
+        "documented": false,
+        "why": "Inside DMarket's documented 20 per second (other methods); one request every 10 s is ours, to stay polite."
+      },
+      "why": "Your closed sell offers (sales): OfferID, AssetID, Price (USD), Fee, OfferClosedAt, Status successful / reverted / trade_protected. Read from the last stored close time on.",
+      "source": "https://docs.dmarket.com/v1/swagger.html"
+    },
+    "purchases": {
+      "method": "GET",
+      "path": "/marketplace-api/v1/user-targets/closed",
+      "auth": true,
+      "params": {
+        "Limit": "100",
+        "OrderDir": "asc",
+        "Closed.From": "{since}"
+      },
+      "own_limit": {
+        "requests": 1,
+        "per_s": 10,
+        "documented": false,
+        "why": "As for your sales."
+      },
+      "why": "Your closed buy orders (purchases): OfferID, TargetID, AssetID, Price (USD), ClosedAt, Status. Read from the last stored close time on.",
+      "source": "https://docs.dmarket.com/v1/swagger.html"
+    }
+  }
+}

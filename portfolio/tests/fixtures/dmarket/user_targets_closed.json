@@ -1,0 +1,4 @@
+{"Trades": [
+  {"OfferID": "off-9", "TargetID": "tgt-1", "AssetID": "2002", "Price": {"Currency": "USD", "Amount": 1.2},
+   "Title": "Kilowatt Case", "ClosedAt": 1758300000, "Status": "successful", "FinalizationTime": 1758900000}
+], "Total": "1"}

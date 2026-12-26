@@ -1,0 +1,26 @@
+{
+ "status": "success",
+ "data": [
+  {
+   "steam_market_hash_name": "AK-47 | Redline (Field-Tested)",
+   "price": 16.4,
+   "volume": 22,
+   "liquidity": 90.1,
+   "phase": null
+  },
+  {
+   "steam_market_hash_name": "★ Karambit | Doppler (Factory New)",
+   "price": 1180.0,
+   "volume": 2,
+   "liquidity": 40.0,
+   "phase": "Phase 4"
+  },
+  {
+   "steam_market_hash_name": "★ Karambit | Doppler (Factory New)",
+   "price": 1305.0,
+   "volume": 1,
+   "liquidity": 40.0,
+   "phase": "Phase 2"
+  }
+ ]
+}

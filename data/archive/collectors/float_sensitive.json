@@ -1,0 +1,583 @@
+{
+  "finish_family": "float_sensitive",
+  "pattern_basis": "float",
+  "description": "Skins where FLOAT (not paint seed) drives collector value — lower float = cleaner/rarer.",
+  "count": 12,
+  "entries": [
+    {
+      "id": "float-ak-47-fire-serpent",
+      "finish": "Fire Serpent",
+      "finish_family": "float_sensitive",
+      "weapon": "AK-47",
+      "def_index": 7,
+      "paint_index": 180,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.06,
+        "max": 0.76
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "AK-47 | Fire Serpent — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN < 0.04",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Richest reds; the cleanest serpent.",
+          "premium": ""
+        },
+        {
+          "rank": 2,
+          "label": "FN 0.04-0.07",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Still strong.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Bravo Collection"
+        ],
+        "crates": [
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AK-47%20Fire%20Serpent",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=7&paint_index=180"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-ak-47-wild-lotus",
+      "finish": "Wild Lotus",
+      "finish_family": "float_sensitive",
+      "weapon": "AK-47",
+      "def_index": 7,
+      "paint_index": 724,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "AK-47 | Wild Lotus — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN < 0.04",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Cleanest lotus petals.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The St. Marc Collection"
+        ],
+        "crates": []
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AK-47%20Wild%20Lotus",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=7&paint_index=724"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-m4a4-howl",
+      "finish": "Howl",
+      "finish_family": "float_sensitive",
+      "weapon": "M4A4",
+      "def_index": 16,
+      "paint_index": 309,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 0.4
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW"
+      ],
+      "pattern_basis": "float",
+      "description": "M4A4 | Howl — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN (< 0.07)",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Full colour saturation; contraband.",
+          "premium": ""
+        },
+        {
+          "rank": 2,
+          "label": "MW",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Very clean.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": []
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=M4A4%20Howl",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=16&paint_index=309"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-awp-dragon-lore",
+      "finish": "Dragon Lore",
+      "finish_family": "float_sensitive",
+      "weapon": "AWP",
+      "def_index": 9,
+      "paint_index": 344,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 0.7
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "AWP | Dragon Lore — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN < 0.03",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Vivid dragon; pristine.",
+          "premium": ""
+        },
+        {
+          "rank": 2,
+          "label": "Any FN",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Colour pops most low-float.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Cobblestone Collection"
+        ],
+        "crates": [
+          "ESL One Cologne 2014 Cobblestone Souvenir Package",
+          "DreamHack 2014 Cobblestone Souvenir Package",
+          "ESL One Katowice 2015 Cobblestone Souvenir Package"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AWP%20Dragon%20Lore",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=9&paint_index=344"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-awp-gungnir",
+      "finish": "Gungnir",
+      "finish_family": "float_sensitive",
+      "weapon": "AWP",
+      "def_index": 9,
+      "paint_index": 756,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 0.6
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "AWP | Gungnir — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN low",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Deep blues cleanest low-float.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Norse Collection"
+        ],
+        "crates": []
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AWP%20Gungnir",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=9&paint_index=756"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-desert-eagle-blaze",
+      "finish": "Blaze",
+      "finish_family": "float_sensitive",
+      "weapon": "Desert Eagle",
+      "def_index": 1,
+      "paint_index": 37,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 0.08
+      },
+      "wears": [
+        "FN",
+        "MW"
+      ],
+      "pattern_basis": "float",
+      "description": "Desert Eagle | Blaze — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN < 0.04",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "No pattern variation — float is everything.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Dust Collection"
+        ],
+        "crates": []
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Desert%20Eagle%20Blaze",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=1&paint_index=37"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-m4a1-s-hyper-beast",
+      "finish": "Hyper Beast",
+      "finish_family": "float_sensitive",
+      "weapon": "M4A1-S",
+      "def_index": 60,
+      "paint_index": 430,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "M4A1-S | Hyper Beast — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN low",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Sharpest linework and colour.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Chroma 2 Collection"
+        ],
+        "crates": [
+          "Chroma 2 Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=M4A1-S%20Hyper%20Beast",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=60&paint_index=430"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-m4a1-s-printstream",
+      "finish": "Printstream",
+      "finish_family": "float_sensitive",
+      "weapon": "M4A1-S",
+      "def_index": 60,
+      "paint_index": 984,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 0.8
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "M4A1-S | Printstream — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN < 0.02",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Pearlescent intensity peaks near 0.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Operation Broken Fang Collection"
+        ],
+        "crates": [
+          "Operation Broken Fang Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=M4A1-S%20Printstream",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=60&paint_index=984"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-awp-asiimov",
+      "finish": "Asiimov",
+      "finish_family": "float_sensitive",
+      "weapon": "AWP",
+      "def_index": 9,
+      "paint_index": 279,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.18,
+        "max": 1.0
+      },
+      "wears": [
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "AWP | Asiimov — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "MW / low FT",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Black scope + clean white body.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Phoenix Collection"
+        ],
+        "crates": [
+          "Operation Phoenix Weapon Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AWP%20Asiimov",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=9&paint_index=279"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-ak-47-vulcan",
+      "finish": "Vulcan",
+      "finish_family": "float_sensitive",
+      "weapon": "AK-47",
+      "def_index": 7,
+      "paint_index": 302,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 0.9
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "AK-47 | Vulcan — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN < 0.03",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Bluest, cleanest.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Huntsman Collection"
+        ],
+        "crates": [
+          "Huntsman Weapon Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AK-47%20Vulcan",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=7&paint_index=302"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-ak-47-hydroponic",
+      "finish": "Hydroponic",
+      "finish_family": "float_sensitive",
+      "weapon": "AK-47",
+      "def_index": 7,
+      "paint_index": 456,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 0.8
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "AK-47 | Hydroponic — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN low",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Crisp lines.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Rising Sun Collection"
+        ],
+        "crates": []
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AK-47%20Hydroponic",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=7&paint_index=456"
+      },
+      "confidence": "community",
+      "sources": []
+    },
+    {
+      "id": "float-usp-s-kill-confirmed",
+      "finish": "Kill Confirmed",
+      "finish_family": "float_sensitive",
+      "weapon": "USP-S",
+      "def_index": 61,
+      "paint_index": 504,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "float",
+      "description": "USP-S | Kill Confirmed — value is driven by FLOAT (wear), not paint seed.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "FN low",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": true,
+          "note": "Sharp linework.",
+          "premium": ""
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Shadow Collection"
+        ],
+        "crates": [
+          "Shadow Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=USP-S%20Kill%20Confirmed",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=61&paint_index=504"
+      },
+      "confidence": "community",
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "items": [
+    {"name": "AK-47 | Redline (Field-Tested)", "count": 41, "min": 15890, "img": "https://example.invalid/ak.png",
+     "steam_price": 17250, "rarity_color": "#D32CE6", "rarity": "Classified", "type": "Rifle"},
+    {"name": "Kilowatt Case", "count": 2210, "min": 510, "img": "https://example.invalid/case.png",
+     "steam_price": 590, "rarity_color": "#B0C3D9", "rarity": "Base Grade", "type": "Container"},
+    {"name": "AWP | Asiimov (Battle-Scarred)", "count": 12, "min": 72400, "img": "https://example.invalid/awp.png",
+     "steam_price": 80100, "rarity_color": "#EB4B4B", "rarity": "Covert", "type": "Sniper Rifle"},
+    {"name": "Revolution Case", "count": 0, "min": 0, "img": "https://example.invalid/rev.png",
+     "steam_price": 700, "rarity_color": "#B0C3D9", "rarity": "Base Grade", "type": "Container"}
+  ]
+}

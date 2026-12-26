@@ -1,0 +1,191 @@
+================================================================================
+  CS2 SKIN TRACKER — RESTORING FROM THIS BACKUP
+================================================================================
+
+  Read this first if you are setting the app up again from this zip.
+  Everything below takes about two minutes.
+
+  WHAT IS IN THIS ZIP
+    The complete application: code, the item catalog, and the pattern archive.
+
+  WHAT IS DELIBERATELY *NOT* IN IT
+    - your .env file (your API keys)
+    - cs2tracker.db (your recorded price history)
+    - any filled-in investments workbook
+
+    Those are personal, so they are excluded on purpose — that is what makes
+    this zip safe to store anywhere or hand to someone else. Restoring them is
+    optional and covered in step 5.
+
+
+--------------------------------------------------------------------------------
+  STEP 1 — EXTRACT
+--------------------------------------------------------------------------------
+
+  Unzip anywhere you like, e.g.  C:\Users\<you>\Desktop\cs2tracker
+
+  You should end up with this layout:
+
+    cs2tracker\
+      start.bat                 <- double-click this to run the app
+      RESTORE.txt               <- this file
+      CS2 Inventory Book.xlsx   <- blank investments workbook
+      app\                      <- the application code
+      tools\                    <- selftest + workbook generator
+      web\                      <- index.html + style.css
+      data\                     <- item catalog + pattern archive
+      docs\                     <- the full readmes
+
+  Keep this structure. The app finds its data by walking up from app\, so
+  moving files between folders will break it.
+
+
+--------------------------------------------------------------------------------
+  STEP 2 — PYTHON
+--------------------------------------------------------------------------------
+
+  Needs Python 3.9 or newer.  https://python.org
+  During install, TICK "Add Python to PATH".
+
+  Check it worked — open Command Prompt and run:
+
+      python --version
+
+
+--------------------------------------------------------------------------------
+  STEP 3 — CREATE YOUR .env  (this is where the keys go)
+--------------------------------------------------------------------------------
+
+  Create a plain text file named exactly:
+
+      .env
+
+  Put it in the PROJECT ROOT — the same folder as start.bat.
+  NOT inside app\, NOT inside docs\.
+
+      cs2tracker\
+        start.bat
+        .env          <-- right here
+
+  Contents (copy the lines you need):
+
+      CSFLOAT_API_KEY=
+      STEAM_API_KEY=
+
+  Paste each key immediately after the "=" sign.
+  NO quotation marks. NO spaces around the "=". One key per line.
+
+  Correct:     CSFLOAT_API_KEY=abc123def456
+  Wrong:       CSFLOAT_API_KEY = "abc123def456"
+
+  Notes on each key:
+
+    CSFLOAT_API_KEY   Optional. Only used by the Investments tab for valuing
+                      holdings. Everything else works without it. The CSFloat
+                      links in the app are plain URLs and need no key.
+
+    STEAM_API_KEY     Optional. Only used to turn a /id/ vanity profile URL
+                      into a SteamID64 when loading an inventory. If you paste
+                      a numeric SteamID64 directly, you do not need it.
+
+    MARKET_HISTORY_API_KEY
+                      Optional and almost certainly unnecessary — only for a
+                      paid sale-history provider, which is off by default.
+
+  The app reads keys from .env only. They are never written to the code, never
+  printed to the console, and never included in a zip.
+
+  Skinport needs NO key and NO account — its market data is public.
+
+  Windows tip: if Notepad saves the file as ".env.txt", turn on
+  View > File name extensions in Explorer and rename it to ".env".
+
+
+--------------------------------------------------------------------------------
+  STEP 4 — RUN IT
+--------------------------------------------------------------------------------
+
+  Double-click       start.bat
+  (or run:           python app\server.py   from the project root)
+
+  It opens http://localhost:5000 in your browser after a few seconds.
+  Leave the black console window open — that IS the server. Ctrl+C stops it.
+
+  On first launch the app will:
+    - create cs2tracker.db in the project root (your price history, starts empty)
+    - download Skinport's market data in the background (about 2.5 MB, once)
+
+  History builds over time. On day one the Gainers & Losers and Market Pulse
+  tabs will be sparse; that is normal, not a fault. They fill in as the app
+  samples prices.
+
+
+--------------------------------------------------------------------------------
+  STEP 5 — OPTIONAL: BRING BACK YOUR OLD DATA
+--------------------------------------------------------------------------------
+
+  If you kept copies of these alongside the zip, drop them into the project
+  root BEFORE the first launch:
+
+    cs2tracker.db             your recorded price history
+    .env                      your keys
+    CS2 Inventory Book.xlsx   your filled-in investments workbook
+                              (overwrites the blank one shipped here)
+
+  The database upgrades itself automatically if it came from an older version —
+  missing columns are added on startup, and nothing is deleted.
+
+
+--------------------------------------------------------------------------------
+  OPTIONAL EXTRAS
+--------------------------------------------------------------------------------
+
+  Two small packages make the Skinport integration faster and more reliable:
+
+      pip install brotli certifi
+
+    brotli    Skinport serves compressed data. Without it the app falls back
+              to gzip, which still works but transfers more.
+    certifi   Fixes TLS certificate errors on older Python/OpenSSL builds.
+              If Skinport data never loads, install this first.
+
+  Neither is required for the Steam side of the app.
+
+  To check everything is healthy:
+
+      python -X utf8 tools\check_routes.py
+      python -X utf8 tools\test_shared_gate.py
+
+  Expect "every route resolves" and "SHARED LIMIT VERIFIED". Neither touches
+  your data or makes a web request.
+
+
+--------------------------------------------------------------------------------
+  IF SOMETHING IS WRONG
+--------------------------------------------------------------------------------
+
+  Page says "Cannot reach local server"
+      The console window is closed or the server crashed. Re-run start.bat and
+      read the console for the error.
+
+  "Steam data unavailable"
+      Steam is rate-limiting your IP. It clears on its own — usually minutes,
+      up to a few hours in a bad case. Do NOT keep refreshing: every request
+      sent while blocked restarts the timer. Just leave it and come back.
+
+  A tab shows "This tab hit an error while rendering"
+      That tab failed but the rest of the app is fine. Press Refresh. The
+      message names the error if you want to look into it.
+
+  Skinport columns are empty
+      Open Settings > Diagnostics and check the Skinport block for its status
+      and last sync time. Try "pip install brotli certifi".
+
+  Prices look wrong after switching currency
+      Prices are recorded in GBP and converted for display. Live conversion
+      needs internet; if the rate lookup fails the app shows the GBP figure
+      labelled as GBP rather than guessing.
+
+  Fuller documentation lives in  docs\  — README_START_HERE.txt first.
+
+================================================================================

@@ -1,0 +1,97 @@
+{
+  "id": "shadowpay",
+  "title": "ShadowPay",
+  "short_title": "ShadowPay",
+  "homepage": "https://shadowpay.com",
+  "docs_url": "https://doc.shadowpay.com/docs/shadowpay/z27wkb4ayjbwx-v2",
+  "documented": true,
+  "checked": "2026-11-01",
+  "logo": {
+    "fallback_letter": "S",
+    "color": "#7444e0"
+  },
+  "auth": {
+    "style": "header",
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "fields": [
+      {
+        "name": "api_key",
+        "label": "API token"
+      }
+    ],
+    "format": "Authorization: Bearer <token> (every request sample)",
+    "source": "https://doc.shadowpay.com/docs/shadowpay/6d63adddb51eb-get-item-prices",
+    "key_shape": {
+      "parts": 1,
+      "hint": "one token (ShadowPay's docs don't give its length or characters)",
+      "source": "https://doc.shadowpay.com/docs/shadowpay/6d63adddb51eb-get-item-prices"
+    }
+  },
+  "base_url": "https://api.shadowpay.com",
+  "requires": {
+    "accept_encoding": "gzip",
+    "source": "https://doc.shadowpay.com/docs/shadowpay/z27wkb4ayjbwx-v2"
+  },
+  "rate_limits": [
+    {
+      "scope": "Every request (our own limit)",
+      "requests": 1,
+      "per_s": 10,
+      "documented": false,
+      "why": "ShadowPay's docs give no rate limit (V2, prices and response-code pages read 2 Oct and 1 Nov 2026). One request per 10 s is our own cautious limit, as for Waxpeer.",
+      "source": "https://doc.shadowpay.com/docs/shadowpay/exzwva1ffol3c-response-codes"
+    }
+  ],
+  "retry_after": "not documented; honoured if sent",
+  "fees": [],
+  "fees_note": "ShadowPay's docs give no sale-fee figure (review sites say 5%). If you sell there, type its fee in Settings, Marketplaces.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/api/v2/user/items/prices",
+      "auth": true,
+      "bulk": true,
+      "cache_s": 300,
+      "params": {
+        "project": "csgo"
+      },
+      "why_cache": "Our own: ShadowPay documents no caching; read every 10 minutes.",
+      "history": "tracked",
+      "why_history": "1 Nov 2026: a history only for the items you hold or watch; every other item keeps its latest price (Market Search, Browse), so the database stays small.",
+      "units_check": true,
+      "currency_documented": false,
+      "why_currency": "ShadowPay's docs give 'price: number<float>, The price of the lowest offer' with no currency. Taken as US dollars (the site's own currency); every read is checked against the other marketplaces before it is used.",
+      "source": "https://doc.shadowpay.com/docs/shadowpay/6d63adddb51eb-get-item-prices",
+      "why": "'the list of items currently on sale at Shadowpay, with minimal price and volume (quantity)'; a Doppler's phases are rows of their own (phase), so the cheapest row is the item's price.",
+      "mapping": {
+        "rows": "data",
+        "item_key": "steam_market_hash_name",
+        "min_per_item": true,
+        "points": [
+          {
+            "kind": "ask",
+            "price": "price",
+            "currency_fixed": "USD",
+            "quantity": "volume"
+          }
+        ]
+      }
+    },
+    "sales_history": null,
+    "listings": null,
+    "fees": null,
+    "whoami": {
+      "method": "GET",
+      "path": "/api/v2/user/balance",
+      "auth": true,
+      "source": "https://doc.shadowpay.com/docs/shadowpay/o7u9n4g00b1ts-get-balance",
+      "why": "Get balance: the one account request in its docs."
+    },
+    "trades": null,
+    "purchases": null
+  },
+  "missing": {
+    "fees": "No fee endpoint or published figure in its docs."
+  }
+}

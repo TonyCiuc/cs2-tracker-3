@@ -1,0 +1,136 @@
+{
+ "note": "reddead00700, 19 Oct 2026 19:2x: the two highlight charms and the pet that held back its first Storage Units read, with the names Steam listed (pet name scrubbed)",
+ "inventory": [
+  {
+   "id": "52024223239",
+   "def_index": 1355,
+   "paint_index": null,
+   "paint_wear": null,
+   "paint_seed": null,
+   "quality": 12,
+   "rarity": 3,
+   "origin": 21,
+   "custom_name": null,
+   "kill_eater_value": null,
+   "tradable_after": null,
+   "casket_id": null,
+   "casket_contained_item_count": null,
+   "stickers": [],
+   "keychains": [],
+   "attribute": [
+    {
+     "def_index": 299,
+     "value": null,
+     "bytes": "UwAAAA=="
+    },
+    {
+     "def_index": 314,
+     "value": null,
+     "bytes": "XAMAAA=="
+    }
+   ]
+  },
+  {
+   "id": "53571193560",
+   "def_index": 1355,
+   "paint_index": null,
+   "paint_wear": null,
+   "paint_seed": null,
+   "quality": 12,
+   "rarity": 3,
+   "origin": 21,
+   "custom_name": null,
+   "kill_eater_value": null,
+   "tradable_after": null,
+   "casket_id": null,
+   "casket_contained_item_count": null,
+   "stickers": [],
+   "keychains": [],
+   "attribute": [
+    {
+     "def_index": 299,
+     "value": null,
+     "bytes": "VAAAAA=="
+    },
+    {
+     "def_index": 314,
+     "value": null,
+     "bytes": "ZgMAAA=="
+    }
+   ]
+  },
+  {
+   "id": "53991510227",
+   "def_index": 4681,
+   "paint_index": null,
+   "paint_wear": null,
+   "paint_seed": null,
+   "quality": 4,
+   "rarity": 3,
+   "origin": 0,
+   "custom_name": "A pet",
+   "kill_eater_value": null,
+   "tradable_after": null,
+   "casket_id": null,
+   "casket_contained_item_count": null,
+   "stickers": [],
+   "keychains": [],
+   "attribute": [
+    {
+     "def_index": 111,
+     "value": null,
+     "bytes": "CgVBIHBldA=="
+    },
+    {
+     "def_index": 296,
+     "value": null,
+     "bytes": "AgAAAA=="
+    },
+    {
+     "def_index": 313,
+     "value": null,
+     "bytes": "ohyVBw=="
+    },
+    {
+     "def_index": 180,
+     "value": null,
+     "bytes": "8BbFag=="
+    },
+    {
+     "def_index": 268,
+     "value": null,
+     "bytes": "AQAAAA=="
+    },
+    {
+     "def_index": 303,
+     "value": null,
+     "bytes": "j2oBaw=="
+    },
+    {
+     "def_index": 304,
+     "value": null,
+     "bytes": "D7vlag=="
+    },
+    {
+     "def_index": 185,
+     "value": null,
+     "bytes": "AAAAAA=="
+    }
+   ]
+  }
+ ],
+ "web": {
+  "signed_in": true,
+  "count": 2,
+  "items": [
+   {
+    "asset_id": "52024223239",
+    "market_hash_name": "Souvenir Charm | Budapest 2025 Highlight | karrigan vs Vitality on Overpass"
+   },
+   {
+    "asset_id": "53571193560",
+    "market_hash_name": "Souvenir Charm | Cologne 2026 Highlight | asap ACE"
+   }
+  ]
+ }
+}

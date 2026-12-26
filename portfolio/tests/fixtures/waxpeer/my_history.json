@@ -1,0 +1,10 @@
+{"success": true, "trades": [
+  {"id": 5501, "trade_id": "wt-1", "item_id": "4", "name": "AK-47 | Redline (Field-Tested)",
+   "market_name": "AK-47 | Redline (Field-Tested)", "price": 15000, "give_amount": 14250, "float": 0.22,
+   "status": 5, "action": "sell", "date": "2026-09-22T08:00:00.000Z", "created": "2026-09-22T07:50:00.000Z",
+   "is_released": true, "release_date": "2026-09-30T08:00:00.000Z"},
+  {"id": 5502, "trade_id": "wt-2", "item_id": "2003", "name": "Kilowatt Case", "market_name": "Kilowatt Case",
+   "price": 1100, "give_amount": 1100, "float": null, "status": 5, "action": "buy",
+   "date": "2026-09-23T08:00:00.000Z", "created": "2026-09-23T07:55:00.000Z", "is_released": true,
+   "release_date": null}
+], "transactions": []}

@@ -1,0 +1,122 @@
+{
+  "id": "waxpeer",
+  "title": "Waxpeer",
+  "homepage": "https://waxpeer.com",
+  "docs_url": "https://docs.waxpeer.com/",
+  "documented": true,
+  "checked": "2026-10-01",
+  "logo": {
+    "bundled": "waxpeer.png",
+    "fallback_letter": "W",
+    "color": "#1f9d55"
+  },
+  "auth": {
+    "style": "query",
+    "param": "api",
+    "fields": [
+      {
+        "name": "api_key",
+        "label": "API key"
+      }
+    ],
+    "format": "Pass your key as the query parameter api. This is not a Bearer token. (GET https://api.waxpeer.com/v1/user?api={{API_KEY}})",
+    "source": "https://docs.waxpeer.com/authentication",
+    "key_shape": {
+      "parts": 1,
+      "hint": "one key (Waxpeer's docs don't give its length or characters)",
+      "source": "https://docs.waxpeer.com/authentication"
+    }
+  },
+  "base_url": "https://api.waxpeer.com",
+  "rate_limits": [
+    {
+      "scope": "Every request (our own limit)",
+      "requests": 1,
+      "per_s": 10,
+      "documented": false,
+      "why": "Waxpeer's docs give no rate limit (authentication, prices, user pages and llms.txt read 2026-10-01). One request per 10 s is our own cautious limit: the app needs one request for every price (the prices endpoint is bulk, reused for 5 minutes) and one for a key check, and it stays far below DMarket's documented 6 per second.",
+      "source": "https://docs.waxpeer.com/"
+    }
+  ],
+  "retry_after": "not documented; honoured if sent. A 429 starts the usual wait.",
+  "fees": [],
+  "fees_note": "Waxpeer's sale fee is per account (GET /v1/user's sell_fees, e.g. 0.95 = 95% paid out) and not in its public docs as a figure. Check your Waxpeer key in Settings and its sell_fees gives after fees and P/L; until then a Waxpeer view shows value only.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/v1/prices",
+      "auth": false,
+      "bulk": true,
+      "params": {
+        "game": "csgo"
+      },
+      "cache_s": 300,
+      "why_cache": "Our own: Waxpeer documents no caching; one bulk read is reused for 5 minutes.",
+      "source": "https://docs.waxpeer.com/api/buy-items/prices",
+      "mapping": {
+        "rows": "items",
+        "item_key": "name",
+        "icon": "img",
+        "points": [
+          {
+            "kind": "ask",
+            "price": "min",
+            "transform": "mills_to_units",
+            "currency_fixed": "USD",
+            "quantity": "count"
+          }
+        ]
+      }
+    },
+    "sales_history": null,
+    "listings": {
+      "method": "GET",
+      "path": "/v2/search-items-by-name",
+      "auth": true,
+      "per_item": true,
+      "params": {
+        "name": "{name}",
+        "game": "csgo"
+      },
+      "why": "Floats (30 Oct 2026): one item's cheapest listings, up to 50 in price order, each with float, phase and item_id; price 1000 = $1.00. No pattern and no inspect link in the reply. 20 a minute (documented, shared with the other search-by-name endpoints). Read only when owner asks in Market Search's Floats panel.",
+      "source": "https://docs.waxpeer.com/api/buy-items/search-items-by-name-v2.md"
+    },
+    "fees": null,
+    "whoami": {
+      "method": "GET",
+      "path": "/v1/user",
+      "auth": true,
+      "source": "https://docs.waxpeer.com/api/user/user",
+      "account_fee": {
+        "field": "user.sell_fees",
+        "meaning": "the fraction of a sale paid out to you (0.95 = a 5% fee)",
+        "source": "https://docs.waxpeer.com/api/user/user"
+      }
+    },
+    "trades": {
+      "method": "POST",
+      "path": "/v1/my-history",
+      "auth": true,
+      "body": {
+        "skip": "{skip}",
+        "start": "{since_iso}",
+        "sort": "ASC"
+      },
+      "own_limit": {
+        "requests": 1,
+        "per_s": 10,
+        "documented": false,
+        "why": "Waxpeer documents no limit; its own labelled 1 request per 10 s applies."
+      },
+      "path_note": "Waxpeer's my-history page heads the endpoint POST /v1/my-history, while its sidebar says /v1/user/my-history. The app uses the path stated on the endpoint itself (docs.waxpeer.com/api/user/my-history, read 2026-10-02).",
+      "why": "Your trades: id, item_id (the Steam asset id), name, price and give_amount (1000 = $1), action buy / sell, status, date. Read from the last stored date on.",
+      "source": "https://docs.waxpeer.com/api/user/my-history"
+    },
+    "purchases": null
+  },
+  "missing": {
+    "sales_history": "Not used for valuing holdings yet.",
+    "fees": "Waxpeer's fee is per account (sell_fees in GET /v1/user); no fee endpoint or published figure.",
+    "purchases": "Waxpeer's purchases come in my-history (Your trades)."
+  }
+}

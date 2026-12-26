@@ -1,0 +1,70 @@
+{
+  "id": "lisskins",
+  "title": "LIS-SKINS",
+  "short_title": "LIS-SKINS",
+  "homepage": "https://lis-skins.com",
+  "docs_url": "https://lis-skins.stoplight.io/docs/lis-skins/l6th4ko9av64c-json-price-lists",
+  "documented": true,
+  "checked": "2026-11-01",
+  "logo": {
+    "fallback_letter": "L",
+    "color": "#6643e8"
+  },
+  "auth": null,
+  "base_url": "https://lis-skins.com",
+  "requires": {
+    "accept_encoding": "gzip",
+    "source": "https://lis-skins.stoplight.io/docs/lis-skins/l6th4ko9av64c-json-price-lists"
+  },
+  "rate_limits": [
+    {
+      "scope": "Every request",
+      "requests": 200,
+      "per_s": 60,
+      "source": "https://lis-skins.stoplight.io/docs/lis-skins/jv12mbf8b11v7-rate-limiting",
+      "quote": "Base rate limit for requests: 200 requests/per minute"
+    }
+  ],
+  "retry_after": "documented: retry-after (seconds to retry) on a 429",
+  "fees": [],
+  "fees_note": "LIS-SKINS sells to you; its own pages read 1 Nov 2026 give no fee for selling there.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/market_export_json/csgo.json",
+      "auth": false,
+      "bulk": true,
+      "cache_s": 300,
+      "why_cache": "Our own: LIS-SKINS documents no caching; reused for 5 minutes.",
+      "history": "tracked",
+      "why_history": "1 Nov 2026: a history only for the items you hold or watch; every other item keeps its latest price (Market Search, Browse), so the database stays small.",
+      "units_check": true,
+      "currency_documented": false,
+      "why_currency": "LIS-SKINS' docs give 'price': 1.07 with no currency. Taken as US dollars (the site's own currency; on 1 Nov 2026 its list was 0.98 times White.market's dollar prices for 12,443 items), and every read is checked against the other marketplaces before it is used.",
+      "source": "https://lis-skins.stoplight.io/docs/lis-skins/l6th4ko9av64c-json-price-lists",
+      "why": "'A short list grouped by availability, without skin IDs, containing price, quantity, and unlock price information': unlocked_price is the cheapest copy you can trade now (the Asking price), count the copies listed.",
+      "mapping": {
+        "rows": "",
+        "item_key": "name",
+        "points": [
+          {
+            "kind": "ask",
+            "price": "unlocked_price",
+            "currency_fixed": "USD",
+            "quantity": "count"
+          }
+        ]
+      }
+    },
+    "sales_history": null,
+    "listings": null,
+    "fees": null,
+    "whoami": null,
+    "trades": null,
+    "purchases": null
+  },
+  "missing": {
+    "whoami": "Prices need no key; its API key is for buying.",
+    "fees": "LIS-SKINS sells to you: no sale fee to model."
+  }
+}

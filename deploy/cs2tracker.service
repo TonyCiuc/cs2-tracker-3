@@ -1,0 +1,50 @@
+# CS2 Tracker (with its Portfolio) as a systemd service (Raspberry Pi / Debian).
+# install-pi.sh fills in the @...@ values and copies this to
+# /etc/systemd/system/cs2tracker.service. Settings live in /etc/cs2tracker.env
+# (port, bind address, allowed names; no secrets).
+#
+# LAN access: by default the app listens on 127.0.0.1 (this Pi only).
+# To reach it from other devices on your home network, edit
+# /etc/cs2tracker.env and set
+#     CS2T_HOST=0.0.0.0
+#     CS2T_ALLOWED_HOSTS=raspberrypi.local,192.168.1.50   (the names you browse to)
+# then: sudo systemctl restart cs2tracker
+# Only do this on a network you trust: the app has no login of its own.
+
+[Unit]
+StartLimitIntervalSec=0
+Description=CS2 Tracker (prices, inventory and Portfolio, port 5000)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@RUN_USER@
+Group=@RUN_GROUP@
+WorkingDirectory=@APP_DIR@
+EnvironmentFile=/etc/cs2tracker.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -X utf8 @APP_DIR@/app/server.py
+Restart=always
+RestartSec=10
+UMask=0077
+
+# Hardening: read-only system and home; the app folder (code + its data) is
+# the only writable place, and only this service user can read it.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=@APP_DIR@
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

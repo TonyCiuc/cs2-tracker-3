@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Track2-Portfolio marketplace manifest",
+  "type": "object",
+  "required": ["id", "title", "homepage", "docs_url", "documented", "checked", "logo", "auth", "capabilities", "rate_limits", "fees"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_]{2,32}$"},
+    "title": {"type": "string"},
+    "homepage": {"type": "string", "pattern": "^https://"},
+    "docs_url": {"type": "string", "pattern": "^https://"},
+    "documented": {"type": "boolean"},
+    "checked": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "logo": {"type": "object", "required": ["fallback_letter", "color"],
+             "properties": {"bundled": {"type": "string", "pattern": "^[a-z0-9_-]+[.](svg|png)$"},
+                            "fallback_letter": {"type": "string", "pattern": "^.$"},
+                            "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"}}},
+    "auth": {"type": ["object", "null"],
+             "properties": {"style": {"enum": ["basic", "header", "query", "dmarket_ed25519", "none"]},
+                            "param": {"type": "string"},
+                            "fields": {"type": "array", "items": {"type": "object", "required": ["name", "label"]}},
+                            "header": {"type": "string"},
+                            "source": {"type": "string", "pattern": "^https://"}}},
+    "base_url": {"type": "string", "pattern": "^https://"},
+    "requires": {"type": "object"},
+    "rate_limits": {"type": "array", "items": {"type": "object", "required": ["scope", "requests", "per_s", "source"],
+                    "properties": {"requests": {"type": "integer"}, "per_s": {"type": "number"},
+                                   "documented": {"type": "boolean"}, "why": {"type": "string"},
+                                   "source": {"type": "string", "pattern": "^https://"}}}},
+    "fees": {"type": "array", "items": {"type": "object", "required": ["kind", "pct", "source", "checked"],
+             "properties": {"source": {"type": "string", "pattern": "^https://"}}}},
+    "capabilities": {"type": "object",
+                     "properties": {"prices": {"$ref": "#/$defs/cap"}, "sales_history": {"$ref": "#/$defs/cap"},
+                                    "listings": {"$ref": "#/$defs/cap"}, "fees": {"$ref": "#/$defs/cap"}, "whoami": {"$ref": "#/$defs/cap"}, "trades": {"$ref": "#/$defs/cap"}, "purchases": {"$ref": "#/$defs/cap"}}}
+  },
+  "$defs": {
+    "cap": {"type": ["object", "null"], "required": ["method", "path", "auth", "source"],
+            "properties": {"method": {"enum": ["GET", "POST"]}, "path": {"type": "string", "pattern": "^/"},
+                           "auth": {"type": "boolean"}, "source": {"type": "string", "pattern": "^https://"},
+                           "params": {"type": "object"}, "mapping": {"type": "object"},
+                           "body": {"type": "object"},
+                           "batch": {"type": "object", "required": ["max"], "properties": {"max": {"type": "integer"}}}}}
+  }
+}

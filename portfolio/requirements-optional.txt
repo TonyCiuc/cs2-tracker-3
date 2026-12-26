@@ -1,0 +1,3 @@
+# Optional: Skinport sends prices Brotli-compressed; without this the app
+# sends nothing to Skinport and Fetch status says why. (Pi: apt install python3-brotli)
+brotli

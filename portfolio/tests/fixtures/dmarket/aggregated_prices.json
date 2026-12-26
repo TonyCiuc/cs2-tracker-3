@@ -1,0 +1,13 @@
+{
+  "aggregatedPrices": [
+    {"title": "AK-47 | Redline (Field-Tested)", "orderBestPrice": {"Currency": "USD", "Amount": "1490"}, "orderCount": "212",
+     "offerBestPrice": {"Currency": "USD", "Amount": "1612"}, "offerCount": "87"},
+    {"title": "Kilowatt Case", "orderBestPrice": {"Currency": "USD", "Amount": "48"}, "orderCount": "5120",
+     "offerBestPrice": {"Currency": "USD", "Amount": "52"}, "offerCount": "3301"},
+    {"title": "AWP | Asiimov (Battle-Scarred)", "orderBestPrice": {"Currency": "USD", "Amount": "6800"}, "orderCount": "40",
+     "offerBestPrice": {"Currency": "USD", "Amount": "7350"}, "offerCount": "19"},
+    {"title": "Revolution Case", "orderBestPrice": {"Currency": "USD", "Amount": "60"}, "orderCount": "900",
+     "offerBestPrice": {"Currency": "USD", "Amount": "0"}, "offerCount": "0"}
+  ],
+  "nextCursor": ""
+}

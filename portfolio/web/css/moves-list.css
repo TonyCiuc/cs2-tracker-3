@@ -1,0 +1,115 @@
+/* The Moves tab (js/moves-list.js, 22 Nov 2026): Market Search's bar, filters and cards (vendor/app.css .ms-*),
+   with the move under each card's price. The shared tokens and parts (vendor/tokens.css, kit.css), so it looks
+   as Market Search does in every colour scheme. 44 px targets on a touch screen, no text under 13 px,
+   no sideways scroll at 360 px. */
+.mvl { display: block; min-width: 0; color: var(--t0);
+  /* js/moves.js's graphs read these (as on its own lists) */
+  --pm-line: var(--line2); --pm-soft: var(--s3); --pm-text: var(--t0); --pm-dim: var(--t2); --pm-acc: var(--acc);
+  --pm-upc: var(--up); --pm-downc: var(--down); --pm-bg: var(--s2); }
+.mvl-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 10px; }
+.mvl-title { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 17px; font-weight: 700; color: var(--t0); }
+.mvl-title i { color: var(--acc); font-size: 20px; }
+.mvl-note { margin: 4px 0 0; color: var(--t2); font-size: 14px; line-height: 1.45; }
+.mvl-bar .mvl-find { flex: 1 1 260px; width: auto; max-width: 560px; }
+.mvl-bar .mvl-find input { width: 0; }
+.mvl-nf, .mvl-n { font-variant-numeric: tabular-nums; }
+.mvl-n { color: var(--t2); font-weight: 500; }
+.k-chip[aria-pressed="true"] .mvl-n { color: inherit; }
+.mvl-row { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 0 0 12px; }
+.mvl-seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.mvl-seg .k-chip { min-height: 36px; }
+.mvl-upc i { color: var(--up); }
+.mvl-downc i { color: var(--down); }
+.mvl-active { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 12px; }
+.mvl-active[hidden] { display: none; }
+.mvl-active .k-chip i { font-size: 15px; }
+.mvl-clear { min-height: 36px; }
+
+.mvl-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.mvl-body.mvl-with-filters { grid-template-columns: 228px minmax(0, 1fr); }
+.mvl-filters { display: flex; flex-direction: column; gap: 14px; align-self: start; min-width: 0; padding: 14px;
+  border-radius: var(--rad); border: 1px solid var(--line); background: var(--s1); }
+.mvl-filters[hidden] { display: none; }
+.mvl-group h3 { margin: 0 0 8px; font-size: 13px; font-weight: 650; letter-spacing: .05em; text-transform: uppercase; color: var(--t2); }
+.mvl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.mvl-chips .k-chip { min-height: 32px; padding: 0 10px; font-size: 13px; }
+.mvl-chips.mvl-long { max-height: 232px; overflow-y: auto; padding-right: 2px; }
+.mvl-range { display: flex; align-items: center; gap: 6px; color: var(--t2); }
+.mvl-range input { flex: 1; width: 0; min-width: 0; min-height: 34px; padding: 0 10px; border-radius: var(--rad-sm);
+  border: 1px solid var(--line2); background: var(--s3); color: var(--t0); font: 14px var(--font); }
+.mvl-range input:focus-visible { outline: none; border-color: var(--acc-line); box-shadow: var(--ring); }
+.mvl-hint { margin: 6px 0 0; font-size: 13px; line-height: 1.45; color: var(--t2); }
+.mvl-main { min-width: 0; }
+.mvl.mvl-busy .mvl-grid { opacity: .6; transition: opacity .15s; }
+
+.mvl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 12px; }
+.mvl-card { position: relative; --mvl-pic-h: 96px; display: flex; flex-direction: column; min-width: 0; border-radius: var(--rad);
+  border: 1px solid var(--line); background: var(--s3); overflow: hidden; transition: border-color var(--dur) var(--ease); }
+.mvl-card:hover { border-color: var(--line2); }
+.mvl-open { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 10px 12px 10px; border: 0;
+  background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.mvl-open:focus-visible { outline: none; box-shadow: inset var(--ring); border-radius: var(--rad); }
+.mvl-tags { display: flex; gap: 5px; height: 22px; overflow: hidden; }
+.mvl-tag { padding: 1px 7px; border-radius: var(--pill); background: var(--s4); color: var(--t1); font-size: 13px; font-weight: 600; line-height: 20px; white-space: nowrap; }
+.mvl-tag.mvl-st { box-shadow: inset 3px 0 0 var(--r-stattrak); }
+.mvl-tag.mvl-sv { box-shadow: inset 3px 0 0 var(--r-souvenir); }
+.mvl-tag.mvl-star { color: var(--r-gold); }
+.mvl-pic { display: grid; grid-template: 100% / 100%; place-items: center; height: var(--mvl-pic-h); margin: 4px 0; border-radius: var(--rad-sm);
+  background: radial-gradient(ellipse at 50% 60%, var(--s4), transparent 70%); }
+.mvl-pic img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.mvl-pic .mvl-img { float: none; width: 100%; height: 100%; margin: 0; background: none; object-fit: contain; }
+.mvl-weapon { min-height: 18px; font-size: 13px; color: var(--t2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mvl-skin { font-size: 15px; font-weight: 650; color: var(--t0); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mvl-col { height: 18px; line-height: 18px; font-size: 13px; color: var(--t2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mvl-best { margin-top: 4px; font-size: 13px; color: var(--t2); }
+.mvl-best b { margin-right: 3px; font-size: 19px; font-weight: 750; letter-spacing: -.01em; color: var(--t0); font-variant-numeric: tabular-nums; }
+.mvl-fb { font-size: 13px; color: var(--warn); }
+/* the move: under the price, a line kept on every card so the cards line up */
+.mvl-mv { display: grid; gap: 2px; margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line); }
+.mvl-move { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.mvl-move b { margin-right: 4px; font-size: 16px; font-weight: 750; }
+.mvl-move.pm-up { color: var(--up); }
+.mvl-move.pm-down { color: var(--down); }
+.mvl-move.mvl-flat { color: var(--t2); }
+.mvl-from { font-size: 13px; color: var(--t2); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.mvl-mv .pm-g { width: 100%; height: 30px; margin-top: 2px; }
+.mvl-own { display: flex; flex-direction: column; gap: 0; margin-top: 6px; font-size: 13px; color: var(--t2); font-variant-numeric: tabular-nums; }
+.mvl-own span:first-child { color: var(--t1); }
+
+.mvl-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 12px;
+  color: var(--t2); font-size: 14px; font-variant-numeric: tabular-nums; }
+.mvl-foot[hidden], .mvl-foot [hidden] { display: none; }
+.mvl-basis { margin: 12px 0 0; font-size: 13px; line-height: 1.45; color: var(--t2); }
+.mvl-empty { margin: 12px auto; grid-column: 1 / -1; }
+
+@media (pointer: coarse) {
+  .mvl-chips .k-chip, .mvl-seg .k-chip, .mvl-range input, .mvl-active .k-chip, .mvl-clear, .mvl-foot .k-btn { min-height: 44px; }
+  .mvl .mvl-range input { height: 44px; }
+}
+@media (max-width: 900px) {
+  .mvl-body.mvl-with-filters { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .mvl .mvl-bar { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding: 0; }   /* over kit.css's one scrolling line */
+  .mvl .mvl-bar .mvl-find { flex: 1 1 100%; width: auto; min-width: 0; max-width: none; }
+  .mvl-bar .k-select { flex: 1; }
+  .mvl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .mvl-card { --mvl-pic-h: 80px; }
+  .mvl-open { padding: 8px 8px 10px; }
+  .mvl-chips .k-chip, .mvl-seg .k-chip, .mvl-range input, .mvl-active .k-chip, .mvl-clear, .mvl-foot .k-btn,
+  .mvl-bar .k-select, .mvl-bar .k-chip, .mvl-find { min-height: 44px; }
+  .mvl .mvl-range input { height: 44px; }   /* over the Portfolio's own input height */
+  .mvl-best b { font-size: 17px; }
+}
+
+/* The Portfolio on its own (not framed in the tracker): it follows the device's light or dark look with its
+   own colours (css/app.css), while the shared ones stay dark; so here the shared names point at its own. */
+:root:not(.embed) .mvl {
+  --t0: var(--text0); --t1: var(--text1); --t2: var(--text2); --t3: var(--text2);
+  --s1: var(--bg1); --s2: var(--bg2); --s3: var(--bg2); --s4: var(--bg3);
+  --line: var(--border); --line2: var(--border2);
+  --acc: var(--accent); --acc-2: var(--accent); --acc-ink: var(--accent-ink);
+  --acc-soft: color-mix(in srgb, var(--accent) 14%, transparent);
+  --acc-line: color-mix(in srgb, var(--accent) 45%, transparent);
+  --pm-text: var(--text0); --pm-dim: var(--text2); --pm-line: var(--border2); --pm-soft: var(--bg3);
+}

@@ -1,0 +1,71 @@
+{
+  "id": "whitemarket",
+  "title": "White.market",
+  "short_title": "White.market",
+  "homepage": "https://white.market",
+  "docs_url": "https://api.white.market/docs_partner/5-skins-buy/prices.html",
+  "documented": true,
+  "checked": "2026-11-01",
+  "logo": {
+    "fallback_letter": "W",
+    "color": "#4a4f58"
+  },
+  "auth": null,
+  "base_url": "https://export.white.market",
+  "requires": {
+    "accept_encoding": "gzip",
+    "source": "https://api.white.market/docs_partner/5-skins-buy/prices.html"
+  },
+  "rate_limits": [
+    {
+      "scope": "Every request (our own limit)",
+      "requests": 1,
+      "per_s": 10,
+      "documented": false,
+      "why": "White.market's export page gives no rate limit (read 1 Nov 2026). One request per 10 s is our own cautious limit, as for Waxpeer: the app needs one request for every price, every 10 minutes.",
+      "source": "https://api.white.market/docs_partner/5-skins-buy/prices.html"
+    }
+  ],
+  "retry_after": "not documented; honoured if sent",
+  "fees": [],
+  "fees_note": "White.market's own pages read 1 Nov 2026 give no sale-fee figure (review sites say 5%). If you sell there, type its fee in Settings, Marketplaces.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/v1/prices/730.json",
+      "auth": false,
+      "bulk": true,
+      "cache_s": 300,
+      "why_cache": "Our own: the export is a snapshot a few minutes old (its docs); reused for 5 minutes.",
+      "history": "tracked",
+      "why_history": "1 Nov 2026: a history only for the items you hold or watch; every other item keeps its latest price (Market Search, Browse), so the database stays small.",
+      "units_check": true,
+      "source": "https://api.white.market/docs_partner/5-skins-buy/prices.html",
+      "why": "'price - price value in USD'; 'The key of a record is the pair (market_hash_name, paint_index)': a Doppler's phases are rows of their own, so the cheapest row is the item's price (min_per_item) and market_product_count is added up as the listed count.",
+      "mapping": {
+        "rows": "",
+        "item_key": "market_hash_name",
+        "min_per_item": true,
+        "points": [
+          {
+            "kind": "ask",
+            "price": "price",
+            "transform": "str_to_float",
+            "currency_fixed": "USD",
+            "quantity": "market_product_count"
+          }
+        ]
+      }
+    },
+    "sales_history": null,
+    "listings": null,
+    "fees": null,
+    "whoami": null,
+    "trades": null,
+    "purchases": null
+  },
+  "missing": {
+    "whoami": "Prices need no key; its partner token is for buying and selling.",
+    "fees": "No fee endpoint or published figure on its own pages."
+  }
+}

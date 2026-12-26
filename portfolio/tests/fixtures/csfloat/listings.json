@@ -1,0 +1,8 @@
+[
+  {"id": "100000000000000001", "created_at": "2026-09-20T10:00:00.000Z", "type": "buy_now", "price": 1655, "state": "listed",
+   "seller": {"steam_id": "76561190000000099"},
+   "item": {"asset_id": "30000000001", "def_index": 7, "paint_index": 282, "paint_seed": 1, "float_value": 0.21,
+            "market_hash_name": "AK-47 | Redline (Field-Tested)", "item_name": "AK-47 | Redline", "wear_name": "Field-Tested",
+            "is_stattrak": false, "is_souvenir": false, "scm": {"price": 1720, "volume": 300}},
+   "is_seller": false, "min_offer_price": 1500, "max_offer_discount": 1000, "is_watchlisted": false, "watchers": 2}
+]

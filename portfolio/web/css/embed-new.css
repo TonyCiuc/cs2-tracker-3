@@ -1,0 +1,46 @@
+/* embed-new.css -- the Portfolio framed inside the tracker's NEW look
+   (spec .scratch/portfolio-merge Q1/Q3). This app's own tokens re-pointed at
+   the shared tokens (via kit.css), plus the new look's corner radii and page
+   title. Loaded only with ?embed=new (index.html). */
+
+/* Colours, fonts and the Inter face come from /vendor/tokens.css (loaded after
+   this file), and kit.css points this app's own token names (--bg0, --text0,
+   --accent ...) at them, dark and light, in every colour scheme. Only what is
+   this app's own stays here. */
+:root.embed-new { --radius: 9px; --radius-lg: 14px; color-scheme: dark; }
+:root.embed-new[data-theme="light"] {
+  --ser-0: #2a78d6; --ser-1: #eb6834; --ser-2: #1baf7a; --ser-3: #eda100; --ser-4: #e87ba4; --ser-5: #4a3aa7; --ser-6: #5c6573;
+  color-scheme: light;
+}
+
+/* the tracker's sidebar and top bar replace this app's own */
+.embed .topbar { display: none; }
+/* the sidebar has its own Unboxings item */
+
+/* fill the tracker's content area, aligned with its other pages */
+.embed body { background: var(--bg0); }
+.embed main { max-width: none; padding: 2px 2px 40px; }
+.embed .k-title { margin: 4px 0 20px; }
+/* the frame is only the content area: number cards four across from the
+   width the tracker's own pages do (its 1100 px less the sidebar) */
+@media (min-width: 860px) { .embed .k-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.embed .card, .embed .empty { box-shadow: 0 1px 2px rgba(0, 0, 0, .18); }
+.embed[data-theme="light"] .card, .embed[data-theme="light"] .empty { box-shadow: 0 1px 2px rgba(20, 24, 40, .06); }
+
+/* UI redesign 2, step 3: inside the tracker's Settings page, one section's
+   cards at a time (#settings/<section>, app.js); the page has its own title */
+html[data-set-sec] #tab-settings > .k-title { display: none; }
+html[data-set-sec="start"] #tab-settings > [data-sec]:not([data-sec="start"]),
+html[data-set-sec="accounts"] #tab-settings > [data-sec]:not([data-sec="accounts"]),
+html[data-set-sec="markets"] #tab-settings > [data-sec]:not([data-sec="markets"]),
+html[data-set-sec="safety"] #tab-settings > [data-sec]:not([data-sec="safety"]),
+html[data-set-sec="help"] #tab-settings > [data-sec]:not([data-sec="help"]) { display: none; }
+html[data-set-sec] main { padding: 0 2px 8px; }
+html[data-set-sec] body { background: transparent; }
+.set-more > summary { cursor: pointer; font-weight: 600; color: var(--text1); min-height: 44px; display: flex; align-items: center; }
+.set-flash { animation: set-flash 1.6s ease; }
+@keyframes set-flash { 0%, 40% { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent); } 100% { box-shadow: none; } }
+
+/* UI redesign 2, step 4: the one Connect card (kit.css .k-empty) sits bare in its box */
+.embed .empty.connect:has(.k-empty) { background: none; border: 0; box-shadow: none; padding: 0; }
+.embed .empty.connect .k-empty .empty-title { margin: 0; font-size: 18px; color: var(--t0); }

@@ -1,0 +1,81 @@
+/* Marketplace badges and the one-marketplace item chart (js/mkstrip.js).
+   Used by the Portfolio (app.css tokens) and the tracker page (vendor/app.css
+   tokens): each colour names both, the Portfolio's first. */
+.mks, .mkc { --mk-line: var(--border2, var(--line2, rgba(127,127,127,.3)));
+  --mk-soft: var(--bg3, var(--s3, rgba(127,127,127,.12)));
+  --mk-text: var(--text0, var(--t0, inherit)); --mk-dim: var(--text2, var(--t2, #8e93a4));
+  --mk-acc: var(--accent, var(--acc, #e8a225)); --mk-up: var(--up, #3ecf72); --mk-down: var(--down, #ef7b7b);
+  --mk-info: var(--info, #4a9eff); --mk-bg: var(--bg2, var(--s2, #1c1e27)); }
+
+.mks { display: inline-flex; flex-wrap: wrap; gap: 2px; align-items: center; }
+.mks-b { min-width: 40px; min-height: 44px; padding: 0 6px; display: inline-flex; align-items: center; justify-content: center;
+  background: transparent; border: 1px solid transparent; border-radius: 10px; cursor: pointer; color: inherit; }
+.mks-b .mk-logo { border-radius: 6px; display: block; opacity: .9; transition: opacity .12s, transform .12s; }
+.mks-b:hover .mk-logo { opacity: 1; transform: translateY(-1px); }
+.mks-b.pri .mk-logo { box-shadow: 0 0 0 2px var(--mk-bg), 0 0 0 3.5px var(--mk-acc); }
+.mks-b.on { background: var(--mk-soft); border-color: var(--mk-line); }
+.mks-b.none .mk-logo { opacity: .3; filter: grayscale(1); }
+.mks-b:focus-visible { outline: 2px solid var(--mk-acc); outline-offset: 1px; }
+.mk-logo { flex: none; }
+/* a marketplace with no bundled logo: its letter, never under 13 px (1 Nov 2026: Market.CSGO, LIS-SKINS ...) */
+.mk-badge { display: inline-grid; place-items: center; color: #fff; font-weight: 700; font-size: 13px; line-height: 1; }
+.mk-letter { display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; background: var(--mk-c);
+  color: #fff; font-weight: 700; font-size: 13px; }
+.mk-dim { color: var(--mk-dim); }
+.mk-up { color: var(--mk-up); }
+.mk-down { color: var(--mk-down); }
+.mk-pill { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--mk-line); color: var(--mk-dim); }
+.mk-row-line { display: block; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+
+/* the chart */
+.mkc { position: relative; color: var(--mk-text); }
+.mkc-head { display: grid; gap: 4px; margin-bottom: 8px; }
+.mkc-mk { display: flex; align-items: center; gap: 8px; }
+.mkc-mk .mk-logo { border-radius: 6px; }
+.mkc-big { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.mkc-big small { font-size: 13px; font-weight: 400; color: var(--mk-dim); letter-spacing: 0; }
+.mkc-chg { font-weight: 600; font-variant-numeric: tabular-nums; }
+.mkc-chg .mk-dim { font-weight: 400; margin-left: 4px; }
+.mkc-hl { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.mkc-ctl { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; margin: 4px 0; }
+.mkc-rng { display: inline-flex; border: 1px solid var(--mk-line); border-radius: 10px; overflow: hidden; }
+.mkc-rng button { min-width: 44px; min-height: 44px; background: transparent; border: 0; color: var(--mk-dim); cursor: pointer; font: inherit; font-size: 13px; }
+.mkc-rng button[aria-pressed="true"] { background: var(--mk-soft); color: var(--mk-text); font-weight: 600; }
+.mkc-plot { width: 100%; }
+.mkc-svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.mkc-svg:focus-visible { outline: 2px solid var(--mk-acc); outline-offset: 2px; }
+.mkc-grid { stroke: var(--mk-line); stroke-width: 1; opacity: .5; }
+.mkc-axis { fill: var(--mk-dim); font-size: 11px; font-variant-numeric: tabular-nums; }
+.mkc-area { fill: var(--mk-info); opacity: .14; }
+.mkc-line { fill: none; stroke: var(--mk-info); stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; }
+.mkc-bridge { fill: none; stroke: var(--mk-dim); stroke-width: 1.5; stroke-dasharray: 1 4; stroke-linecap: round; }
+.mkc-paid { stroke: var(--mk-acc); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.mkc-paid-t { fill: var(--mk-acc); font-size: 11px; }
+.mkc-in { fill: var(--mk-up); stroke: var(--mk-bg); stroke-width: 2; }
+.mkc-out { stroke: var(--mk-down); stroke-width: 2.5; stroke-linecap: round; }
+.mkc-flag { fill: none; stroke: var(--warn, #facc15); stroke-width: 2; }
+.mkc-lone { fill: var(--mk-info); }
+.mkc-last { fill: var(--mk-info); stroke: var(--mk-bg); stroke-width: 2; }
+.mkc-cross { stroke: var(--mk-dim); stroke-width: 1; stroke-dasharray: 3 3; }
+.mkc-hov { fill: var(--mk-bg); stroke: var(--mk-info); stroke-width: 2.5; }
+.mkc-tip { position: absolute; z-index: 5; max-width: 260px; padding: 8px 10px; border-radius: 10px; background: var(--mk-bg);
+  border: 1px solid var(--mk-line); box-shadow: 0 6px 20px rgba(0,0,0,.25); font-size: 12.5px; line-height: 1.45; pointer-events: none; }
+.mkc-tip.mkc-tip-below { position: static; max-width: none; margin-top: 6px; box-shadow: none; }
+.mkc-tip-t { color: var(--mk-dim); font-size: 12px; }
+.mkc-tip-v { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.mkc-key { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; margin-top: 6px; }
+.mkc-key i { display: inline-block; width: 16px; height: 0; vertical-align: middle; margin-right: 5px; }
+.mkc-k-line { border-top: 2.5px solid var(--mk-info); }
+.mkc-k-paid { border-top: 2px dashed var(--mk-acc); }
+.mkc-k-gap { border-top: 2px dotted var(--mk-dim); }
+.mkc-key i.mkc-k-in { width: 9px; height: 9px; border-radius: 50%; background: var(--mk-up); }
+.mkc-key i.mkc-k-out { width: 10px; height: 10px; background: linear-gradient(45deg, transparent 42%, var(--mk-down) 42% 58%, transparent 58%),
+  linear-gradient(-45deg, transparent 42%, var(--mk-down) 42% 58%, transparent 58%); }
+.mkc-empty { padding: 28px 8px; text-align: center; }
+.mkc-note { font-size: 12px; margin-top: 4px; }
+.mkc-table { margin-top: 8px; }
+.mkc-table summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.mkc-table-wrap { max-height: 280px; overflow: auto; }
+.mkc-table table { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.mkc-table th, .mkc-table td { padding: 4px 6px; border-bottom: 1px solid var(--mk-line); text-align: left; }
+.mkc-table .num { text-align: right; }

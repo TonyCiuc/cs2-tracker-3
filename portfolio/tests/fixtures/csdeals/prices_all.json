@@ -1,0 +1,35 @@
+{
+ "generated_at": "2026-11-01T03:20:00Z",
+ "prices": [
+  {
+   "app_id": 730,
+   "market_hash_name": "AK-47 | Redline (Field-Tested)",
+   "market_price": 1702,
+   "recommended_price": 1650,
+   "lowest_listing_price": 1599,
+   "updated_at": "2026-11-01T03:19:00Z",
+   "stock": 14,
+   "listing_count": 14
+  },
+  {
+   "app_id": 730,
+   "market_hash_name": "Kilowatt Case",
+   "market_price": 59,
+   "recommended_price": 55,
+   "lowest_listing_price": 52,
+   "updated_at": "2026-11-01T03:19:00Z",
+   "stock": 420,
+   "listing_count": 420
+  },
+  {
+   "app_id": 730,
+   "market_hash_name": "Revolution Case",
+   "market_price": 18,
+   "recommended_price": 17,
+   "lowest_listing_price": null,
+   "updated_at": null,
+   "stock": 0,
+   "listing_count": 0
+  }
+ ]
+}

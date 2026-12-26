@@ -1,0 +1,93 @@
+HOW TO ADD THE DATABASE TO THE APP
+==================================
+
+WHAT THE FILES ARE
+------------------
+cs2tracker-merged.zip          The app only. No history at all - it starts
+                               collecting from the moment you first run it.
+
+cs2tracker-backup-<date>.zip   The app PLUS cs2tracker.db, which holds every
+                               price this app has recorded. Keep this one to
+                               yourself: it also carries Case-ROI data from
+                               csroi.com and anything you have loaded.
+
+cs2tracker-share-<date>.zip    The app PLUS a cleaned cs2tracker.db: the Steam
+                               and Skinport price history only. Safe to send.
+
+cs2tracker.db                  The database itself. One file. Everything the
+                               app has ever recorded lives in it.
+
+.dbsnapshot-*.db-wal / -shm    Nothing. Leftovers from an older build of the
+                               backup tool. Safe to delete.
+
+
+MOVING TO YOUR OWN LAPTOP  (you want everything)
+------------------------------------------------
+1. Close the app on BOTH machines.
+2. Unzip cs2tracker-backup-<date>.zip on the laptop.
+3. Done. cs2tracker.db is already in the right place - the same folder as
+   app/ and web/. Start the app; all your history is there.
+
+If you already have the app on the laptop and only want the data:
+   Close the app, then copy cs2tracker.db from the zip into the app folder,
+   replacing the one already there.
+   !! That REPLACES the laptop's history. If it has recordings you want to
+      keep, use the merge below instead.
+
+
+GIVING IT TO A FRIEND  (he keeps his history and gains yours)
+-------------------------------------------------------------
+Send him cs2tracker-share-<date>.zip.
+
+If he has NO app yet:
+   Unzip it. Run it. He has your history from his first launch.
+
+If he ALREADY has the app and his own recordings:
+   1. Close the app.
+   2. Take cs2tracker.db out of the zip and put it somewhere temporary, e.g.
+      his Desktop. Do NOT overwrite his own file.
+   3. From inside the app folder, run:
+
+         python tools/import_db.py "C:\Users\him\Desktop\cs2tracker.db"
+
+   4. It prints how many rows it added. Nothing of his is deleted or
+      overwritten - rows he already has are skipped, and running it a second
+      time adds nothing.
+   5. Start the app.
+
+   Tested: a database with half the history gained 104,165 rows and kept
+   every one of its own.
+
+
+WHERE DOES cs2tracker.db GO?
+----------------------------
+Beside the app folders, not inside them:
+
+    cs2tracker\
+        app\
+        web\
+        tools\
+        data\
+        cs2tracker.db      <-- here
+
+If it is in the wrong place the app quietly makes a new empty one, so you
+will notice straight away: the History tab will be blank.
+
+
+CHECKING IT WORKED
+------------------
+Open the History tab and search for any case. If you see a chart with weeks
+of points, it worked. If it says no data, the file is in the wrong folder or
+the app was open while you copied it.
+
+
+A FEW THINGS WORTH KNOWING
+--------------------------
+* Always close the app before copying or merging. SQLite can be read by
+  several programs at once, but a copy taken mid-write can be incomplete.
+* The database in these zips was taken with SQLite's own backup API, so it is
+  consistent even though the app was running when it was made.
+* Case ROI is NOT in the shared copy. That is csroi.com's research, not ours
+  to pass on. The app re-fetches it in the background within a day.
+* The shared copy also has no holdings, no cached inventory and no settings -
+  prices only.

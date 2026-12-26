@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "user": {
+    "wallet": 0,
+    "id": "00000000-0000-4000-8000-000000000000",
+    "userid": 1,
+    "id64": "76561190000000001",
+    "avatar": "https://example.invalid/avatar.png",
+    "name": "FAKE USER",
+    "sell_fees": 0.95,
+    "can_p2p": false,
+    "tradelink": "https://example.invalid/tradeoffer",
+    "login": "fake",
+    "ref": "fake",
+    "sell_status": false,
+    "steam_api": "FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE",
+    "total_hold_amount": 0
+  }
+}

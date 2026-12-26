@@ -1,0 +1,57 @@
+[
+ {
+  "market_hash_name": "AK-47 | Redline (Field-Tested)",
+  "price": "15.990",
+  "market_product_link": "https://white.market/item?appId=730&nameHash=AK-47%20%7C%20Redline%20(Field-Tested)",
+  "market_product_count": 58,
+  "cheapest_asset_id": 1,
+  "cheapest_float": 0.3338,
+  "paint_index": "282",
+  "paint_seed": "1",
+  "inspect_link": null
+ },
+ {
+  "market_hash_name": "★ Karambit | Doppler (Factory New)",
+  "price": "1290.000",
+  "market_product_link": "",
+  "market_product_count": 3,
+  "cheapest_asset_id": 2,
+  "cheapest_float": 0.01,
+  "paint_index": "418",
+  "paint_seed": "2",
+  "inspect_link": null
+ },
+ {
+  "market_hash_name": "★ Karambit | Doppler (Factory New)",
+  "price": "1159.000",
+  "market_product_link": "",
+  "market_product_count": 2,
+  "cheapest_asset_id": 3,
+  "cheapest_float": 0.02,
+  "paint_index": "421",
+  "paint_seed": "3",
+  "inspect_link": null
+ },
+ {
+  "market_hash_name": "★ Karambit | Doppler (Factory New)",
+  "price": "6400.000",
+  "market_product_link": "",
+  "market_product_count": 1,
+  "cheapest_asset_id": 4,
+  "cheapest_float": 0.03,
+  "paint_index": "415",
+  "paint_seed": "4",
+  "inspect_link": null
+ },
+ {
+  "market_hash_name": "Kilowatt Case",
+  "price": "0.530",
+  "market_product_link": "",
+  "market_product_count": 900,
+  "cheapest_asset_id": 5,
+  "cheapest_float": null,
+  "paint_index": "0",
+  "paint_seed": "0",
+  "inspect_link": null
+ }
+]

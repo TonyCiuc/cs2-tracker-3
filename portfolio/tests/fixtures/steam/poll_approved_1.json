@@ -1,0 +1,10 @@
+{
+  "_note": "Fake tokens: valid JWT shape (Steam's spaced header, so they start eyAi), fake signature.",
+  "response": {
+    "refresh_token": "eyAidHlwIjogIkpXVCIsICJhbGciOiAiRWREU0EiIH0.eyJpc3MiOiJzdGVhbSIsInN1YiI6Ijc2NTYxMTkwMDAwMDAwMDAxIiwiYXVkIjpbIndlYiIsInJlbmV3IiwiZGVyaXZlIl0sImV4cCI6MTgwODAwMDAwMCwibmJmIjoxNzkwMDk5NDAwLCJpYXQiOjE3OTAxMDAwMDAsImp0aSI6IkZBS0UtUkVGUkVTSC1KVEktMDAwMSIsIm9hdCI6MTc5MDEwMDAwMCwicGVyIjoxLCJpcF9zdWJqZWN0IjoiMC4wLjAuMCIsImlwX2NvbmZpcm1lciI6IjAuMC4wLjAifQ.ZmFrZS1yZWZyZXNoLXNpZ25hdHVyZS0xLW5vdC1hLXJlYWwtdG9rZW4",
+    "access_token": "eyAidHlwIjogIkpXVCIsICJhbGciOiAiRWREU0EiIH0.eyJpc3MiOiJyOkZBS0UtSlRJIiwic3ViIjoiNzY1NjExOTAwMDAwMDAwMDEiLCJhdWQiOlsid2ViIl0sImV4cCI6MTc5MDE4NjQwMCwibmJmIjoxNzkwMDk5NDAwLCJpYXQiOjE3OTAxMDAwMDAsImp0aSI6IkZBS0UtQUNDRVNTLUpUSS0wMDAxIiwib2F0IjoxNzkwMTAwMDAwLCJydF9leHAiOjE4MDgwMDAwMDAsInBlciI6MH0.ZmFrZS1hY2Nlc3Mtc2lnbmF0dXJlLTEtbm90LWEtcmVhbC10b2tlbg",
+    "had_remote_interaction": true,
+    "account_name": "fake_user",
+    "new_guard_data": ""
+  }
+}

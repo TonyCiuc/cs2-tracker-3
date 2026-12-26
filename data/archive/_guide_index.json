@@ -1,0 +1,6951 @@
+[
+ {
+  "name": "Glock-18 | Gamma Doppler (Emerald)",
+  "weapon": "Glock-18",
+  "finish": "Gamma Doppler (Emerald)",
+  "rating": "I",
+  "def_index": 4,
+  "paint_index": 1119,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3437732108"
+  ]
+ },
+ {
+  "name": "Glock-18 | Steel Disruption",
+  "weapon": "Glock-18",
+  "finish": "Steel Disruption",
+  "rating": "I",
+  "def_index": 4,
+  "paint_index": 230,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Catacombs",
+  "weapon": "Glock-18",
+  "finish": "Catacombs",
+  "rating": "II",
+  "def_index": 4,
+  "paint_index": 399,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Death Rattle",
+  "weapon": "Glock-18",
+  "finish": "Death Rattle",
+  "rating": "II",
+  "def_index": 4,
+  "paint_index": 293,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Ocean Topo",
+  "weapon": "Glock-18",
+  "finish": "Ocean Topo",
+  "rating": "II",
+  "def_index": 4,
+  "paint_index": 1265,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Brass",
+  "weapon": "Glock-18",
+  "finish": "Brass",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 159,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Franklin",
+  "weapon": "Glock-18",
+  "finish": "Franklin",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 1016,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | High Beam",
+  "weapon": "Glock-18",
+  "finish": "High Beam",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 799,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2970531671",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3017441457"
+  ]
+ },
+ {
+  "name": "Glock-18 | Nuclear Garden",
+  "weapon": "Glock-18",
+  "finish": "Nuclear Garden",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 789,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3166487978"
+  ]
+ },
+ {
+  "name": "Glock-18 | Pink DDPAT",
+  "weapon": "Glock-18",
+  "finish": "Pink DDPAT",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 84,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Red Tire",
+  "weapon": "Glock-18",
+  "finish": "Red Tire",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 1079,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3073184828",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3404261441"
+  ]
+ },
+ {
+  "name": "Glock-18 | Synth Leaf",
+  "weapon": "Glock-18",
+  "finish": "Synth Leaf",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 732,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Trace Lock",
+  "weapon": "Glock-18",
+  "finish": "Trace Lock",
+  "rating": "III",
+  "def_index": 4,
+  "paint_index": 1357,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3656899678"
+  ]
+ },
+ {
+  "name": "Glock-18 | Coral Bloom",
+  "weapon": "Glock-18",
+  "finish": "Coral Bloom",
+  "rating": "IV",
+  "def_index": 4,
+  "paint_index": 1312,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Dragon Tattoo",
+  "weapon": "Glock-18",
+  "finish": "Dragon Tattoo",
+  "rating": "IV",
+  "def_index": 4,
+  "paint_index": 48,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Glock-18 | Fade",
+  "weapon": "Glock-18",
+  "finish": "Fade",
+  "rating": "IV",
+  "def_index": 4,
+  "paint_index": 38,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3227888401",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=672909152"
+  ]
+ },
+ {
+  "name": "Glock-18 | Moonrise",
+  "weapon": "Glock-18",
+  "finish": "Moonrise",
+  "rating": "IV",
+  "def_index": 4,
+  "paint_index": 694,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2568284498"
+  ]
+ },
+ {
+  "name": "Glock-18 | Reactor",
+  "weapon": "Glock-18",
+  "finish": "Reactor",
+  "rating": "IV",
+  "def_index": 4,
+  "paint_index": 367,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2639751826"
+  ]
+ },
+ {
+  "name": "Glock-18 | Teal Graf",
+  "weapon": "Glock-18",
+  "finish": "Teal Graf",
+  "rating": "IV",
+  "def_index": 4,
+  "paint_index": 152,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3444241476",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3381039570"
+  ]
+ },
+ {
+  "name": "Glock-18 | Grinder",
+  "weapon": "Glock-18",
+  "finish": "Grinder",
+  "rating": "V",
+  "def_index": 4,
+  "paint_index": 381,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2798715793"
+  ]
+ },
+ {
+  "name": "P2000 | Chainmail",
+  "weapon": "P2000",
+  "finish": "Chainmail",
+  "rating": "I",
+  "def_index": 32,
+  "paint_index": 327,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Granite Marbleized",
+  "weapon": "P2000",
+  "finish": "Granite Marbleized",
+  "rating": "I",
+  "def_index": 32,
+  "paint_index": 21,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Grassland Leaves",
+  "weapon": "P2000",
+  "finish": "Grassland Leaves",
+  "rating": "I",
+  "def_index": 32,
+  "paint_index": 104,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Pathfinder",
+  "weapon": "P2000",
+  "finish": "Pathfinder",
+  "rating": "I",
+  "def_index": 32,
+  "paint_index": 443,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Panther Camo",
+  "weapon": "P2000",
+  "finish": "Panther Camo",
+  "rating": "I",
+  "def_index": 32,
+  "paint_index": 1019,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Grip Tape",
+  "weapon": "P2000",
+  "finish": "Grip Tape",
+  "rating": "II",
+  "def_index": 32,
+  "paint_index": 1359,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Red FragCam",
+  "weapon": "P2000",
+  "finish": "Red Fragcam",
+  "rating": "II",
+  "def_index": 32,
+  "paint_index": 275,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Coral Halftone",
+  "weapon": "P2000",
+  "finish": "Coral Halftone",
+  "rating": "III",
+  "def_index": 32,
+  "paint_index": 878,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Pulse",
+  "weapon": "P2000",
+  "finish": "Pulse",
+  "rating": "III",
+  "def_index": 32,
+  "paint_index": 338,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Royal Baroque",
+  "weapon": "P2000",
+  "finish": "Royal Baroque",
+  "rating": "III",
+  "def_index": 32,
+  "paint_index": 1259,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Space Race",
+  "weapon": "P2000",
+  "finish": "Space Race",
+  "rating": "III",
+  "def_index": 32,
+  "paint_index": 1055,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Acid Etched",
+  "weapon": "P2000",
+  "finish": "Acid Etched",
+  "rating": "IV",
+  "def_index": 32,
+  "paint_index": 951,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3090890538"
+  ]
+ },
+ {
+  "name": "P2000 | Dispatch",
+  "weapon": "P2000",
+  "finish": "Dispatch",
+  "rating": "IV",
+  "def_index": 32,
+  "paint_index": 997,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P2000 | Oceanic",
+  "weapon": "P2000",
+  "finish": "Oceanic",
+  "rating": "IV",
+  "def_index": 32,
+  "paint_index": 550,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3602198533"
+  ]
+ },
+ {
+  "name": "P2000 | Amber Fade",
+  "weapon": "P2000",
+  "finish": "Amber Fade",
+  "rating": "V",
+  "def_index": 32,
+  "paint_index": 246,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3060644611"
+  ]
+ },
+ {
+  "name": "USP-S | Blood Tiger",
+  "weapon": "USP-S",
+  "finish": "Blood Tiger",
+  "rating": "I",
+  "def_index": 61,
+  "paint_index": 217,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Check Engine",
+  "weapon": "USP-S",
+  "finish": "Check Engine",
+  "rating": "I",
+  "def_index": 61,
+  "paint_index": 796,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Forest Leaves",
+  "weapon": "USP-S",
+  "finish": "Forest Leaves",
+  "rating": "I",
+  "def_index": 61,
+  "paint_index": 25,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Night Ops",
+  "weapon": "USP-S",
+  "finish": "Night Ops",
+  "rating": "I",
+  "def_index": 61,
+  "paint_index": 236,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Serum",
+  "weapon": "USP-S",
+  "finish": "Serum",
+  "rating": "I",
+  "def_index": 61,
+  "paint_index": 221,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Alpine Camo",
+  "weapon": "USP-S",
+  "finish": "Alpine Camo",
+  "rating": "II",
+  "def_index": 61,
+  "paint_index": 830,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3350374061",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3353615892"
+  ]
+ },
+ {
+  "name": "USP-S | Bleeding Edge",
+  "weapon": "USP-S",
+  "finish": "Bleeding Edge",
+  "rating": "II",
+  "def_index": 61,
+  "paint_index": 1323,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Dark Water",
+  "weapon": "USP-S",
+  "finish": "Dark Water",
+  "rating": "II",
+  "def_index": 61,
+  "paint_index": 60,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Overgrowth",
+  "weapon": "USP-S",
+  "finish": "Overgrowth",
+  "rating": "II",
+  "def_index": 61,
+  "paint_index": 183,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Pathfinder",
+  "weapon": "USP-S",
+  "finish": "Pathfinder",
+  "rating": "II",
+  "def_index": 61,
+  "paint_index": 443,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Purple DDPAT",
+  "weapon": "USP-S",
+  "finish": "Purple DDPAT",
+  "rating": "II",
+  "def_index": 61,
+  "paint_index": 818,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Sleeping Potion",
+  "weapon": "USP-S",
+  "finish": "Sleeping Potion",
+  "rating": "II",
+  "def_index": 61,
+  "paint_index": 1377,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Ancient Visions",
+  "weapon": "USP-S",
+  "finish": "Ancient Visions",
+  "rating": "III",
+  "def_index": 61,
+  "paint_index": 1031,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3581741767"
+  ]
+ },
+ {
+  "name": "USP-S | Orange Anolis",
+  "weapon": "USP-S",
+  "finish": "Orange Anolis",
+  "rating": "III",
+  "def_index": 61,
+  "paint_index": 922,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Target Acquired",
+  "weapon": "USP-S",
+  "finish": "Target Acquired",
+  "rating": "III",
+  "def_index": 61,
+  "paint_index": 1027,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "USP-S | Tropical Breeze",
+  "weapon": "USP-S",
+  "finish": "Tropical Breeze",
+  "rating": "IV",
+  "def_index": 61,
+  "paint_index": 1284,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3485530849"
+  ]
+ },
+ {
+  "name": "Dual Berettas | BorDeux",
+  "weapon": "Dual Berettas",
+  "finish": "BorDeux",
+  "rating": "I",
+  "def_index": 2,
+  "paint_index": 1335,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Cobalt Quartz",
+  "weapon": "Dual Berettas",
+  "finish": "Cobalt Quartz",
+  "rating": "I",
+  "def_index": 2,
+  "paint_index": 249,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Rose Nacre",
+  "weapon": "Dual Berettas",
+  "finish": "Rose Nacre",
+  "rating": "I",
+  "def_index": 2,
+  "paint_index": 1263,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Hemoglobin",
+  "weapon": "Dual Berettas",
+  "finish": "Hemoglobin",
+  "rating": "I",
+  "def_index": 2,
+  "paint_index": 220,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Stained",
+  "weapon": "Dual Berettas",
+  "finish": "Stained",
+  "rating": "I",
+  "def_index": 2,
+  "paint_index": 43,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Drift Wood",
+  "weapon": "Dual Berettas",
+  "finish": "Drift Wood",
+  "rating": "II",
+  "def_index": 2,
+  "paint_index": 824,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Heist",
+  "weapon": "Dual Berettas",
+  "finish": "Heist",
+  "rating": "II",
+  "def_index": 2,
+  "paint_index": 1005,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Oil Change",
+  "weapon": "Dual Berettas",
+  "finish": "Oil Change",
+  "rating": "II",
+  "def_index": 2,
+  "paint_index": 1086,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Pyre",
+  "weapon": "Dual Berettas",
+  "finish": "Pyre",
+  "rating": "II",
+  "def_index": 2,
+  "paint_index": 860,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Silver Pour",
+  "weapon": "Dual Berettas",
+  "finish": "Silver Pour",
+  "rating": "II",
+  "def_index": 2,
+  "paint_index": 1373,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Marina",
+  "weapon": "Dual Berettas",
+  "finish": "Marina",
+  "rating": "III",
+  "def_index": 2,
+  "paint_index": 261,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Polished Malachite",
+  "weapon": "Dual Berettas",
+  "finish": "Polished Malachite",
+  "rating": "III",
+  "def_index": 2,
+  "paint_index": 1290,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3646399760"
+  ]
+ },
+ {
+  "name": "Dual Berettas | Shred",
+  "weapon": "Dual Berettas",
+  "finish": "Shred",
+  "rating": "III",
+  "def_index": 2,
+  "paint_index": 710,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Dual Berettas | Switch Board",
+  "weapon": "Dual Berettas",
+  "finish": "Switch Board",
+  "rating": "III",
+  "def_index": 2,
+  "paint_index": 998,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3459565480"
+  ]
+ },
+ {
+  "name": "Dual Berettas | Moon in Libra",
+  "weapon": "Dual Berettas",
+  "finish": "Moon In Libra",
+  "rating": "IV",
+  "def_index": 2,
+  "paint_index": 450,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Bone Mask",
+  "weapon": "P250",
+  "finish": "Bone Mask",
+  "rating": "I",
+  "def_index": 36,
+  "paint_index": 27,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Boreal Forest",
+  "weapon": "P250",
+  "finish": "Boreal Forest",
+  "rating": "I",
+  "def_index": 36,
+  "paint_index": 77,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Facets",
+  "weapon": "P250",
+  "finish": "Facets",
+  "rating": "I",
+  "def_index": 36,
+  "paint_index": 207,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Hive",
+  "weapon": "P250",
+  "finish": "Hive",
+  "rating": "I",
+  "def_index": 36,
+  "paint_index": 219,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Metallic DDPAT",
+  "weapon": "P250",
+  "finish": "Metallic DDPAT",
+  "rating": "I",
+  "def_index": 36,
+  "paint_index": 34,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Steel Disruption",
+  "weapon": "P250",
+  "finish": "Steel Disruption",
+  "rating": "I",
+  "def_index": 36,
+  "paint_index": 230,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Black & Tan",
+  "weapon": "P250",
+  "finish": "Black & Tan",
+  "rating": "II",
+  "def_index": 36,
+  "paint_index": 928,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Digital Architect",
+  "weapon": "P250",
+  "finish": "Digital Architect",
+  "rating": "II",
+  "def_index": 36,
+  "paint_index": 1081,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Facility Draft",
+  "weapon": "P250",
+  "finish": "Facility Draft",
+  "rating": "II",
+  "def_index": 36,
+  "paint_index": 777,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Forest Night",
+  "weapon": "P250",
+  "finish": "Forest Night",
+  "rating": "II",
+  "def_index": 36,
+  "paint_index": 78,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Gunsmoke",
+  "weapon": "P250",
+  "finish": "Gunsmoke",
+  "rating": "II",
+  "def_index": 36,
+  "paint_index": 15,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Iron Clad",
+  "weapon": "P250",
+  "finish": "Iron Clad",
+  "rating": "II",
+  "def_index": 36,
+  "paint_index": 592,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Sleet",
+  "weapon": "P250",
+  "finish": "Sleet",
+  "rating": "II",
+  "def_index": 36,
+  "paint_index": 1369,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Constructivist",
+  "weapon": "P250",
+  "finish": "Constructivist",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 1212,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Contamination",
+  "weapon": "P250",
+  "finish": "Contamination",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 373,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3140157751"
+  ]
+ },
+ {
+  "name": "P250 | Dark Filigree",
+  "weapon": "P250",
+  "finish": "Dark Filigree",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 741,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Exchanger",
+  "weapon": "P250",
+  "finish": "Exchanger",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 786,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Franklin",
+  "weapon": "P250",
+  "finish": "Franklin",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 295,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Nevermore",
+  "weapon": "P250",
+  "finish": "Nevermore",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 813,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2946122364"
+  ]
+ },
+ {
+  "name": "P250 | Sedimentary",
+  "weapon": "P250",
+  "finish": "Sedimentary",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 1317,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Small Game",
+  "weapon": "P250",
+  "finish": "Small Game",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 774,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Supernova",
+  "weapon": "P250",
+  "finish": "Supernova",
+  "rating": "III",
+  "def_index": 36,
+  "paint_index": 358,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Bengal Tiger",
+  "weapon": "P250",
+  "finish": "Bengal Tiger",
+  "rating": "IV",
+  "def_index": 36,
+  "paint_index": 1030,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2893712264"
+  ]
+ },
+ {
+  "name": "P250 | Drought",
+  "weapon": "P250",
+  "finish": "Drought",
+  "rating": "IV",
+  "def_index": 36,
+  "paint_index": 825,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Modern Hunter",
+  "weapon": "P250",
+  "finish": "Modern Hunter",
+  "rating": "IV",
+  "def_index": 36,
+  "paint_index": 164,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Red Tide",
+  "weapon": "P250",
+  "finish": "Red Tide",
+  "rating": "IV",
+  "def_index": 36,
+  "paint_index": 1315,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Ripple",
+  "weapon": "P250",
+  "finish": "Ripple",
+  "rating": "IV",
+  "def_index": 36,
+  "paint_index": 650,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3601603834"
+  ]
+ },
+ {
+  "name": "P250 | Crimson Kimono",
+  "weapon": "P250",
+  "finish": "Crimson Kimono",
+  "rating": "V",
+  "def_index": 36,
+  "paint_index": 466,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Mint Kimono",
+  "weapon": "P250",
+  "finish": "Mint Kimono",
+  "rating": "V",
+  "def_index": 36,
+  "paint_index": 467,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P250 | Plum Netting",
+  "weapon": "P250",
+  "finish": "Plum Netting",
+  "rating": "V",
+  "def_index": 36,
+  "paint_index": 1273,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3489975932"
+  ]
+ },
+ {
+  "name": "Tec-9 | Army Mesh",
+  "weapon": "Tec-9",
+  "finish": "Army Mesh",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 242,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Brass",
+  "weapon": "Tec-9",
+  "finish": "Brass",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 159,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Cut Out",
+  "weapon": "Tec-9",
+  "finish": "Cut Out",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 671,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3095268443"
+  ]
+ },
+ {
+  "name": "Tec-9 | Ossified",
+  "weapon": "Tec-9",
+  "finish": "Ossified",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 36,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Red Quartz",
+  "weapon": "Tec-9",
+  "finish": "Red Quartz",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 248,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Safety Net",
+  "weapon": "Tec-9",
+  "finish": "Safety Net",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 795,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Terrace",
+  "weapon": "Tec-9",
+  "finish": "Terrace",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 463,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | VariCamo",
+  "weapon": "Tec-9",
+  "finish": "Varicamo",
+  "rating": "I",
+  "def_index": 30,
+  "paint_index": 235,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Citric Acid",
+  "weapon": "Tec-9",
+  "finish": "Citric Acid",
+  "rating": "II",
+  "def_index": 30,
+  "paint_index": 1322,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Cracked Opal",
+  "weapon": "Tec-9",
+  "finish": "Cracked Opal",
+  "rating": "II",
+  "def_index": 30,
+  "paint_index": 684,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Hades",
+  "weapon": "Tec-9",
+  "finish": "Hades",
+  "rating": "II",
+  "def_index": 30,
+  "paint_index": 439,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Rust Leaf",
+  "weapon": "Tec-9",
+  "finish": "Rust Leaf",
+  "rating": "II",
+  "def_index": 30,
+  "paint_index": 733,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Urban DDPAT",
+  "weapon": "Tec-9",
+  "finish": "Urban DDPAT",
+  "rating": "II",
+  "def_index": 30,
+  "paint_index": 17,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Bamboo Forest",
+  "weapon": "Tec-9",
+  "finish": "Bamboo Forest",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 459,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Banana Leaf",
+  "weapon": "Tec-9",
+  "finish": "Banana Leaf",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 1384,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Blast From the Past",
+  "weapon": "Tec-9",
+  "finish": "Blast From the Past",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 1024,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Garter-9",
+  "weapon": "Tec-9",
+  "finish": "Garter-9",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 1286,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Orange Murano",
+  "weapon": "Tec-9",
+  "finish": "Orange Murano",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 738,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Phoenix Chalk",
+  "weapon": "Tec-9",
+  "finish": "Phoenix Chalk",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 1010,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Tiger Stencil",
+  "weapon": "Tec-9",
+  "finish": "Tiger Stencil",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 766,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Toxic",
+  "weapon": "Tec-9",
+  "finish": "Toxic",
+  "rating": "III",
+  "def_index": 30,
+  "paint_index": 374,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Tec-9 | Ice Cap",
+  "weapon": "Tec-9",
+  "finish": "Ice Cap",
+  "rating": "IV",
+  "def_index": 30,
+  "paint_index": 599,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3043297207",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2952855343"
+  ]
+ },
+ {
+  "name": "Tec-9 | Sandstorm",
+  "weapon": "Tec-9",
+  "finish": "Sandstorm",
+  "rating": "V",
+  "def_index": 30,
+  "paint_index": 289,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3257138616"
+  ]
+ },
+ {
+  "name": "Five-SeveN | Silver Quartz",
+  "weapon": "Five-SeveN",
+  "finish": "Silver Quartz",
+  "rating": "I",
+  "def_index": 3,
+  "paint_index": 252,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Five-SeveN | Autumn Thicket",
+  "weapon": "Five-SeveN",
+  "finish": "Autumn Thicket",
+  "rating": "II",
+  "def_index": 3,
+  "paint_index": 1336,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Five-SeveN | Crimson Blossom",
+  "weapon": "Five-SeveN",
+  "finish": "Crimson Blossom",
+  "rating": "II",
+  "def_index": 3,
+  "paint_index": 729,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Five-SeveN | Forest Night",
+  "weapon": "Five-SeveN",
+  "finish": "Forest Night",
+  "rating": "II",
+  "def_index": 3,
+  "paint_index": 78,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3599435872"
+  ]
+ },
+ {
+  "name": "Five-SeveN | Orange Peel",
+  "weapon": "Five-SeveN",
+  "finish": "Orange Peel",
+  "rating": "II",
+  "def_index": 3,
+  "paint_index": 141,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Five-SeveN | Coolant",
+  "weapon": "Five-SeveN",
+  "finish": "Coolant",
+  "rating": "III",
+  "def_index": 3,
+  "paint_index": 784,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Five-SeveN | Fraise Crane",
+  "weapon": "Five-SeveN",
+  "finish": "Fraise Crane",
+  "rating": "III",
+  "def_index": 3,
+  "paint_index": 1380,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Five-SeveN | Midnight Paintover",
+  "weapon": "Five-SeveN",
+  "finish": "Midnight Paintover",
+  "rating": "III",
+  "def_index": 3,
+  "paint_index": 1062,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Five-SeveN | Nightshade",
+  "weapon": "Five-SeveN",
+  "finish": "Nightshade",
+  "rating": "III",
+  "def_index": 3,
+  "paint_index": 223,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2582209904"
+  ]
+ },
+ {
+  "name": "Five-SeveN | Kami",
+  "weapon": "Five-SeveN",
+  "finish": "Kami",
+  "rating": "IV",
+  "def_index": 3,
+  "paint_index": 265,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2885119564"
+  ]
+ },
+ {
+  "name": "Five-SeveN | Berries And Cherries",
+  "weapon": "Five-SeveN",
+  "finish": "Berries and Cherries",
+  "rating": "V",
+  "def_index": 3,
+  "paint_index": 1002,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2311884949"
+  ]
+ },
+ {
+  "name": "Five-SeveN | Case Hardened",
+  "weapon": "Five-SeveN",
+  "finish": "Case Hardened",
+  "rating": "V",
+  "def_index": 3,
+  "paint_index": 44,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2948645553",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2096439681",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2369944830"
+  ]
+ },
+ {
+  "name": "Five-SeveN | Heat Treated",
+  "weapon": "Five-SeveN",
+  "finish": "Heat Treated",
+  "rating": "V",
+  "def_index": 3,
+  "paint_index": 831,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3343658990"
+  ]
+ },
+ {
+  "name": "Five-SeveN | Neon Kimono",
+  "weapon": "Five-SeveN",
+  "finish": "Neon Kimono",
+  "rating": "V",
+  "def_index": 3,
+  "paint_index": 464,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3459952384"
+  ]
+ },
+ {
+  "name": "CZ75-Auto | Army Sheen",
+  "weapon": "CZ75-Auto",
+  "finish": "Army Sheen",
+  "rating": "I",
+  "def_index": 63,
+  "paint_index": 298,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Copper Fiber",
+  "weapon": "CZ75-Auto",
+  "finish": "Copper Fiber",
+  "rating": "I",
+  "def_index": 63,
+  "paint_index": 1195,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Emerald Quartz",
+  "weapon": "CZ75-Auto",
+  "finish": "Emerald Quartz",
+  "rating": "I",
+  "def_index": 63,
+  "paint_index": 859,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Framework",
+  "weapon": "CZ75-Auto",
+  "finish": "Framework",
+  "rating": "I",
+  "def_index": 63,
+  "paint_index": 1076,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Tread Plate",
+  "weapon": "CZ75-Auto",
+  "finish": "Tread Plate",
+  "rating": "I",
+  "def_index": 63,
+  "paint_index": 268,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Crimson Web",
+  "weapon": "CZ75-Auto",
+  "finish": "Crimson Web",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 12,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Green Plaid",
+  "weapon": "CZ75-Auto",
+  "finish": "Green Plaid",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 366,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Hexane",
+  "weapon": "CZ75-Auto",
+  "finish": "Hexane",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 218,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Honey Paisley",
+  "weapon": "CZ75-Auto",
+  "finish": "Honey Paisley",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 1390,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Jungle Dashed",
+  "weapon": "CZ75-Auto",
+  "finish": "Jungle Dashed",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 147,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Midnight Palm",
+  "weapon": "CZ75-Auto",
+  "finish": "Midnight Palm",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 933,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Poison Dart",
+  "weapon": "CZ75-Auto",
+  "finish": "Poison Dart",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 315,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Twist",
+  "weapon": "CZ75-Auto",
+  "finish": "Twist",
+  "rating": "III",
+  "def_index": 63,
+  "paint_index": 334,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "CZ75-Auto | Polymer",
+  "weapon": "CZ75-Auto",
+  "finish": "Polymer",
+  "rating": "IV",
+  "def_index": 63,
+  "paint_index": 622,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2954038734"
+  ]
+ },
+ {
+  "name": "Desert Eagle | Cobalt Disruption",
+  "weapon": "Desert Eagle",
+  "finish": "Cobalt Disruption",
+  "rating": "I",
+  "def_index": 1,
+  "paint_index": 231,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Golden Koi",
+  "weapon": "Desert Eagle",
+  "finish": "Golden Koi",
+  "rating": "I",
+  "def_index": 1,
+  "paint_index": 185,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Meteorite",
+  "weapon": "Desert Eagle",
+  "finish": "Meteorite",
+  "rating": "I",
+  "def_index": 1,
+  "paint_index": 296,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Mudder",
+  "weapon": "Desert Eagle",
+  "finish": "Mudder",
+  "rating": "I",
+  "def_index": 1,
+  "paint_index": 90,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Sunset Storm 壱",
+  "weapon": "Desert Eagle",
+  "finish": "Sunset Storm 壱",
+  "rating": "I",
+  "def_index": 1,
+  "paint_index": 469,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Night Heist",
+  "weapon": "Desert Eagle",
+  "finish": "Night Heist",
+  "rating": "II",
+  "def_index": 1,
+  "paint_index": 1006,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2948756484"
+  ]
+ },
+ {
+  "name": "Desert Eagle | Urban Rubble",
+  "weapon": "Desert Eagle",
+  "finish": "Urban Rubble",
+  "rating": "II",
+  "def_index": 1,
+  "paint_index": 237,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2967257854"
+  ]
+ },
+ {
+  "name": "Desert Eagle | Blaze",
+  "weapon": "Desert Eagle",
+  "finish": "Blaze",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 37,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Bronze Deco",
+  "weapon": "Desert Eagle",
+  "finish": "Bronze Deco",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 425,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2951853428"
+  ]
+ },
+ {
+  "name": "Desert Eagle | Crimson Web",
+  "weapon": "Desert Eagle",
+  "finish": "Crimson Web",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 232,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Midnight Storm",
+  "weapon": "Desert Eagle",
+  "finish": "Midnight Storm",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 468,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Mint Fan",
+  "weapon": "Desert Eagle",
+  "finish": "Mint Fan",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 1257,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Sputnik",
+  "weapon": "Desert Eagle",
+  "finish": "Sputnik",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 1056,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2976547776"
+  ]
+ },
+ {
+  "name": "Desert Eagle | Sunset Storm 弐",
+  "weapon": "Desert Eagle",
+  "finish": "Sunset Storm 弐",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 470,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | The Bronze",
+  "weapon": "Desert Eagle",
+  "finish": "The Bronze",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 992,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | The Daily Deagle",
+  "weapon": "Desert Eagle",
+  "finish": "The Daily Deagle",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 1360,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Urban DDPAT",
+  "weapon": "Desert Eagle",
+  "finish": "Urban DDPAT",
+  "rating": "III",
+  "def_index": 1,
+  "paint_index": 17,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Desert Eagle | Hypnotic",
+  "weapon": "Desert Eagle",
+  "finish": "Hypnotic",
+  "rating": "IV",
+  "def_index": 1,
+  "paint_index": 61,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2950418272"
+  ]
+ },
+ {
+  "name": "Desert Eagle | Heat Treated",
+  "weapon": "Desert Eagle",
+  "finish": "Heat Treated",
+  "rating": "IV",
+  "def_index": 1,
+  "paint_index": 1054,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3343006125",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3348776683"
+  ]
+ },
+ {
+  "name": "R8 Revolver | Canal Spray",
+  "weapon": "R8 Revolver",
+  "finish": "Canal Spray",
+  "rating": "I",
+  "def_index": 64,
+  "paint_index": 866,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Desert Brush",
+  "weapon": "R8 Revolver",
+  "finish": "Desert Brush",
+  "rating": "I",
+  "def_index": 64,
+  "paint_index": 924,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Blaze",
+  "weapon": "R8 Revolver",
+  "finish": "Blaze",
+  "rating": "II",
+  "def_index": 64,
+  "paint_index": 37,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Bone Mask",
+  "weapon": "R8 Revolver",
+  "finish": "Bone Mask",
+  "rating": "II",
+  "def_index": 64,
+  "paint_index": 27,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Cobalt Grip",
+  "weapon": "R8 Revolver",
+  "finish": "Cobalt Grip",
+  "rating": "II",
+  "def_index": 64,
+  "paint_index": 1276,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Leafhopper",
+  "weapon": "R8 Revolver",
+  "finish": "Leafhopper",
+  "rating": "II",
+  "def_index": 64,
+  "paint_index": 1293,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Crimson Web",
+  "weapon": "R8 Revolver",
+  "finish": "Crimson Web",
+  "rating": "III",
+  "def_index": 64,
+  "paint_index": 12,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Dark Chamber",
+  "weapon": "R8 Revolver",
+  "finish": "Dark Chamber",
+  "rating": "III",
+  "def_index": 64,
+  "paint_index": 1363,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Mauve Aside",
+  "weapon": "R8 Revolver",
+  "finish": "Mauve Aside",
+  "rating": "III",
+  "def_index": 64,
+  "paint_index": 1389,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Phoenix Marker",
+  "weapon": "R8 Revolver",
+  "finish": "Phoenix Marker",
+  "rating": "III",
+  "def_index": 64,
+  "paint_index": 1011,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2462304079"
+  ]
+ },
+ {
+  "name": "R8 Revolver | Monarch",
+  "weapon": "R8 Revolver",
+  "finish": "Monarch",
+  "rating": "IV",
+  "def_index": 64,
+  "paint_index": 1445,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "R8 Revolver | Amber Fade",
+  "weapon": "R8 Revolver",
+  "finish": "Amber Fade",
+  "rating": "V",
+  "def_index": 64,
+  "paint_index": 523,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3060644611"
+  ]
+ },
+ {
+  "name": "R8 Revolver | Fade",
+  "weapon": "R8 Revolver",
+  "finish": "Fade",
+  "rating": "V",
+  "def_index": 64,
+  "paint_index": 522,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2850761694",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=572437338"
+  ]
+ },
+ {
+  "name": "Zeus x27 | Swamp DDPAT",
+  "weapon": "Zeus x27",
+  "finish": "Swamp DDPAT",
+  "rating": "II",
+  "def_index": 31,
+  "paint_index": 1297,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Zeus x27 | Earth Mandala",
+  "weapon": "Zeus x27",
+  "finish": "Earth Mandala",
+  "rating": "V",
+  "def_index": 31,
+  "paint_index": 1382,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Army Sheen",
+  "weapon": "Nova",
+  "finish": "Army Sheen",
+  "rating": "I",
+  "def_index": 35,
+  "paint_index": 298,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Caged Steel",
+  "weapon": "Nova",
+  "finish": "Caged Steel",
+  "rating": "I",
+  "def_index": 35,
+  "paint_index": 299,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Graphite",
+  "weapon": "Nova",
+  "finish": "Graphite",
+  "rating": "I",
+  "def_index": 35,
+  "paint_index": 214,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Marsh Grass",
+  "weapon": "Nova",
+  "finish": "Marsh Grass",
+  "rating": "I",
+  "def_index": 35,
+  "paint_index": 1331,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Red Quartz",
+  "weapon": "Nova",
+  "finish": "Red Quartz",
+  "rating": "I",
+  "def_index": 35,
+  "paint_index": 248,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Exo",
+  "weapon": "Nova",
+  "finish": "Exo",
+  "rating": "II",
+  "def_index": 35,
+  "paint_index": 590,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Forest Leaves",
+  "weapon": "Nova",
+  "finish": "Forest Leaves",
+  "rating": "II",
+  "def_index": 35,
+  "paint_index": 25,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Ghost Camo",
+  "weapon": "Nova",
+  "finish": "Ghost Camo",
+  "rating": "II",
+  "def_index": 35,
+  "paint_index": 225,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Gila",
+  "weapon": "Nova",
+  "finish": "Gila",
+  "rating": "II",
+  "def_index": 35,
+  "paint_index": 634,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Interlock",
+  "weapon": "Nova",
+  "finish": "Interlock",
+  "rating": "II",
+  "def_index": 35,
+  "paint_index": 1077,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Quick Sand",
+  "weapon": "Nova",
+  "finish": "Quick Sand",
+  "rating": "II",
+  "def_index": 35,
+  "paint_index": 929,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Windblown",
+  "weapon": "Nova",
+  "finish": "Windblown",
+  "rating": "II",
+  "def_index": 35,
+  "paint_index": 1051,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3073730157"
+  ]
+ },
+ {
+  "name": "Nova | Baroque Orange",
+  "weapon": "Nova",
+  "finish": "Baroque Orange",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 746,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Currents",
+  "weapon": "Nova",
+  "finish": "Currents",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 1368,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Mandrel",
+  "weapon": "Nova",
+  "finish": "Mandrel",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 785,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Polar Mesh",
+  "weapon": "Nova",
+  "finish": "Polar Mesh",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 107,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Predator",
+  "weapon": "Nova",
+  "finish": "Predator",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 170,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Rain Station",
+  "weapon": "Nova",
+  "finish": "Rain Station",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 1337,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3602220976"
+  ]
+ },
+ {
+  "name": "Nova | Rust Coat",
+  "weapon": "Nova",
+  "finish": "Rust Coat",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 323,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Turquoise Pour",
+  "weapon": "Nova",
+  "finish": "Turquoise Pour",
+  "rating": "III",
+  "def_index": 35,
+  "paint_index": 1261,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3465788431"
+  ]
+ },
+ {
+  "name": "Nova | Blaze Orange",
+  "weapon": "Nova",
+  "finish": "Blaze Orange",
+  "rating": "IV",
+  "def_index": 35,
+  "paint_index": 166,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Modern Hunter",
+  "weapon": "Nova",
+  "finish": "Modern Hunter",
+  "rating": "IV",
+  "def_index": 35,
+  "paint_index": 164,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Moon in Libra",
+  "weapon": "Nova",
+  "finish": "Moon In Libra",
+  "rating": "IV",
+  "def_index": 35,
+  "paint_index": 450,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Nova | Tempest",
+  "weapon": "Nova",
+  "finish": "Tempest",
+  "rating": "IV",
+  "def_index": 35,
+  "paint_index": 191,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Blue Steel",
+  "weapon": "XM1014",
+  "finish": "Blue Steel",
+  "rating": "I",
+  "def_index": 25,
+  "paint_index": 42,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | CaliCamo",
+  "weapon": "XM1014",
+  "finish": "Calicamo",
+  "rating": "I",
+  "def_index": 25,
+  "paint_index": 240,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Canvas Cloud",
+  "weapon": "XM1014",
+  "finish": "Canvas Cloud",
+  "rating": "I",
+  "def_index": 25,
+  "paint_index": 1333,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Urban Perforated",
+  "weapon": "XM1014",
+  "finish": "Urban Perforated",
+  "rating": "I",
+  "def_index": 25,
+  "paint_index": 135,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | VariCamo Blue",
+  "weapon": "XM1014",
+  "finish": "Varicamo Blue",
+  "rating": "I",
+  "def_index": 25,
+  "paint_index": 238,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Banana Leaf",
+  "weapon": "XM1014",
+  "finish": "Banana Leaf",
+  "rating": "II",
+  "def_index": 25,
+  "paint_index": 731,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Charter",
+  "weapon": "XM1014",
+  "finish": "Charter",
+  "rating": "II",
+  "def_index": 25,
+  "paint_index": 994,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Copperflage",
+  "weapon": "XM1014",
+  "finish": "Copperflage",
+  "rating": "II",
+  "def_index": 25,
+  "paint_index": 1287,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Gum Wall Camo",
+  "weapon": "XM1014",
+  "finish": "Gum Wall Camo",
+  "rating": "II",
+  "def_index": 25,
+  "paint_index": 1267,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Red Python",
+  "weapon": "XM1014",
+  "finish": "Red Python",
+  "rating": "II",
+  "def_index": 25,
+  "paint_index": 320,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | XoooM",
+  "weapon": "XM1014",
+  "finish": "XoooM",
+  "rating": "II",
+  "def_index": 25,
+  "paint_index": 1381,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Ancient Lore",
+  "weapon": "XM1014",
+  "finish": "Ancient Lore",
+  "rating": "III",
+  "def_index": 25,
+  "paint_index": 1021,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Bone Machine",
+  "weapon": "XM1014",
+  "finish": "Bone Machine",
+  "rating": "III",
+  "def_index": 25,
+  "paint_index": 370,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Blue Tire",
+  "weapon": "XM1014",
+  "finish": "Blue Tire",
+  "rating": "III",
+  "def_index": 25,
+  "paint_index": 1078,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Elegant Vines",
+  "weapon": "XM1014",
+  "finish": "Elegant Vines",
+  "rating": "III",
+  "def_index": 25,
+  "paint_index": 821,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Halftone Shift",
+  "weapon": "XM1014",
+  "finish": "Halftone Shift",
+  "rating": "III",
+  "def_index": 25,
+  "paint_index": 834,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Slipstream",
+  "weapon": "XM1014",
+  "finish": "Slipstream",
+  "rating": "III",
+  "def_index": 25,
+  "paint_index": 616,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Zombie Offensive",
+  "weapon": "XM1014",
+  "finish": "Zombie Offensive",
+  "rating": "III",
+  "def_index": 25,
+  "paint_index": 1135,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Blaze Orange",
+  "weapon": "XM1014",
+  "finish": "Blaze Orange",
+  "rating": "IV",
+  "def_index": 25,
+  "paint_index": 166,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Frost Borre",
+  "weapon": "XM1014",
+  "finish": "Frost Borre",
+  "rating": "IV",
+  "def_index": 25,
+  "paint_index": 760,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | Quicksilver",
+  "weapon": "XM1014",
+  "finish": "Quicksilver",
+  "rating": "IV",
+  "def_index": 25,
+  "paint_index": 407,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "XM1014 | XOXO",
+  "weapon": "XM1014",
+  "finish": "XOXO",
+  "rating": "IV",
+  "def_index": 25,
+  "paint_index": 1046,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2613276625"
+  ]
+ },
+ {
+  "name": "XM1014 | Ziggy",
+  "weapon": "XM1014",
+  "finish": "Ziggy",
+  "rating": "IV",
+  "def_index": 25,
+  "paint_index": 689,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3158234639"
+  ]
+ },
+ {
+  "name": "XM1014 | Seasons",
+  "weapon": "XM1014",
+  "finish": "Seasons",
+  "rating": "V",
+  "def_index": 25,
+  "paint_index": 654,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2777521542"
+  ]
+ },
+ {
+  "name": "XM1014 | Solitude",
+  "weapon": "XM1014",
+  "finish": "Solitude",
+  "rating": "V",
+  "def_index": 25,
+  "paint_index": 1215,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3456434021",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3457733136"
+  ]
+ },
+ {
+  "name": "Sawed-Off | Irradiated Alert",
+  "weapon": "Sawed-Off",
+  "finish": "Irradiated Alert",
+  "rating": "I",
+  "def_index": 29,
+  "paint_index": 171,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Sage Spray",
+  "weapon": "Sawed-Off",
+  "finish": "Sage Spray",
+  "rating": "I",
+  "def_index": 29,
+  "paint_index": 119,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Full Stop",
+  "weapon": "Sawed-Off",
+  "finish": "Full Stop",
+  "rating": "II",
+  "def_index": 29,
+  "paint_index": 250,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Clay Ambush",
+  "weapon": "Sawed-Off",
+  "finish": "Clay Ambush",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 1014,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3137000754"
+  ]
+ },
+ {
+  "name": "Sawed-Off | Copper",
+  "weapon": "Sawed-Off",
+  "finish": "Copper",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 41,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Forest DDPAT",
+  "weapon": "Sawed-Off",
+  "finish": "Forest DDPAT",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 5,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Jungle Thicket",
+  "weapon": "Sawed-Off",
+  "finish": "Jungle Thicket",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 870,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Mosaico",
+  "weapon": "Sawed-Off",
+  "finish": "Mosaico",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 204,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Orange DDPAT",
+  "weapon": "Sawed-Off",
+  "finish": "Orange DDPAT",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 83,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Parched",
+  "weapon": "Sawed-Off",
+  "finish": "Parched",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 880,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3127391412"
+  ]
+ },
+ {
+  "name": "Sawed-Off | Runoff",
+  "weapon": "Sawed-Off",
+  "finish": "Runoff",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 1272,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3646132566",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3602144976"
+  ]
+ },
+ {
+  "name": "Sawed-Off | Rust Coat",
+  "weapon": "Sawed-Off",
+  "finish": "Rust Coat",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 323,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Snake Camo",
+  "weapon": "Sawed-Off",
+  "finish": "Snake Camo",
+  "rating": "III",
+  "def_index": 29,
+  "paint_index": 30,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Bamboo Shadow",
+  "weapon": "Sawed-Off",
+  "finish": "Bamboo Shadow",
+  "rating": "IV",
+  "def_index": 29,
+  "paint_index": 458,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Crimson Batik",
+  "weapon": "Sawed-Off",
+  "finish": "Crimson Batik",
+  "rating": "IV",
+  "def_index": 29,
+  "paint_index": 1391,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Sawed-Off | Amber Fade",
+  "weapon": "Sawed-Off",
+  "finish": "Amber Fade",
+  "rating": "V",
+  "def_index": 29,
+  "paint_index": 246,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3060644611"
+  ]
+ },
+ {
+  "name": "Sawed-Off | Brake Light",
+  "weapon": "Sawed-Off",
+  "finish": "Brake Light",
+  "rating": "V",
+  "def_index": 29,
+  "paint_index": 797,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2954022661"
+  ]
+ },
+ {
+  "name": "MAG-7 | Carbon Fiber",
+  "weapon": "MAG-7",
+  "finish": "Carbon Fiber",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 70,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Chainmail",
+  "weapon": "MAG-7",
+  "finish": "Chainmail",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 327,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Counter Terrace",
+  "weapon": "MAG-7",
+  "finish": "Counter Terrace",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 462,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Hard Water",
+  "weapon": "MAG-7",
+  "finish": "Hard Water",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 666,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Irradiated Alert",
+  "weapon": "MAG-7",
+  "finish": "Irradiated Alert",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 171,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Metallic DDPAT",
+  "weapon": "MAG-7",
+  "finish": "Metallic DDPAT",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 34,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Navy Sheen",
+  "weapon": "MAG-7",
+  "finish": "Navy Sheen",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 822,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Prism Terrace",
+  "weapon": "MAG-7",
+  "finish": "Prism Terrace",
+  "rating": "I",
+  "def_index": 27,
+  "paint_index": 1072,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Core Breach",
+  "weapon": "MAG-7",
+  "finish": "Core Breach",
+  "rating": "III",
+  "def_index": 27,
+  "paint_index": 787,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Hazard",
+  "weapon": "MAG-7",
+  "finish": "Hazard",
+  "rating": "III",
+  "def_index": 27,
+  "paint_index": 198,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Rust Coat",
+  "weapon": "MAG-7",
+  "finish": "Rust Coat",
+  "rating": "III",
+  "def_index": 27,
+  "paint_index": 754,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Wildwood",
+  "weapon": "MAG-7",
+  "finish": "Wildwood",
+  "rating": "III",
+  "def_index": 27,
+  "paint_index": 773,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAG-7 | Sonar",
+  "weapon": "MAG-7",
+  "finish": "Sonar",
+  "rating": "IV",
+  "def_index": 27,
+  "paint_index": 633,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=1929061468"
+  ]
+ },
+ {
+  "name": "MAG-7 | Memento",
+  "weapon": "MAG-7",
+  "finish": "Memento",
+  "rating": "IV",
+  "def_index": 27,
+  "paint_index": 177,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Blizzard Marbleized",
+  "weapon": "M249",
+  "finish": "Blizzard Marbleized",
+  "rating": "I",
+  "def_index": 14,
+  "paint_index": 75,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Contrast Spray",
+  "weapon": "M249",
+  "finish": "Contrast Spray",
+  "rating": "I",
+  "def_index": 14,
+  "paint_index": 22,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Gator Mesh",
+  "weapon": "M249",
+  "finish": "Gator Mesh",
+  "rating": "I",
+  "def_index": 14,
+  "paint_index": 243,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Predator",
+  "weapon": "M249",
+  "finish": "Predator",
+  "rating": "I",
+  "def_index": 14,
+  "paint_index": 170,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Jungle DDPAT",
+  "weapon": "M249",
+  "finish": "Jungle DDPAT",
+  "rating": "II",
+  "def_index": 14,
+  "paint_index": 202,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Humidor",
+  "weapon": "M249",
+  "finish": "Humidor",
+  "rating": "II",
+  "def_index": 14,
+  "paint_index": 827,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Midnight Palm",
+  "weapon": "M249",
+  "finish": "Midnight Palm",
+  "rating": "II",
+  "def_index": 14,
+  "paint_index": 933,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Sage Camo",
+  "weapon": "M249",
+  "finish": "Sage Camo",
+  "rating": "II",
+  "def_index": 14,
+  "paint_index": 1298,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Spectrogram",
+  "weapon": "M249",
+  "finish": "Spectrogram",
+  "rating": "II",
+  "def_index": 14,
+  "paint_index": 875,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Sleet",
+  "weapon": "M249",
+  "finish": "Sleet",
+  "rating": "III",
+  "def_index": 14,
+  "paint_index": 1370,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Emerald Poison Dart",
+  "weapon": "M249",
+  "finish": "Emerald Poison Dart",
+  "rating": "IV",
+  "def_index": 14,
+  "paint_index": 648,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M249 | Shipping Forecast",
+  "weapon": "M249",
+  "finish": "Shipping Forecast",
+  "rating": "IV",
+  "def_index": 14,
+  "paint_index": 452,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Army Sheen",
+  "weapon": "Negev",
+  "finish": "Army Sheen",
+  "rating": "I",
+  "def_index": 28,
+  "paint_index": 298,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | CaliCamo",
+  "weapon": "Negev",
+  "finish": "Calicamo",
+  "rating": "I",
+  "def_index": 28,
+  "paint_index": 240,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Dazzle",
+  "weapon": "Negev",
+  "finish": "Dazzle",
+  "rating": "II",
+  "def_index": 28,
+  "paint_index": 610,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Lionfish",
+  "weapon": "Negev",
+  "finish": "Lionfish",
+  "rating": "II",
+  "def_index": 28,
+  "paint_index": 698,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Phoenix Stencil",
+  "weapon": "Negev",
+  "finish": "Phoenix Stencil",
+  "rating": "II",
+  "def_index": 28,
+  "paint_index": 1012,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Terrain",
+  "weapon": "Negev",
+  "finish": "Terrain",
+  "rating": "II",
+  "def_index": 28,
+  "paint_index": 285,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3598531656"
+  ]
+ },
+ {
+  "name": "Negev | Boroque Sand",
+  "weapon": "Negev",
+  "finish": "Boroque Sand",
+  "rating": "III",
+  "def_index": 28,
+  "paint_index": 920,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Bulkhead",
+  "weapon": "Negev",
+  "finish": "Bulkhead",
+  "rating": "III",
+  "def_index": 28,
+  "paint_index": 783,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Nuclear Waste",
+  "weapon": "Negev",
+  "finish": "Nuclear Waste",
+  "rating": "III",
+  "def_index": 28,
+  "paint_index": 369,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Negev | Palm",
+  "weapon": "Negev",
+  "finish": "Palm",
+  "rating": "III",
+  "def_index": 28,
+  "paint_index": 201,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Gold Brick",
+  "weapon": "MAC-10",
+  "finish": "Gold Brick",
+  "rating": "I",
+  "def_index": 17,
+  "paint_index": 1025,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Surfwood",
+  "weapon": "MAC-10",
+  "finish": "Surfwood",
+  "rating": "II",
+  "def_index": 17,
+  "paint_index": 871,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Carnivore",
+  "weapon": "MAC-10",
+  "finish": "Carnivore",
+  "rating": "II",
+  "def_index": 17,
+  "paint_index": 589,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Malachite",
+  "weapon": "MAC-10",
+  "finish": "Malachite",
+  "rating": "II",
+  "def_index": 17,
+  "paint_index": 402,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Sienna Damask",
+  "weapon": "MAC-10",
+  "finish": "Sienna Damask",
+  "rating": "II",
+  "def_index": 17,
+  "paint_index": 826,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3599775438"
+  ]
+ },
+ {
+  "name": "MAC-10 | Storm Camo",
+  "weapon": "MAC-10",
+  "finish": "Storm Camo",
+  "rating": "II",
+  "def_index": 17,
+  "paint_index": 1269,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Strats",
+  "weapon": "MAC-10",
+  "finish": "Strats",
+  "rating": "II",
+  "def_index": 17,
+  "paint_index": 1075,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Acid Hex",
+  "weapon": "MAC-10",
+  "finish": "Acid Hex",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 1295,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Aloha",
+  "weapon": "MAC-10",
+  "finish": "Aloha",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 665,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Lapis Gator",
+  "weapon": "MAC-10",
+  "finish": "Lapis Gator",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 534,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Nuclear Garden",
+  "weapon": "MAC-10",
+  "finish": "Nuclear Garden",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 372,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Oceanic",
+  "weapon": "MAC-10",
+  "finish": "Oceanic",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 682,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3601296847"
+  ]
+ },
+ {
+  "name": "MAC-10 | Palm",
+  "weapon": "MAC-10",
+  "finish": "Palm",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 157,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Red Filigree",
+  "weapon": "MAC-10",
+  "finish": "Red Filigree",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 742,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Urban DDPAT",
+  "weapon": "MAC-10",
+  "finish": "Urban DDPAT",
+  "rating": "III",
+  "def_index": 17,
+  "paint_index": 17,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Amber Fade",
+  "weapon": "MAC-10",
+  "finish": "Amber Fade",
+  "rating": "IV",
+  "def_index": 17,
+  "paint_index": 246,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3409010049"
+  ]
+ },
+ {
+  "name": "MAC-10 | Copper Borre",
+  "weapon": "MAC-10",
+  "finish": "Copper Borre",
+  "rating": "IV",
+  "def_index": 17,
+  "paint_index": 761,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Fade",
+  "weapon": "MAC-10",
+  "finish": "Fade",
+  "rating": "IV",
+  "def_index": 17,
+  "paint_index": 38,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3229002296",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=1104783107"
+  ]
+ },
+ {
+  "name": "MAC-10 | Last Dive",
+  "weapon": "MAC-10",
+  "finish": "Last Dive",
+  "rating": "IV",
+  "def_index": 17,
+  "paint_index": 651,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2828020232"
+  ]
+ },
+ {
+  "name": "MAC-10 | Poplar Thicket",
+  "weapon": "MAC-10",
+  "finish": "Poplar Thicket",
+  "rating": "IV",
+  "def_index": 17,
+  "paint_index": 1285,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Snow Splash",
+  "weapon": "MAC-10",
+  "finish": "Snow Splash",
+  "rating": "IV",
+  "def_index": 17,
+  "paint_index": 1367,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3651847841"
+  ]
+ },
+ {
+  "name": "MAC-10 | Arabesque Mosaic",
+  "weapon": "MAC-10",
+  "finish": "Arabesque Mosaic",
+  "rating": "V",
+  "def_index": 17,
+  "paint_index": 1454,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MAC-10 | Case Hardened",
+  "weapon": "MAC-10",
+  "finish": "Case Hardened",
+  "rating": "V",
+  "def_index": 17,
+  "paint_index": 44,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2613326051",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3087121918"
+  ]
+ },
+ {
+  "name": "MP9 | Army Sheen",
+  "weapon": "MP9",
+  "finish": "Army Sheen",
+  "rating": "I",
+  "def_index": 34,
+  "paint_index": 298,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Pine",
+  "weapon": "MP9",
+  "finish": "Pine",
+  "rating": "I",
+  "def_index": 34,
+  "paint_index": 1301,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Dizzy",
+  "weapon": "MP9",
+  "finish": "Dizzy",
+  "rating": "II",
+  "def_index": 34,
+  "paint_index": 1375,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Dry Season",
+  "weapon": "MP9",
+  "finish": "Dry Season",
+  "rating": "II",
+  "def_index": 34,
+  "paint_index": 199,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Multi-Terrain",
+  "weapon": "MP9",
+  "finish": "Multi-Terrain",
+  "rating": "II",
+  "def_index": 34,
+  "paint_index": 1330,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Music Box",
+  "weapon": "MP9",
+  "finish": "Music Box",
+  "rating": "II",
+  "def_index": 34,
+  "paint_index": 820,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Orange Peel",
+  "weapon": "MP9",
+  "finish": "Orange Peel",
+  "rating": "II",
+  "def_index": 34,
+  "paint_index": 141,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Sand Dashed",
+  "weapon": "MP9",
+  "finish": "Sand Dashed",
+  "rating": "II",
+  "def_index": 34,
+  "paint_index": 148,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Slide",
+  "weapon": "MP9",
+  "finish": "Slide",
+  "rating": "II",
+  "def_index": 34,
+  "paint_index": 755,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Bioleak",
+  "weapon": "MP9",
+  "finish": "Bioleak",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 549,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Buff Blue",
+  "weapon": "MP9",
+  "finish": "Buff Blue",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 1278,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3646427559"
+  ]
+ },
+ {
+  "name": "MP9 | Cobalt Paisley",
+  "weapon": "MP9",
+  "finish": "Cobalt Paisley",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 1258,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3602777897"
+  ]
+ },
+ {
+  "name": "MP9 | Dark Age",
+  "weapon": "MP9",
+  "finish": "Dark Age",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 329,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Green Plaid",
+  "weapon": "MP9",
+  "finish": "Green Plaid",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 366,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Old Roots",
+  "weapon": "MP9",
+  "finish": "Old Roots",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 931,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Pandora's Box",
+  "weapon": "MP9",
+  "finish": "Pandora's Box",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 448,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Rose Iron",
+  "weapon": "MP9",
+  "finish": "Rose Iron",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 262,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Sand Scale",
+  "weapon": "MP9",
+  "finish": "Sand Scale",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 630,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Setting Sun",
+  "weapon": "MP9",
+  "finish": "Setting Sun",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 368,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Shredded",
+  "weapon": "MP9",
+  "finish": "Shredded",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 1310,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Stained Glass",
+  "weapon": "MP9",
+  "finish": "Stained Glass",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 867,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Mount Fuji",
+  "weapon": "MP9",
+  "finish": "Mount Fuji",
+  "rating": "III",
+  "def_index": 34,
+  "paint_index": 1094,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2997489374"
+  ]
+ },
+ {
+  "name": "MP9 | Hypnotic",
+  "weapon": "MP9",
+  "finish": "Hypnotic",
+  "rating": "IV",
+  "def_index": 34,
+  "paint_index": 61,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP9 | Spy Prototype",
+  "weapon": "MP9",
+  "finish": "Spy Prototype",
+  "rating": "IV",
+  "def_index": 34,
+  "paint_index": 1469,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Motherboard",
+  "weapon": "MP7",
+  "finish": "Motherboard",
+  "rating": "I",
+  "def_index": 33,
+  "paint_index": 782,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Ocean Foam",
+  "weapon": "MP7",
+  "finish": "Ocean Foam",
+  "rating": "I",
+  "def_index": 33,
+  "paint_index": 213,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Prey",
+  "weapon": "MP7",
+  "finish": "Prey",
+  "rating": "I",
+  "def_index": 33,
+  "paint_index": 935,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Scorched",
+  "weapon": "MP7",
+  "finish": "Scorched",
+  "rating": "I",
+  "def_index": 33,
+  "paint_index": 175,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Tall Grass",
+  "weapon": "MP7",
+  "finish": "Tall Grass",
+  "rating": "I",
+  "def_index": 33,
+  "paint_index": 1023,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Akoben",
+  "weapon": "MP7",
+  "finish": "Akoben",
+  "rating": "II",
+  "def_index": 33,
+  "paint_index": 649,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Army Recon",
+  "weapon": "MP7",
+  "finish": "Army Recon",
+  "rating": "II",
+  "def_index": 33,
+  "paint_index": 245,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Full Stop",
+  "weapon": "MP7",
+  "finish": "Full Stop",
+  "rating": "II",
+  "def_index": 33,
+  "paint_index": 250,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Gunsmoke",
+  "weapon": "MP7",
+  "finish": "Gunsmoke",
+  "rating": "II",
+  "def_index": 33,
+  "paint_index": 15,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Olive Plaid",
+  "weapon": "MP7",
+  "finish": "Olive Plaid",
+  "rating": "II",
+  "def_index": 33,
+  "paint_index": 365,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Orange Peel",
+  "weapon": "MP7",
+  "finish": "Orange Peel",
+  "rating": "II",
+  "def_index": 33,
+  "paint_index": 141,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Vault Heist",
+  "weapon": "MP7",
+  "finish": "Vault Heist",
+  "rating": "II",
+  "def_index": 33,
+  "paint_index": 1007,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Asterion",
+  "weapon": "MP7",
+  "finish": "Asterion",
+  "rating": "III",
+  "def_index": 33,
+  "paint_index": 442,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Forest DDPAT",
+  "weapon": "MP7",
+  "finish": "Forest DDPAT",
+  "rating": "III",
+  "def_index": 33,
+  "paint_index": 5,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Impire",
+  "weapon": "MP7",
+  "finish": "Impire",
+  "rating": "III",
+  "def_index": 33,
+  "paint_index": 536,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Skulls",
+  "weapon": "MP7",
+  "finish": "Skulls",
+  "rating": "III",
+  "def_index": 33,
+  "paint_index": 11,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Teal Blossom",
+  "weapon": "MP7",
+  "finish": "Teal Blossom",
+  "rating": "III",
+  "def_index": 33,
+  "paint_index": 728,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Coral Paisley",
+  "weapon": "MP7",
+  "finish": "Coral Paisley",
+  "rating": "IV",
+  "def_index": 33,
+  "paint_index": 1386,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP7 | Amberline",
+  "weapon": "MP7",
+  "finish": "Amberline",
+  "rating": "V",
+  "def_index": 33,
+  "paint_index": 1436,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3684705336"
+  ]
+ },
+ {
+  "name": "MP7 | Fade",
+  "weapon": "MP7",
+  "finish": "Fade",
+  "rating": "V",
+  "def_index": 33,
+  "paint_index": 752,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Bamboo Garden",
+  "weapon": "MP5-SD",
+  "finish": "Bamboo Garden",
+  "rating": "I",
+  "def_index": 23,
+  "paint_index": 872,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Co-Processor",
+  "weapon": "MP5-SD",
+  "finish": "Co-Processor",
+  "rating": "I",
+  "def_index": 23,
+  "paint_index": 781,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Picnic",
+  "weapon": "MP5-SD",
+  "finish": "Picnic",
+  "rating": "I",
+  "def_index": 23,
+  "paint_index": 1385,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Autumn Twilly",
+  "weapon": "MP5-SD",
+  "finish": "Autumn Twilly",
+  "rating": "II",
+  "def_index": 23,
+  "paint_index": 1061,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Dirt Drop",
+  "weapon": "MP5-SD",
+  "finish": "Dirt Drop",
+  "rating": "II",
+  "def_index": 23,
+  "paint_index": 753,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Gold Leaf",
+  "weapon": "MP5-SD",
+  "finish": "Gold Leaf",
+  "rating": "II",
+  "def_index": 23,
+  "paint_index": 1294,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Lime Hex",
+  "weapon": "MP5-SD",
+  "finish": "Lime Hex",
+  "rating": "III",
+  "def_index": 23,
+  "paint_index": 1274,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Lab Rats",
+  "weapon": "MP5-SD",
+  "finish": "Lab Rats",
+  "rating": "IV",
+  "def_index": 23,
+  "paint_index": 800,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=1585148733"
+  ]
+ },
+ {
+  "name": "MP5-SD | Neon Squeezer",
+  "weapon": "MP5-SD",
+  "finish": "Neon Squeezer",
+  "rating": "IV",
+  "def_index": 23,
+  "paint_index": 161,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "MP5-SD | Snow Splash",
+  "weapon": "MP5-SD",
+  "finish": "Snow Splash",
+  "rating": "IV",
+  "def_index": 23,
+  "paint_index": 1366,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3662205329"
+  ]
+ },
+ {
+  "name": "UMP-45 | Carbon Fiber",
+  "weapon": "UMP-45",
+  "finish": "Carbon Fiber",
+  "rating": "I",
+  "def_index": 24,
+  "paint_index": 70,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Full Stop",
+  "weapon": "UMP-45",
+  "finish": "Full Stop",
+  "rating": "I",
+  "def_index": 24,
+  "paint_index": 250,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Houndstooth",
+  "weapon": "UMP-45",
+  "finish": "Houndstooth",
+  "rating": "I",
+  "def_index": 24,
+  "paint_index": 1008,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Mudder",
+  "weapon": "UMP-45",
+  "finish": "Mudder",
+  "rating": "I",
+  "def_index": 24,
+  "paint_index": 90,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Scorched",
+  "weapon": "UMP-45",
+  "finish": "Scorched",
+  "rating": "I",
+  "def_index": 24,
+  "paint_index": 175,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Delusion",
+  "weapon": "UMP-45",
+  "finish": "Delusion",
+  "rating": "II",
+  "def_index": 24,
+  "paint_index": 392,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Facility Dark",
+  "weapon": "UMP-45",
+  "finish": "Facility Dark",
+  "rating": "II",
+  "def_index": 24,
+  "paint_index": 778,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Gunsmoke",
+  "weapon": "UMP-45",
+  "finish": "Gunsmoke",
+  "rating": "II",
+  "def_index": 24,
+  "paint_index": 15,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Day Lily",
+  "weapon": "UMP-45",
+  "finish": "Day Lily",
+  "rating": "III",
+  "def_index": 24,
+  "paint_index": 725,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Green Swirl",
+  "weapon": "UMP-45",
+  "finish": "Green Swirl",
+  "rating": "III",
+  "def_index": 24,
+  "paint_index": 1303,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Labyrinth",
+  "weapon": "UMP-45",
+  "finish": "Labyrinth",
+  "rating": "III",
+  "def_index": 24,
+  "paint_index": 362,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Mechanism",
+  "weapon": "UMP-45",
+  "finish": "Mechanism",
+  "rating": "III",
+  "def_index": 24,
+  "paint_index": 1085,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Metal Flowers",
+  "weapon": "UMP-45",
+  "finish": "Metal Flowers",
+  "rating": "III",
+  "def_index": 24,
+  "paint_index": 672,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Urban DDPAT",
+  "weapon": "UMP-45",
+  "finish": "Urban DDPAT",
+  "rating": "III",
+  "def_index": 24,
+  "paint_index": 17,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Bone Pile",
+  "weapon": "UMP-45",
+  "finish": "Bone Pile",
+  "rating": "IV",
+  "def_index": 24,
+  "paint_index": 193,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Minotaur's Labyrinth",
+  "weapon": "UMP-45",
+  "finish": "Minotaur's Labyrinth",
+  "rating": "IV",
+  "def_index": 24,
+  "paint_index": 441,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Moonrise",
+  "weapon": "UMP-45",
+  "finish": "Moonrise",
+  "rating": "IV",
+  "def_index": 24,
+  "paint_index": 851,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2569742027"
+  ]
+ },
+ {
+  "name": "UMP-45 | Oscillator",
+  "weapon": "UMP-45",
+  "finish": "Oscillator",
+  "rating": "IV",
+  "def_index": 24,
+  "paint_index": 1049,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Blaze",
+  "weapon": "UMP-45",
+  "finish": "Blaze",
+  "rating": "IV",
+  "def_index": 24,
+  "paint_index": 37,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "UMP-45 | Warm Blooded",
+  "weapon": "UMP-45",
+  "finish": "Warm Blooded",
+  "rating": "IV",
+  "def_index": 24,
+  "paint_index": 1387,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3652352381"
+  ]
+ },
+ {
+  "name": "UMP-45 | Fade",
+  "weapon": "UMP-45",
+  "finish": "Fade",
+  "rating": "V",
+  "def_index": 24,
+  "paint_index": 879,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3405409152"
+  ]
+ },
+ {
+  "name": "P90 | Desert DDPAT",
+  "weapon": "P90",
+  "finish": "Desert DDPAT",
+  "rating": "I",
+  "def_index": 19,
+  "paint_index": 925,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Desert Halftone",
+  "weapon": "P90",
+  "finish": "Desert Halftone",
+  "rating": "I",
+  "def_index": 19,
+  "paint_index": 1332,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Sand Spray",
+  "weapon": "P90",
+  "finish": "Sand Spray",
+  "rating": "I",
+  "def_index": 19,
+  "paint_index": 124,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Ash Wood",
+  "weapon": "P90",
+  "finish": "Ash Wood",
+  "rating": "II",
+  "def_index": 19,
+  "paint_index": 234,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Blue Tac",
+  "weapon": "P90",
+  "finish": "Blue Tac",
+  "rating": "II",
+  "def_index": 19,
+  "paint_index": 1277,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Death Grip",
+  "weapon": "P90",
+  "finish": "Death Grip",
+  "rating": "II",
+  "def_index": 19,
+  "paint_index": 669,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Schematic",
+  "weapon": "P90",
+  "finish": "Schematic",
+  "rating": "II",
+  "def_index": 19,
+  "paint_index": 1074,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Scorched",
+  "weapon": "P90",
+  "finish": "Scorched",
+  "rating": "II",
+  "def_index": 19,
+  "paint_index": 175,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Teardown",
+  "weapon": "P90",
+  "finish": "Teardown",
+  "rating": "II",
+  "def_index": 19,
+  "paint_index": 244,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Ancient Earth",
+  "weapon": "P90",
+  "finish": "Ancient Earth",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 1020,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Baroque Red",
+  "weapon": "P90",
+  "finish": "Baroque Red",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 744,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Blind Spot",
+  "weapon": "P90",
+  "finish": "Blind Spot",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 228,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Cocoa Rampage",
+  "weapon": "P90",
+  "finish": "Cocoa Rampage",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 977,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Cold Blooded",
+  "weapon": "P90",
+  "finish": "Cold Blooded",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 67,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Death by Kitty",
+  "weapon": "P90",
+  "finish": "Death by Kitty",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 156,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Facility Negative",
+  "weapon": "P90",
+  "finish": "Facility Negative",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 776,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Mustard Gas",
+  "weapon": "P90",
+  "finish": "Mustard Gas",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 1291,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Reef Grief",
+  "weapon": "P90",
+  "finish": "Reef Grief",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 1256,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3489413750"
+  ]
+ },
+ {
+  "name": "P90 | Sunset Lily",
+  "weapon": "P90",
+  "finish": "Sunset Lily",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 726,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Verdant Growth",
+  "weapon": "P90",
+  "finish": "Verdant Growth",
+  "rating": "III",
+  "def_index": 19,
+  "paint_index": 828,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3205715146"
+  ]
+ },
+ {
+  "name": "P90 | Glacier Mesh",
+  "weapon": "P90",
+  "finish": "Glacier Mesh",
+  "rating": "IV",
+  "def_index": 19,
+  "paint_index": 111,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Tiger Pit",
+  "weapon": "P90",
+  "finish": "Tiger Pit",
+  "rating": "IV",
+  "def_index": 19,
+  "paint_index": 1015,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Virus",
+  "weapon": "P90",
+  "finish": "Virus",
+  "rating": "IV",
+  "def_index": 19,
+  "paint_index": 20,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Wash me",
+  "weapon": "P90",
+  "finish": "Wash Me",
+  "rating": "IV",
+  "def_index": 19,
+  "paint_index": 133,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "P90 | Aeolian Light",
+  "weapon": "P90",
+  "finish": "Aeolian Light",
+  "rating": "V",
+  "def_index": 19,
+  "paint_index": 1361,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3652045951"
+  ]
+ },
+ {
+  "name": "PP-Bizon | Carbon Fiber",
+  "weapon": "PP-Bizon",
+  "finish": "Carbon Fiber",
+  "rating": "I",
+  "def_index": 26,
+  "paint_index": 70,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Irradiated Alert",
+  "weapon": "PP-Bizon",
+  "finish": "Irradiated Alert",
+  "rating": "I",
+  "def_index": 26,
+  "paint_index": 171,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Night Ops",
+  "weapon": "PP-Bizon",
+  "finish": "Night Ops",
+  "rating": "I",
+  "def_index": 26,
+  "paint_index": 236,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Sand Dashed",
+  "weapon": "PP-Bizon",
+  "finish": "Sand Dashed",
+  "rating": "I",
+  "def_index": 26,
+  "paint_index": 148,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Urban Dashed",
+  "weapon": "PP-Bizon",
+  "finish": "Urban Dashed",
+  "rating": "I",
+  "def_index": 26,
+  "paint_index": 149,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Anolis",
+  "weapon": "PP-Bizon",
+  "finish": "Anolis",
+  "rating": "II",
+  "def_index": 26,
+  "paint_index": 829,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Death Rattle",
+  "weapon": "PP-Bizon",
+  "finish": "Death Rattle",
+  "rating": "II",
+  "def_index": 26,
+  "paint_index": 293,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Facility Sketch",
+  "weapon": "PP-Bizon",
+  "finish": "Facility Sketch",
+  "rating": "II",
+  "def_index": 26,
+  "paint_index": 775,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Forest Leaves",
+  "weapon": "PP-Bizon",
+  "finish": "Forest Leaves",
+  "rating": "II",
+  "def_index": 26,
+  "paint_index": 25,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Brass",
+  "weapon": "PP-Bizon",
+  "finish": "Brass",
+  "rating": "III",
+  "def_index": 26,
+  "paint_index": 159,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Breaker Box",
+  "weapon": "PP-Bizon",
+  "finish": "Breaker Box",
+  "rating": "III",
+  "def_index": 26,
+  "paint_index": 1083,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Cobalt Halftone",
+  "weapon": "PP-Bizon",
+  "finish": "Cobalt Halftone",
+  "rating": "III",
+  "def_index": 26,
+  "paint_index": 267,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3602304841"
+  ]
+ },
+ {
+  "name": "PP-Bizon | Rust Coat",
+  "weapon": "PP-Bizon",
+  "finish": "Rust Coat",
+  "rating": "III",
+  "def_index": 26,
+  "paint_index": 203,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Thermal Currents",
+  "weapon": "PP-Bizon",
+  "finish": "Thermal Currents",
+  "rating": "III",
+  "def_index": 26,
+  "paint_index": 1392,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3653558548"
+  ]
+ },
+ {
+  "name": "PP-Bizon | Wood Block Camo",
+  "weapon": "PP-Bizon",
+  "finish": "Wood Block Camo",
+  "rating": "III",
+  "def_index": 26,
+  "paint_index": 1325,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Bizoom",
+  "weapon": "PP-Bizon",
+  "finish": "Bizoom",
+  "rating": "IV",
+  "def_index": 26,
+  "paint_index": 1374,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Blue Streak",
+  "weapon": "PP-Bizon",
+  "finish": "Blue Streak",
+  "rating": "IV",
+  "def_index": 26,
+  "paint_index": 13,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Cold Cell",
+  "weapon": "PP-Bizon",
+  "finish": "Cold Cell",
+  "rating": "IV",
+  "def_index": 26,
+  "paint_index": 770,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Modern Hunter",
+  "weapon": "PP-Bizon",
+  "finish": "Modern Hunter",
+  "rating": "IV",
+  "def_index": 26,
+  "paint_index": 164,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Jungle Slipstream",
+  "weapon": "PP-Bizon",
+  "finish": "Jungle Slipstream",
+  "rating": "IV",
+  "def_index": 26,
+  "paint_index": 641,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "PP-Bizon | Water Sigil",
+  "weapon": "PP-Bizon",
+  "finish": "Water Sigil",
+  "rating": "IV",
+  "def_index": 26,
+  "paint_index": 224,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Akoben",
+  "weapon": "Galil AR",
+  "finish": "Akoben",
+  "rating": "I",
+  "def_index": 13,
+  "paint_index": 842,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Aqua Terrace",
+  "weapon": "Galil AR",
+  "finish": "Aqua Terrace",
+  "rating": "I",
+  "def_index": 13,
+  "paint_index": 460,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Hunting Blind",
+  "weapon": "Galil AR",
+  "finish": "Hunting Blind",
+  "rating": "I",
+  "def_index": 13,
+  "paint_index": 241,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Sage Spray",
+  "weapon": "Galil AR",
+  "finish": "Sage Spray",
+  "rating": "I",
+  "def_index": 13,
+  "paint_index": 119,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Shattered",
+  "weapon": "Galil AR",
+  "finish": "Shattered",
+  "rating": "I",
+  "def_index": 13,
+  "paint_index": 192,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Winter Forest",
+  "weapon": "Galil AR",
+  "finish": "Winter Forest",
+  "rating": "I",
+  "def_index": 13,
+  "paint_index": 76,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Rainbow Spoon",
+  "weapon": "Galil AR",
+  "finish": "Rainbow Spoon",
+  "rating": "II",
+  "def_index": 13,
+  "paint_index": 1178,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3401440144"
+  ]
+ },
+ {
+  "name": "Galil AR | Signal",
+  "weapon": "Galil AR",
+  "finish": "Signal",
+  "rating": "II",
+  "def_index": 13,
+  "paint_index": 807,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3013016477"
+  ]
+ },
+ {
+  "name": "Galil AR | Urban Rubble",
+  "weapon": "Galil AR",
+  "finish": "Urban Rubble",
+  "rating": "II",
+  "def_index": 13,
+  "paint_index": 237,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | VariCamo",
+  "weapon": "Galil AR",
+  "finish": "VariCamo",
+  "rating": "II",
+  "def_index": 13,
+  "paint_index": 235,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Acid Dart",
+  "weapon": "Galil AR",
+  "finish": "Acid Dart",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 1296,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3487839094"
+  ]
+ },
+ {
+  "name": "Galil AR | CAUTION!",
+  "weapon": "Galil AR",
+  "finish": "CAUTION!",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 1071,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3455022172"
+  ]
+ },
+ {
+  "name": "Galil AR | Cold Fusion",
+  "weapon": "Galil AR",
+  "finish": "Cold Fusion",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 790,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3599427126"
+  ]
+ },
+ {
+  "name": "Galil AR | Crimson Tsunami",
+  "weapon": "Galil AR",
+  "finish": "Crimson Tsunami",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 647,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Dusk Ruins",
+  "weapon": "Galil AR",
+  "finish": "Dusk Ruins",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 1032,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3339233017"
+  ]
+ },
+ {
+  "name": "Galil AR | Grey Smoke",
+  "weapon": "Galil AR",
+  "finish": "Grey Smoke",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 1275,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Orange DDPAT",
+  "weapon": "Galil AR",
+  "finish": "Orange DDPAT",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 83,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Phoenix Blacklight",
+  "weapon": "Galil AR",
+  "finish": "Phoenix Blacklight",
+  "rating": "III",
+  "def_index": 13,
+  "paint_index": 1013,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2352059734"
+  ]
+ },
+ {
+  "name": "Galil AR | Kami",
+  "weapon": "Galil AR",
+  "finish": "Kami",
+  "rating": "IV",
+  "def_index": 13,
+  "paint_index": 308,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Galil AR | Metallic Squeezer",
+  "weapon": "Galil AR",
+  "finish": "Metallic Squeezer",
+  "rating": "IV",
+  "def_index": 13,
+  "paint_index": 239,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3430877725"
+  ]
+ },
+ {
+  "name": "Galil AR | Sky Mandala",
+  "weapon": "Galil AR",
+  "finish": "Sky Mandala",
+  "rating": "IV",
+  "def_index": 13,
+  "paint_index": 1383,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3653495864"
+  ]
+ },
+ {
+  "name": "Galil AR | Amber Fade",
+  "weapon": "Galil AR",
+  "finish": "Amber Fade",
+  "rating": "V",
+  "def_index": 13,
+  "paint_index": 246,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3060644611"
+  ]
+ },
+ {
+  "name": "Galil AR | Sandstorm",
+  "weapon": "Galil AR",
+  "finish": "Sandstorm",
+  "rating": "V",
+  "def_index": 13,
+  "paint_index": 264,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=1528825070"
+  ]
+ },
+ {
+  "name": "FAMAS | CaliCamo",
+  "weapon": "FAMAS",
+  "finish": "CaliCamo",
+  "rating": "I",
+  "def_index": 10,
+  "paint_index": 240,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Contrast Spray",
+  "weapon": "FAMAS",
+  "finish": "Contrast Spray",
+  "rating": "I",
+  "def_index": 10,
+  "paint_index": 22,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Cyanospatter",
+  "weapon": "FAMAS",
+  "finish": "Cyanospatter",
+  "rating": "I",
+  "def_index": 10,
+  "paint_index": 92,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Teardown",
+  "weapon": "FAMAS",
+  "finish": "Teardown",
+  "rating": "I",
+  "def_index": 10,
+  "paint_index": 244,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Dark Water",
+  "weapon": "FAMAS",
+  "finish": "Dark Water",
+  "rating": "II",
+  "def_index": 10,
+  "paint_index": 60,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Faulty Wiring",
+  "weapon": "FAMAS",
+  "finish": "Faulty Wiring",
+  "rating": "II",
+  "def_index": 10,
+  "paint_index": 1066,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Grey Ghost",
+  "weapon": "FAMAS",
+  "finish": "Grey Ghost",
+  "rating": "II",
+  "def_index": 10,
+  "paint_index": 1321,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Vendetta",
+  "weapon": "FAMAS",
+  "finish": "Vendetta",
+  "rating": "II",
+  "def_index": 10,
+  "paint_index": 1365,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Yeti Camo",
+  "weapon": "FAMAS",
+  "finish": "Yeti Camo",
+  "rating": "II",
+  "def_index": 10,
+  "paint_index": 1219,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Byproduct",
+  "weapon": "FAMAS",
+  "finish": "Byproduct",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 1393,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Crypsis",
+  "weapon": "FAMAS",
+  "finish": "Crypsis",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 835,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Doomkitty",
+  "weapon": "FAMAS",
+  "finish": "Doomkitty",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 178,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Hexane",
+  "weapon": "FAMAS",
+  "finish": "Hexane",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 218,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Macabre",
+  "weapon": "FAMAS",
+  "finish": "Macabre",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 659,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Meltdown",
+  "weapon": "FAMAS",
+  "finish": "Meltdown",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 1053,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Neural Net",
+  "weapon": "FAMAS",
+  "finish": "Neural Net",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 477,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Palm",
+  "weapon": "FAMAS",
+  "finish": "Palm",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 1302,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Prime Conspiracy",
+  "weapon": "FAMAS",
+  "finish": "Prime Conspiracy",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 999,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Sundown",
+  "weapon": "FAMAS",
+  "finish": "Sundown",
+  "rating": "III",
+  "def_index": 10,
+  "paint_index": 869,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Halftone Wash",
+  "weapon": "FAMAS",
+  "finish": "Halftone Wash",
+  "rating": "IV",
+  "def_index": 10,
+  "paint_index": 882,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Night Borre",
+  "weapon": "FAMAS",
+  "finish": "Night Borre",
+  "rating": "IV",
+  "def_index": 10,
+  "paint_index": 863,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "FAMAS | Styx",
+  "weapon": "FAMAS",
+  "finish": "Styx",
+  "rating": "IV",
+  "def_index": 10,
+  "paint_index": 371,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Baroque Purple",
+  "weapon": "AK-47",
+  "finish": "Baroque Purple",
+  "rating": "I",
+  "def_index": 7,
+  "paint_index": 745,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Predator",
+  "weapon": "AK-47",
+  "finish": "Predator",
+  "rating": "I",
+  "def_index": 7,
+  "paint_index": 170,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | VariCamo Grey",
+  "weapon": "AK-47",
+  "finish": "VariCamo Grey",
+  "rating": "I",
+  "def_index": 7,
+  "paint_index": 1288,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Jungle Spray",
+  "weapon": "AK-47",
+  "finish": "Jungle Spray",
+  "rating": "II",
+  "def_index": 7,
+  "paint_index": 122,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Safari Mesh",
+  "weapon": "AK-47",
+  "finish": "Safari Mesh",
+  "rating": "II",
+  "def_index": 7,
+  "paint_index": 72,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Safety Net",
+  "weapon": "AK-47",
+  "finish": "Safety Net",
+  "rating": "II",
+  "def_index": 7,
+  "paint_index": 795,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Breakthrough",
+  "weapon": "AK-47",
+  "finish": "Breakthrough",
+  "rating": "III",
+  "def_index": 7,
+  "paint_index": 1358,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3667828563"
+  ]
+ },
+ {
+  "name": "AK-47 | Hydroponic",
+  "weapon": "AK-47",
+  "finish": "Hydroponic",
+  "rating": "III",
+  "def_index": 7,
+  "paint_index": 456,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Olive Polycam",
+  "weapon": "AK-47",
+  "finish": "Olive Polycam",
+  "rating": "III",
+  "def_index": 7,
+  "paint_index": 1179,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AK-47 | Aphrodite",
+  "weapon": "AK-47",
+  "finish": "Aphrodite",
+  "rating": "IV",
+  "def_index": 7,
+  "paint_index": 1397,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3651356503"
+  ]
+ },
+ {
+  "name": "AK-47 | Case Hardened",
+  "weapon": "AK-47",
+  "finish": "Case Hardened",
+  "rating": "V",
+  "def_index": 7,
+  "paint_index": 44,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2941982575",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=380042859"
+  ]
+ },
+ {
+  "name": "M4A4 | Global Offensive",
+  "weapon": "M4A4",
+  "finish": "Global Offensive",
+  "rating": "I",
+  "def_index": 16,
+  "paint_index": 993,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Mainframe",
+  "weapon": "M4A4",
+  "finish": "Mainframe",
+  "rating": "I",
+  "def_index": 16,
+  "paint_index": 780,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Converter",
+  "weapon": "M4A4",
+  "finish": "Converter",
+  "rating": "II",
+  "def_index": 16,
+  "paint_index": 793,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3598725256"
+  ]
+ },
+ {
+  "name": "M4A4 | Desert Storm",
+  "weapon": "M4A4",
+  "finish": "Desert Storm",
+  "rating": "II",
+  "def_index": 16,
+  "paint_index": 8,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Faded Zebra",
+  "weapon": "M4A4",
+  "finish": "Faded Zebra",
+  "rating": "II",
+  "def_index": 16,
+  "paint_index": 176,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Jungle Tiger",
+  "weapon": "M4A4",
+  "finish": "Jungle Tiger",
+  "rating": "II",
+  "def_index": 16,
+  "paint_index": 16,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Naval Shred Camo",
+  "weapon": "M4A4",
+  "finish": "Naval Shred Camo",
+  "rating": "II",
+  "def_index": 16,
+  "paint_index": 1266,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Red DDPAT",
+  "weapon": "M4A4",
+  "finish": "Red DDPAT",
+  "rating": "II",
+  "def_index": 16,
+  "paint_index": 926,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Urban DDPAT",
+  "weapon": "M4A4",
+  "finish": "Urban DDPAT",
+  "rating": "II",
+  "def_index": 16,
+  "paint_index": 17,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Dark Blossom",
+  "weapon": "M4A4",
+  "finish": "Dark Blossom",
+  "rating": "III",
+  "def_index": 16,
+  "paint_index": 730,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Aeolian Dark",
+  "weapon": "M4A4",
+  "finish": "Aeolian Dark",
+  "rating": "IV",
+  "def_index": 16,
+  "paint_index": 1364,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Daybreak",
+  "weapon": "M4A4",
+  "finish": "Daybreak",
+  "rating": "IV",
+  "def_index": 16,
+  "paint_index": 471,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=656657179",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3523208397"
+  ]
+ },
+ {
+  "name": "M4A4 | Modern Hunter",
+  "weapon": "M4A4",
+  "finish": "Modern Hunter",
+  "rating": "IV",
+  "def_index": 16,
+  "paint_index": 164,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A4 | Zirka",
+  "weapon": "M4A4",
+  "finish": "Zirka",
+  "rating": "IV",
+  "def_index": 16,
+  "paint_index": 187,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A1-S | Boreal Forest",
+  "weapon": "M4A1-S",
+  "finish": "Boreal Forest",
+  "rating": "I",
+  "def_index": 60,
+  "paint_index": 77,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A1-S | Blue Phosphor",
+  "weapon": "M4A1-S",
+  "finish": "Blue Phosphor",
+  "rating": "I",
+  "def_index": 60,
+  "paint_index": 1017,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3404466869",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3404142916"
+  ]
+ },
+ {
+  "name": "M4A1-S | Moss Quartz",
+  "weapon": "M4A1-S",
+  "finish": "Moss Quartz",
+  "rating": "I",
+  "def_index": 60,
+  "paint_index": 862,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A1-S | VariCamo",
+  "weapon": "M4A1-S",
+  "finish": "VariCamo",
+  "rating": "I",
+  "def_index": 60,
+  "paint_index": 235,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3097063424"
+  ]
+ },
+ {
+  "name": "M4A1-S | Bright Water",
+  "weapon": "M4A1-S",
+  "finish": "Bright Water",
+  "rating": "II",
+  "def_index": 60,
+  "paint_index": 189,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A1-S | Dark Water",
+  "weapon": "M4A1-S",
+  "finish": "Dark Water",
+  "rating": "II",
+  "def_index": 60,
+  "paint_index": 60,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A1-S | Glitched Paint",
+  "weapon": "M4A1-S",
+  "finish": "Glitched Paint",
+  "rating": "II",
+  "def_index": 60,
+  "paint_index": 1311,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3483619458"
+  ]
+ },
+ {
+  "name": "M4A1-S | Blood Tiger",
+  "weapon": "M4A1-S",
+  "finish": "Blood Tiger",
+  "rating": "III",
+  "def_index": 60,
+  "paint_index": 217,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A1-S | Party Animal",
+  "weapon": "M4A1-S",
+  "finish": "Party Animal",
+  "rating": "III",
+  "def_index": 60,
+  "paint_index": 1376,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3654838611"
+  ]
+ },
+ {
+  "name": "M4A1-S | Rose Hex",
+  "weapon": "M4A1-S",
+  "finish": "Rose Hex",
+  "rating": "III",
+  "def_index": 60,
+  "paint_index": 1319,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "M4A1-S | Fizzy POP",
+  "weapon": "M4A1-S",
+  "finish": "Fizzy POP",
+  "rating": "IV",
+  "def_index": 60,
+  "paint_index": 1059,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3648650556"
+  ]
+ },
+ {
+  "name": "M4A1-S | Icarus Fell",
+  "weapon": "M4A1-S",
+  "finish": "Icarus Fell",
+  "rating": "IV",
+  "def_index": 60,
+  "paint_index": 440,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=486413377",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3238535951"
+  ]
+ },
+ {
+  "name": "M4A1-S | Wash me plz",
+  "weapon": "M4A1-S",
+  "finish": "Wash me plz",
+  "rating": "IV",
+  "def_index": 60,
+  "paint_index": 160,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3635584784"
+  ]
+ },
+ {
+  "name": "M4A1-S | Fade",
+  "weapon": "M4A1-S",
+  "finish": "Fade",
+  "rating": "V",
+  "def_index": 60,
+  "paint_index": 1177,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3346420320",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3343058969"
+  ]
+ },
+ {
+  "name": "M4A1-S | Solitude",
+  "weapon": "M4A1-S",
+  "finish": "Solitude",
+  "rating": "V",
+  "def_index": 60,
+  "paint_index": 1338,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3549003998"
+  ]
+ },
+ {
+  "name": "SSG 08 | Carbon Fiber",
+  "weapon": "SSG 08",
+  "finish": "Carbon Fiber",
+  "rating": "I",
+  "def_index": 40,
+  "paint_index": 70,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Prey",
+  "weapon": "SSG 08",
+  "finish": "Prey",
+  "rating": "I",
+  "def_index": 40,
+  "paint_index": 935,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Jungle Dashed",
+  "weapon": "SSG 08",
+  "finish": "Jungle Dashed",
+  "rating": "II",
+  "def_index": 40,
+  "paint_index": 147,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Lichen Dashed",
+  "weapon": "SSG 08",
+  "finish": "Lichen Dashed",
+  "rating": "II",
+  "def_index": 40,
+  "paint_index": 26,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Mayan Dreams",
+  "weapon": "SSG 08",
+  "finish": "Mayan Dreams",
+  "rating": "II",
+  "def_index": 40,
+  "paint_index": 200,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Threat Detected",
+  "weapon": "SSG 08",
+  "finish": "Threat Detected",
+  "rating": "II",
+  "def_index": 40,
+  "paint_index": 996,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Blush Pour",
+  "weapon": "SSG 08",
+  "finish": "Blush Pour",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 1316,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Dark Water",
+  "weapon": "SSG 08",
+  "finish": "Dark Water",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 60,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Grey Smoke",
+  "weapon": "SSG 08",
+  "finish": "Grey Smoke",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 1271,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Halftone Whorl",
+  "weapon": "SSG 08",
+  "finish": "Halftone Whorl",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 877,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Orange Filigree",
+  "weapon": "SSG 08",
+  "finish": "Orange Filigree",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 743,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Sea Calico",
+  "weapon": "SSG 08",
+  "finish": "Sea Calico",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 868,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Tiger Tear",
+  "weapon": "SSG 08",
+  "finish": "Tiger Tear",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 1289,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Tropical Storm",
+  "weapon": "SSG 08",
+  "finish": "Tropical Storm",
+  "rating": "III",
+  "def_index": 40,
+  "paint_index": 233,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Abyss",
+  "weapon": "SSG 08",
+  "finish": "Abyss",
+  "rating": "IV",
+  "def_index": 40,
+  "paint_index": 361,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2873291788"
+  ]
+ },
+ {
+  "name": "SSG 08 | Sans Comic",
+  "weapon": "SSG 08",
+  "finish": "Sans Comic",
+  "rating": "IV",
+  "def_index": 40,
+  "paint_index": 1372,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Spring Twilly",
+  "weapon": "SSG 08",
+  "finish": "Spring Twilly",
+  "rating": "IV",
+  "def_index": 40,
+  "paint_index": 1060,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SSG 08 | Acid Fade",
+  "weapon": "SSG 08",
+  "finish": "Acid Fade",
+  "rating": "V",
+  "def_index": 40,
+  "paint_index": 253,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3081922870",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3304751006"
+  ]
+ },
+ {
+  "name": "SG 553 | Army Sheen",
+  "weapon": "SG 553",
+  "finish": "Army Sheen",
+  "rating": "I",
+  "def_index": 39,
+  "paint_index": 298,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Waves Perforated",
+  "weapon": "SG 553",
+  "finish": "Waves Perforated",
+  "rating": "I",
+  "def_index": 39,
+  "paint_index": 136,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Gator Mesh",
+  "weapon": "SG 553",
+  "finish": "Gator Mesh",
+  "rating": "II",
+  "def_index": 39,
+  "paint_index": 243,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Night Camo",
+  "weapon": "SG 553",
+  "finish": "Night Camo",
+  "rating": "II",
+  "def_index": 39,
+  "paint_index": 1270,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3602732329"
+  ]
+ },
+ {
+  "name": "SG 553 | Wave Spray",
+  "weapon": "SG 553",
+  "finish": "Wave Spray",
+  "rating": "II",
+  "def_index": 39,
+  "paint_index": 186,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Barricade",
+  "weapon": "SG 553",
+  "finish": "Barricade",
+  "rating": "III",
+  "def_index": 39,
+  "paint_index": 861,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Bleached",
+  "weapon": "SG 553",
+  "finish": "Bleached",
+  "rating": "III",
+  "def_index": 39,
+  "paint_index": 934,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Desert Blossom",
+  "weapon": "SG 553",
+  "finish": "Desert Blossom",
+  "rating": "III",
+  "def_index": 39,
+  "paint_index": 765,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Fallout Warning",
+  "weapon": "SG 553",
+  "finish": "Fallout Warning",
+  "rating": "III",
+  "def_index": 39,
+  "paint_index": 378,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Pulse",
+  "weapon": "SG 553",
+  "finish": "Pulse",
+  "rating": "III",
+  "def_index": 39,
+  "paint_index": 287,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Safari Print",
+  "weapon": "SG 553",
+  "finish": "Safari Print",
+  "rating": "III",
+  "def_index": 39,
+  "paint_index": 1394,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Aloha",
+  "weapon": "SG 553",
+  "finish": "Aloha",
+  "rating": "IV",
+  "def_index": 39,
+  "paint_index": 702,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Basket Halftone",
+  "weapon": "SG 553",
+  "finish": "Basket Halftone",
+  "rating": "IV",
+  "def_index": 39,
+  "paint_index": 1320,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Hypnotic",
+  "weapon": "SG 553",
+  "finish": "Hypnotic",
+  "rating": "IV",
+  "def_index": 39,
+  "paint_index": 61,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SG 553 | Lush Ruins",
+  "weapon": "SG 553",
+  "finish": "Lush Ruins",
+  "rating": "IV",
+  "def_index": 39,
+  "paint_index": 1022,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Ricochet",
+  "weapon": "AUG",
+  "finish": "Ricochet",
+  "rating": "I",
+  "def_index": 8,
+  "paint_index": 507,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Carved Jade",
+  "weapon": "AUG",
+  "finish": "Carved Jade",
+  "rating": "II",
+  "def_index": 8,
+  "paint_index": 1033,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Commando Company",
+  "weapon": "AUG",
+  "finish": "Commando Company",
+  "rating": "II",
+  "def_index": 8,
+  "paint_index": 1308,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Copperhead",
+  "weapon": "AUG",
+  "finish": "Copperhead",
+  "rating": "II",
+  "def_index": 8,
+  "paint_index": 10,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Random Access",
+  "weapon": "AUG",
+  "finish": "Random Access",
+  "rating": "II",
+  "def_index": 8,
+  "paint_index": 779,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Spalted Wood",
+  "weapon": "AUG",
+  "finish": "Spalted Wood",
+  "rating": "II",
+  "def_index": 8,
+  "paint_index": 927,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Surveillance",
+  "weapon": "AUG",
+  "finish": "Surveillance",
+  "rating": "II",
+  "def_index": 8,
+  "paint_index": 995,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Sweeper",
+  "weapon": "AUG",
+  "finish": "Sweeper",
+  "rating": "II",
+  "def_index": 8,
+  "paint_index": 794,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Amber Fade",
+  "weapon": "AUG",
+  "finish": "Amber Fade",
+  "rating": "III",
+  "def_index": 8,
+  "paint_index": 246,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3060644611"
+  ]
+ },
+ {
+  "name": "AUG | Bengal Tiger",
+  "weapon": "AUG",
+  "finish": "Bengal Tiger",
+  "rating": "III",
+  "def_index": 8,
+  "paint_index": 9,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Daedalus",
+  "weapon": "AUG",
+  "finish": "Daedalus",
+  "rating": "III",
+  "def_index": 8,
+  "paint_index": 444,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Death by Puppy",
+  "weapon": "AUG",
+  "finish": "Death by Puppy",
+  "rating": "III",
+  "def_index": 8,
+  "paint_index": 913,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Midnight Lily",
+  "weapon": "AUG",
+  "finish": "Midnight Lily",
+  "rating": "III",
+  "def_index": 8,
+  "paint_index": 727,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Navy Murano",
+  "weapon": "AUG",
+  "finish": "Navy Murano",
+  "rating": "III",
+  "def_index": 8,
+  "paint_index": 740,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Radiation Hazard",
+  "weapon": "AUG",
+  "finish": "Radiation Hazard",
+  "rating": "III",
+  "def_index": 8,
+  "paint_index": 375,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Condemned",
+  "weapon": "AUG",
+  "finish": "Condemned",
+  "rating": "IV",
+  "def_index": 8,
+  "paint_index": 110,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AUG | Snake Pit",
+  "weapon": "AUG",
+  "finish": "Snake Pit",
+  "rating": "IV",
+  "def_index": 8,
+  "paint_index": 1249,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AWP | Graphite",
+  "weapon": "AWP",
+  "finish": "Graphite",
+  "rating": "I",
+  "def_index": 9,
+  "paint_index": 212,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AWP | Arsenic Spill",
+  "weapon": "AWP",
+  "finish": "Arsenic Spill",
+  "rating": "II",
+  "def_index": 9,
+  "paint_index": 1324,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3464758924"
+  ]
+ },
+ {
+  "name": "AWP | Safari Mesh",
+  "weapon": "AWP",
+  "finish": "Safari Mesh",
+  "rating": "II",
+  "def_index": 9,
+  "paint_index": 72,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AWP | Exothermic",
+  "weapon": "AWP",
+  "finish": "Exothermic",
+  "rating": "II",
+  "def_index": 9,
+  "paint_index": 1378,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3655218942"
+  ]
+ },
+ {
+  "name": "AWP | Pink DDPAT",
+  "weapon": "AWP",
+  "finish": "Pink DDPAT",
+  "rating": "III",
+  "def_index": 9,
+  "paint_index": 84,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3497448190"
+  ]
+ },
+ {
+  "name": "AWP | Pit Viper",
+  "weapon": "AWP",
+  "finish": "Pit Viper",
+  "rating": "III",
+  "def_index": 9,
+  "paint_index": 251,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AWP | Silk Tiger",
+  "weapon": "AWP",
+  "finish": "Silk Tiger",
+  "rating": "III",
+  "def_index": 9,
+  "paint_index": 1029,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2632003408"
+  ]
+ },
+ {
+  "name": "AWP | Snake Camo",
+  "weapon": "AWP",
+  "finish": "Snake Camo",
+  "rating": "III",
+  "def_index": 9,
+  "paint_index": 30,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "AWP | BOOM",
+  "weapon": "AWP",
+  "finish": "BOOM",
+  "rating": "IV",
+  "def_index": 9,
+  "paint_index": 174,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3299989631",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2095239637"
+  ]
+ },
+ {
+  "name": "AWP | PAW",
+  "weapon": "AWP",
+  "finish": "PAW",
+  "rating": "IV",
+  "def_index": 9,
+  "paint_index": 718,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2791235404"
+  ]
+ },
+ {
+  "name": "AWP | POP AWP",
+  "weapon": "AWP",
+  "finish": "POP AWP",
+  "rating": "IV",
+  "def_index": 9,
+  "paint_index": 1058,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2786063037"
+  ]
+ },
+ {
+  "name": "AWP | Sun in Leo",
+  "weapon": "AWP",
+  "finish": "Sun in Leo",
+  "rating": "IV",
+  "def_index": 9,
+  "paint_index": 451,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2995384648",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3152074164"
+  ]
+ },
+ {
+  "name": "AWP | Electric Hive",
+  "weapon": "AWP",
+  "finish": "Electric Hive",
+  "rating": "V",
+  "def_index": 9,
+  "paint_index": 227,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=878908361"
+  ]
+ },
+ {
+  "name": "AWP | Fade",
+  "weapon": "AWP",
+  "finish": "Fade",
+  "rating": "V",
+  "def_index": 9,
+  "paint_index": 1026,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3221100542"
+  ]
+ },
+ {
+  "name": "G3SG1 | Arctic Camo",
+  "weapon": "G3SG1",
+  "finish": "Arctic Camo",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 6,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Azure Zebra",
+  "weapon": "G3SG1",
+  "finish": "Azure Zebra",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 229,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Demeter",
+  "weapon": "G3SG1",
+  "finish": "Demeter",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 195,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Jungle Dashed",
+  "weapon": "G3SG1",
+  "finish": "Jungle Dashed",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 147,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Murky",
+  "weapon": "G3SG1",
+  "finish": "Murky",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 382,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Polar Camo",
+  "weapon": "G3SG1",
+  "finish": "Polar Camo",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 74,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Red Jasper",
+  "weapon": "G3SG1",
+  "finish": "Red Jasper",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 1328,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | VariCamo",
+  "weapon": "G3SG1",
+  "finish": "VariCamo",
+  "rating": "I",
+  "def_index": 11,
+  "paint_index": 235,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Ancient Ritual",
+  "weapon": "G3SG1",
+  "finish": "Ancient Ritual",
+  "rating": "II",
+  "def_index": 11,
+  "paint_index": 1034,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Desert Storm",
+  "weapon": "G3SG1",
+  "finish": "Desert Storm",
+  "rating": "II",
+  "def_index": 11,
+  "paint_index": 8,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Safari Mesh",
+  "weapon": "G3SG1",
+  "finish": "Safari Mesh",
+  "rating": "II",
+  "def_index": 11,
+  "paint_index": 72,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Green Cell",
+  "weapon": "G3SG1",
+  "finish": "Green Cell",
+  "rating": "III",
+  "def_index": 11,
+  "paint_index": 1305,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | New Roots",
+  "weapon": "G3SG1",
+  "finish": "New Roots",
+  "rating": "III",
+  "def_index": 11,
+  "paint_index": 930,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Orange Crash",
+  "weapon": "G3SG1",
+  "finish": "Orange Crash",
+  "rating": "III",
+  "def_index": 11,
+  "paint_index": 545,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Violet Murano",
+  "weapon": "G3SG1",
+  "finish": "Violet Murano",
+  "rating": "III",
+  "def_index": 11,
+  "paint_index": 739,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "G3SG1 | Orange Kimono",
+  "weapon": "G3SG1",
+  "finish": "Orange Kimono",
+  "rating": "IV",
+  "def_index": 11,
+  "paint_index": 465,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Army Sheen",
+  "weapon": "SCAR-20",
+  "finish": "Army Sheen",
+  "rating": "I",
+  "def_index": 38,
+  "paint_index": 298,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Carbon Fiber",
+  "weapon": "SCAR-20",
+  "finish": "Carbon Fiber",
+  "rating": "I",
+  "def_index": 38,
+  "paint_index": 70,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Sand Mesh",
+  "weapon": "SCAR-20",
+  "finish": "Sand Mesh",
+  "rating": "I",
+  "def_index": 38,
+  "paint_index": 116,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Arctic Camo Panels",
+  "weapon": "SCAR-20",
+  "finish": "Arctic Camo Panels",
+  "rating": "II",
+  "def_index": 38,
+  "paint_index": 1470,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Magna Carta",
+  "weapon": "SCAR-20",
+  "finish": "Magna Carta",
+  "rating": "II",
+  "def_index": 38,
+  "paint_index": 1028,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Palm",
+  "weapon": "SCAR-20",
+  "finish": "Palm",
+  "rating": "II",
+  "def_index": 38,
+  "paint_index": 157,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Brass",
+  "weapon": "SCAR-20",
+  "finish": "Brass",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 159,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Crimson Web",
+  "weapon": "SCAR-20",
+  "finish": "Crimson Web",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 232,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Grotto",
+  "weapon": "SCAR-20",
+  "finish": "Grotto",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 406,
+  "category": "gun",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3602669791"
+  ]
+ },
+ {
+  "name": "SCAR-20 | Poultrygeist",
+  "weapon": "SCAR-20",
+  "finish": "Poultrygeist",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 1139,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Splash Jam",
+  "weapon": "SCAR-20",
+  "finish": "Splash Jam",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 165,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Stone Mosaico",
+  "weapon": "SCAR-20",
+  "finish": "Stone Mosaico",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 865,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Torn",
+  "weapon": "SCAR-20",
+  "finish": "Torn",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 896,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Zinc",
+  "weapon": "SCAR-20",
+  "finish": "Zinc",
+  "rating": "III",
+  "def_index": 38,
+  "paint_index": 1371,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Jungle Slipstream",
+  "weapon": "SCAR-20",
+  "finish": "Jungle Slipstream",
+  "rating": "IV",
+  "def_index": 38,
+  "paint_index": 685,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "SCAR-20 | Sirocco Script",
+  "weapon": "SCAR-20",
+  "finish": "Sirocco Script",
+  "rating": "IV",
+  "def_index": 38,
+  "paint_index": 1453,
+  "category": "gun",
+  "guides": []
+ },
+ {
+  "name": "Broken Fang Gloves | Needle Point",
+  "weapon": "Broken Fang Gloves",
+  "finish": "Needle Point",
+  "rating": "II",
+  "def_index": 4725,
+  "paint_index": 10087,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Broken Fang Gloves | Unhinged",
+  "weapon": "Broken Fang Gloves",
+  "finish": "Unhinged",
+  "rating": "II",
+  "def_index": 4725,
+  "paint_index": 10088,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Broken Fang Gloves | Yellow-banded",
+  "weapon": "Broken Fang Gloves",
+  "finish": "Yellow-Banded",
+  "rating": "II",
+  "def_index": 4725,
+  "paint_index": 10086,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Driver Gloves | Plum Quill",
+  "weapon": "Driver Gloves",
+  "finish": "Plum Quill",
+  "rating": "I",
+  "def_index": 5031,
+  "paint_index": 1412,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Driver Gloves | Seigaiha",
+  "weapon": "Driver Gloves",
+  "finish": "Seigaiha",
+  "rating": "I",
+  "def_index": 5031,
+  "paint_index": 1404,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Driver Gloves | Convoy",
+  "weapon": "Driver Gloves",
+  "finish": "Convoy",
+  "rating": "II",
+  "def_index": 5031,
+  "paint_index": 10015,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Driver Gloves | Imperial Plaid",
+  "weapon": "Driver Gloves",
+  "finish": "Imperial Plaid",
+  "rating": "II",
+  "def_index": 5031,
+  "paint_index": 10042,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3523389712"
+  ]
+ },
+ {
+  "name": "Driver Gloves | Queen Jaguar",
+  "weapon": "Driver Gloves",
+  "finish": "Queen Jaguar",
+  "rating": "II",
+  "def_index": 5031,
+  "paint_index": 10071,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3482066304"
+  ]
+ },
+ {
+  "name": "Driver Gloves | Snow Leopard",
+  "weapon": "Driver Gloves",
+  "finish": "Snow Leopard",
+  "rating": "II",
+  "def_index": 5031,
+  "paint_index": 10070,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3338824509"
+  ]
+ },
+ {
+  "name": "Driver Gloves | Brocade Flowers",
+  "weapon": "Driver Gloves",
+  "finish": "Brocade Flowers",
+  "rating": "III",
+  "def_index": 5031,
+  "paint_index": 1400,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Driver Gloves | Wave Chaser",
+  "weapon": "Driver Gloves",
+  "finish": "Wave Chaser",
+  "rating": "IV",
+  "def_index": 5031,
+  "paint_index": 1398,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3683443266"
+  ]
+ },
+ {
+  "name": "Hand Wraps | Desert Shamagh",
+  "weapon": "Hand Wraps",
+  "finish": "Desert Shamagh",
+  "rating": "I",
+  "def_index": 5032,
+  "paint_index": 10081,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Arboreal",
+  "weapon": "Hand Wraps",
+  "finish": "Arboreal",
+  "rating": "II",
+  "def_index": 5032,
+  "paint_index": 10056,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Badlands",
+  "weapon": "Hand Wraps",
+  "finish": "Badlands",
+  "rating": "II",
+  "def_index": 5032,
+  "paint_index": 10036,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Constrictor",
+  "weapon": "Hand Wraps",
+  "finish": "Constrictor",
+  "rating": "II",
+  "def_index": 5032,
+  "paint_index": 10083,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Giraffe",
+  "weapon": "Hand Wraps",
+  "finish": "Giraffe",
+  "rating": "II",
+  "def_index": 5032,
+  "paint_index": 10082,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Spruce DDPAT",
+  "weapon": "Hand Wraps",
+  "finish": "Spruce DDPAT",
+  "rating": "II",
+  "def_index": 5032,
+  "paint_index": 10010,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | CAUTION!",
+  "weapon": "Hand Wraps",
+  "finish": "CAUTION!",
+  "rating": "III",
+  "def_index": 5032,
+  "paint_index": 10084,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Cobalt Skulls",
+  "weapon": "Hand Wraps",
+  "finish": "Cobalt Skulls",
+  "rating": "III",
+  "def_index": 5032,
+  "paint_index": 10053,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Slaughter",
+  "weapon": "Hand Wraps",
+  "finish": "Slaughter",
+  "rating": "III",
+  "def_index": 5032,
+  "paint_index": 10021,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Hand Wraps | Overprint",
+  "weapon": "Hand Wraps",
+  "finish": "Overprint",
+  "rating": "IV",
+  "def_index": 5032,
+  "paint_index": 10054,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2772035880"
+  ]
+ },
+ {
+  "name": "Moto Gloves | Finish Line",
+  "weapon": "Moto Gloves",
+  "finish": "Finish Line",
+  "rating": "I",
+  "def_index": 5033,
+  "paint_index": 10077,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Moto Gloves | Transport",
+  "weapon": "Moto Gloves",
+  "finish": "Transport",
+  "rating": "I",
+  "def_index": 5033,
+  "paint_index": 10051,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Moto Gloves | 3rd Commando Company",
+  "weapon": "Moto Gloves",
+  "finish": "3rd Commando Company",
+  "rating": "II",
+  "def_index": 5033,
+  "paint_index": 10080,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Moto Gloves | Blood Pressure",
+  "weapon": "Moto Gloves",
+  "finish": "Blood Pressure",
+  "rating": "II",
+  "def_index": 5033,
+  "paint_index": 10079,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Moto Gloves | Boom!",
+  "weapon": "Moto Gloves",
+  "finish": "Boom!",
+  "rating": "II",
+  "def_index": 5033,
+  "paint_index": 10027,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Moto Gloves | Cool Mint",
+  "weapon": "Moto Gloves",
+  "finish": "Cool Mint",
+  "rating": "II",
+  "def_index": 5033,
+  "paint_index": 10028,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Moto Gloves | Polygon",
+  "weapon": "Moto Gloves",
+  "finish": "Polygon",
+  "rating": "II",
+  "def_index": 5033,
+  "paint_index": 10052,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Moto Gloves | POW!",
+  "weapon": "Moto Gloves",
+  "finish": "POW!",
+  "rating": "II",
+  "def_index": 5033,
+  "paint_index": 10049,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2971792842"
+  ]
+ },
+ {
+  "name": "Moto Gloves | Spearmint",
+  "weapon": "Moto Gloves",
+  "finish": "Spearmint",
+  "rating": "II",
+  "def_index": 5033,
+  "paint_index": 10026,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Forest DDPAT",
+  "weapon": "Specialist Gloves",
+  "finish": "Forest DDPAT",
+  "rating": "I",
+  "def_index": 5034,
+  "paint_index": 10030,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Tiger Strike",
+  "weapon": "Specialist Gloves",
+  "finish": "Tiger Strike",
+  "rating": "I",
+  "def_index": 5034,
+  "paint_index": 10067,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Buckshot",
+  "weapon": "Specialist Gloves",
+  "finish": "Buckshot",
+  "rating": "II",
+  "def_index": 5034,
+  "paint_index": 10062,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Lime Polycam",
+  "weapon": "Specialist Gloves",
+  "finish": "Lime Polycam",
+  "rating": "II",
+  "def_index": 5034,
+  "paint_index": 1413,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Lt. Commander",
+  "weapon": "Specialist Gloves",
+  "finish": "Lt. Commander",
+  "rating": "II",
+  "def_index": 5034,
+  "paint_index": 10066,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Marble Fade",
+  "weapon": "Specialist Gloves",
+  "finish": "Marble Fade",
+  "rating": "II",
+  "def_index": 5034,
+  "paint_index": 10065,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Mogul",
+  "weapon": "Specialist Gloves",
+  "finish": "Mogul",
+  "rating": "II",
+  "def_index": 5034,
+  "paint_index": 10064,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Foundation",
+  "weapon": "Specialist Gloves",
+  "finish": "Foundation",
+  "rating": "III",
+  "def_index": 5034,
+  "paint_index": 10035,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Sunburst",
+  "weapon": "Specialist Gloves",
+  "finish": "Sunburst",
+  "rating": "III",
+  "def_index": 5034,
+  "paint_index": 1416,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3684467988"
+  ]
+ },
+ {
+  "name": "Specialist Gloves | Big Swell",
+  "weapon": "Specialist Gloves",
+  "finish": "Big Swell",
+  "rating": "IV",
+  "def_index": 5034,
+  "paint_index": 1437,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Blackbook",
+  "weapon": "Specialist Gloves",
+  "finish": "Blackbook",
+  "rating": "IV",
+  "def_index": 5034,
+  "paint_index": 1414,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Cloud Chaser",
+  "weapon": "Specialist Gloves",
+  "finish": "Cloud Chaser",
+  "rating": "IV",
+  "def_index": 5034,
+  "paint_index": 1440,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Specialist Gloves | Crimson Web",
+  "weapon": "Specialist Gloves",
+  "finish": "Crimson Web",
+  "rating": "IV",
+  "def_index": 5034,
+  "paint_index": 10061,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2818147579"
+  ]
+ },
+ {
+  "name": "Specialist Gloves | Emerald Web",
+  "weapon": "Specialist Gloves",
+  "finish": "Emerald Web",
+  "rating": "IV",
+  "def_index": 5034,
+  "paint_index": 10034,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2817501759"
+  ]
+ },
+ {
+  "name": "Specialist Gloves | Crimson Kimono",
+  "weapon": "Specialist Gloves",
+  "finish": "Crimson Kimono",
+  "rating": "V",
+  "def_index": 5034,
+  "paint_index": 10033,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2881155935",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=1752652697",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3128984318"
+  ]
+ },
+ {
+  "name": "Specialist Gloves | Fade",
+  "weapon": "Specialist Gloves",
+  "finish": "Fade",
+  "rating": "V",
+  "def_index": 5034,
+  "paint_index": 10063,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=1971358469",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3145111791",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3304802458"
+  ]
+ },
+ {
+  "name": "Sport Gloves | Pandora's Box",
+  "weapon": "Sport Gloves",
+  "finish": "Pandora's Box",
+  "rating": null,
+  "def_index": 5030,
+  "paint_index": 10037,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3655078148"
+  ]
+ },
+ {
+  "name": "Sport Gloves | Vice",
+  "weapon": "Sport Gloves",
+  "finish": "Vice",
+  "rating": null,
+  "def_index": 5030,
+  "paint_index": 10048,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3468987193"
+  ]
+ },
+ {
+  "name": "Sport Gloves | Frosty",
+  "weapon": "Sport Gloves",
+  "finish": "Frosty",
+  "rating": "I",
+  "def_index": 5030,
+  "paint_index": 1406,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Sport Gloves | Nocts",
+  "weapon": "Sport Gloves",
+  "finish": "Nocts",
+  "rating": "I",
+  "def_index": 5030,
+  "paint_index": 10076,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2736909254",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2926390500"
+  ]
+ },
+ {
+  "name": "Sport Gloves | Scarlet Shamagh",
+  "weapon": "Sport Gloves",
+  "finish": "Scarlet Shamagh",
+  "rating": "I",
+  "def_index": 5030,
+  "paint_index": 10075,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Sport Gloves | Amphibious",
+  "weapon": "Sport Gloves",
+  "finish": "Amphibious",
+  "rating": "II",
+  "def_index": 5030,
+  "paint_index": 10045,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3651625896"
+  ]
+ },
+ {
+  "name": "Sport Gloves | Big Game",
+  "weapon": "Sport Gloves",
+  "finish": "Big Game",
+  "rating": "II",
+  "def_index": 5030,
+  "paint_index": 10074,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2870420066"
+  ]
+ },
+ {
+  "name": "Sport Gloves | Bronze Morph",
+  "weapon": "Sport Gloves",
+  "finish": "Bronze Morph",
+  "rating": "II",
+  "def_index": 5030,
+  "paint_index": 10046,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Sport Gloves | Occult",
+  "weapon": "Sport Gloves",
+  "finish": "Occult",
+  "rating": "III",
+  "def_index": 5030,
+  "paint_index": 1417,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Sport Gloves | Violet Beadwork",
+  "weapon": "Sport Gloves",
+  "finish": "Violet Beadwork",
+  "rating": "III",
+  "def_index": 5030,
+  "paint_index": 1405,
+  "category": "gloves",
+  "guides": []
+ },
+ {
+  "name": "Sport Gloves | Ultra Violent",
+  "weapon": "Sport Gloves",
+  "finish": "Ultra Violent",
+  "rating": "IV",
+  "def_index": 5030,
+  "paint_index": 1410,
+  "category": "gloves",
+  "guides": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3683774994",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3684062805",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3683787561"
+  ]
+ }
+]

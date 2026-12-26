@@ -1,0 +1,3096 @@
+{
+ "AUG | Condemned": {
+  "status": "no_list",
+  "note": "chainlink / Hydrographic, seeds 0-1000 - no rare list published",
+  "sources": []
+ },
+ "Dual Berettas | Moon in Libra": {
+  "status": "no_list",
+  "note": "zodiac / Spray-Paint, X/Y/rotation varies - no rare list",
+  "sources": []
+ },
+ "FAMAS | Halftone Wash": {
+  "status": "no_list",
+  "note": "ht_splash mask, X/Y/rotation varies - no rare list",
+  "sources": []
+ },
+ "FAMAS | Night Borre": {
+  "status": "no_list",
+  "note": "norse_knots - Norse index marks unique seeds, but no ranking",
+  "sources": []
+ },
+ "FAMAS | Styx": {
+  "status": "no_list",
+  "note": "nuclear_skulls_02 - no rare list",
+  "sources": []
+ },
+ "G3SG1 | Orange Kimono": {
+  "status": "no_list",
+  "note": "kimono_diamonds - no rare list",
+  "sources": []
+ },
+ "Glock-18 | Dragon Tattoo": {
+  "status": "no_list",
+  "note": "dragon_glock, Y offset varies - no rare list",
+  "sources": []
+ },
+ "M249 | Emerald Poison Dart": {
+  "status": "no_list",
+  "note": "m249_frog_original - seed-inspectable, no ranking",
+  "sources": []
+ },
+ "M249 | Shipping Forecast": {
+  "status": "no_list",
+  "note": "zodiac - no rare list",
+  "sources": []
+ },
+ "M4A4 | Aeolian Dark": {
+  "status": "no_list",
+  "note": "impact IV confirmed, no seed ranking exposed",
+  "sources": []
+ },
+ "M4A4 | Modern Hunter": {
+  "status": "no_list",
+  "note": "collector interest exists but no repeatable seed ranking",
+  "sources": []
+ },
+ "M4A4 | Zirka": {
+  "status": "no_list",
+  "note": "'best star position' is corroborated as a CONCEPT, but no trustworthy seed number - do not promote one",
+  "sources": []
+ },
+ "MAC-10 | Copper Borre": {
+  "status": "no_list",
+  "note": "unique X/Y-offset seeds indexed, but no ranking",
+  "sources": []
+ },
+ "MAC-10 | Poplar Thicket": {
+  "status": "no_list",
+  "note": "forest2, X/Y/rotation varies - no rare list",
+  "sources": []
+ },
+ "MAG-7 | Memento": {
+  "status": "no_list",
+  "note": "icosahedron - offset extrema deliberately NOT treated as rare",
+  "sources": []
+ },
+ "MP5-SD | Neon Squeezer": {
+  "status": "no_list",
+  "note": "overpass paint-pen mask - no rare list",
+  "sources": []
+ },
+ "MP7 | Coral Paisley": {
+  "status": "conflict",
+  "note": "EXCLUDED - sources conflict: pattern.wiki exposes X/Y/rotation, CS.MONEY says 'No pattern difference'. Resolve visually first.",
+  "sources": []
+ },
+ "P250 | Mint Kimono": {
+  "status": "no_list",
+  "note": "kimono_diamonds, seeds 0-1000 browsable on pattern.wiki, but no community rare-tier classification - do NOT invent one",
+  "sources": []
+ },
+ "MP9 | Spy Prototype": {
+  "status": "no_list",
+  "note": "no independently reproducible named motif or ranked seed list found",
+  "sources": []
+ },
+ "Nova | Blaze Orange": {
+  "status": "no_list",
+  "note": "hunter_modern / Spray-Paint, scale 2.5 - X/Y and rotation vary, no rare placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_hunter_blaze_orange/weapon_nova/"
+  ]
+ },
+ "Nova | Modern Hunter": {
+  "status": "no_list",
+  "note": "collectors do pick examples on looks, but no reproducible seed ranking",
+  "sources": []
+ },
+ "Nova | Moon in Libra": {
+  "status": "no_list",
+  "note": "zodiac / Spray-Paint, scale 3.0 - offsets and rotation vary, no motif tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_zodiac1/weapon_nova/"
+  ]
+ },
+ "Nova | Tempest": {
+  "status": "no_list",
+  "note": "no supported named motif or seed ranking",
+  "sources": []
+ },
+ "P2000 | Dispatch": {
+  "status": "no_list",
+  "note": "no supported named motif or seed ranking",
+  "sources": []
+ },
+ "P250 | Drought": {
+  "status": "no_list",
+  "note": "desert_skulls / Hydrographic - a trade thread asking about rare Drought patterns concluded some look better but nothing exceptionally rare is known. Community evidence AGAINST a strong rarity claim, not proof of impossibility",
+  "sources": [
+   "https://pattern.wiki/skin/sp_desert_skulls_dawn/weapon_p250/",
+   "https://www.reddit.com/r/GlobalOffensiveTrade/comments/qibin7/"
+  ]
+ },
+ "P250 | Modern Hunter": {
+  "status": "no_list",
+  "note": "hunter_modern / Spray-Paint, scale 3.0 - trading evidence concerns STICKER positioning and individual items, not a paint-seed tier, so no seed is promoted",
+  "sources": [
+   "https://pattern.wiki/skin/hy_hunter_modern/weapon_p250/"
+  ]
+ },
+ "P250 | Red Tide": {
+  "status": "no_list",
+  "note": "pattern-relevant, but no reproducible rare/best classification",
+  "sources": []
+ },
+ "P90 | Glacier Mesh": {
+  "status": "no_list",
+  "note": "chainlink / Hydrographic, scale 1.75 - per-seed pages exist (proving placement varies), but no defensible best-mesh tier",
+  "sources": [
+   "https://pattern.wiki/skin/sp_mesh_glacier/weapon_p90/425"
+  ]
+ },
+ "P90 | Tiger Pit": {
+  "status": "no_list",
+  "note": "tigers / Anodized Multicolored, scale 3.7 - no reliable tiger-placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/am_tigers_brown/weapon_p90/"
+  ]
+ },
+ "P90 | Virus": {
+  "status": "no_list",
+  "note": "zombie / Spray-Paint, scale 4.0 - no defensible zombie-placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_zombie/weapon_p90/"
+  ]
+ },
+ "P90 | Wash me": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://www.reddit.com/r/ohnePixel/comments/1g2tzy4",
+   "https://steamcommunity.com/market/listings/730/G18132085013004"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "PP-Bizon | Bizoom": {
+  "status": "no_list",
+  "note": "market listings expose differing Pattern Template values (593, 162, 82, 672 seen) which prove variation ONLY - they are ordinary listings and must never be imported as rare seeds",
+  "sources": [
+   "https://steamcommunity.com/market/listings/730/G181A20DE0A3004"
+  ]
+ },
+ "PP-Bizon | Blue Streak": {
+  "status": "no_list",
+  "note": "splatter / Spray-Paint, scale 2.5 - no defensible rare splatter tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_splatter/weapon_bizon/"
+  ]
+ },
+ "PP-Bizon | Cold Cell": {
+  "status": "no_list",
+  "note": "market listings expose Pattern Templates (656, 860, 697, 430, 486, 513, 606, 694, 987, 22) - these are ordinary listing examples, NOT rare seeds, and must not be imported",
+  "sources": [
+   "https://steamcommunity.com/market/listings/730/G181A2082063004"
+  ]
+ },
+ "PP-Bizon | Jungle Slipstream": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT; csgoskins.gg independently confirms Pattern Variants: Yes. Pattern Variants = Yes means the texture moves, NOT that a collectible family exists",
+  "sources": [
+   "https://wiki.cs.money/weapons/pp-bizon/jungle-slipstream",
+   "https://csgoskins.gg/items/pp-bizon-jungle-slipstream"
+  ]
+ },
+ "PP-Bizon | Modern Hunter": {
+  "status": "no_list",
+  "note": "collectors selected individual examples on looks, but no reproducible rare seed tier",
+  "sources": []
+ },
+ "PP-Bizon | Water Sigil": {
+  "status": "no_list",
+  "note": "csgoskins.gg marks Pattern Variants: Yes (Hydrographic, catalog 224) and dispattern offers per-seed inspection, but no named rare motif list was recovered",
+  "sources": [
+   "https://csgoskins.gg/items/pp-bizon-water-sigil",
+   "https://dispattern.com/WEAPONS/PP-BIZON/PP-BIZON_WATER_SIGIL"
+  ]
+ },
+ "R8 Revolver | Monarch": {
+  "status": "no_list",
+  "note": "no source strong enough to assign rare/best seeds",
+  "sources": []
+ },
+ "AK-47 | Olive Polycam": {
+  "status": "no_list",
+  "note": "market listings expose many Pattern Templates and a video walks all 1,000, so the seed space is fully inspectable - but no rare tier is published",
+  "sources": [
+   "https://dispattern.com/WEAPONS/AK-47/AK-47_OLIVE_POLYCAM",
+   "https://www.youtube.com/watch?v=ROvxnDdfMSA"
+  ],
+  "forbidden": {
+   "numbers": [
+    84,
+    93,
+    218,
+    248,
+    281,
+    289,
+    299,
+    320,
+    331,
+    340,
+    405,
+    438,
+    506,
+    640,
+    646,
+    878,
+    957,
+    967
+   ],
+   "why": "ordinary Steam Market listing templates"
+  }
+ },
+ "AUG | Bengal Tiger": {
+  "status": "no_list",
+  "note": "tiger / Spray-Paint, scale 3.0 - only the X offset varies; no collector stripe tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_tiger/weapon_aug/"
+  ],
+  "forbidden": {
+   "numbers": [
+    402,
+    922
+   ],
+   "why": "ordinary Steam Market listing templates"
+  }
+ },
+ "AUG | Daedalus": {
+  "status": "no_list",
+  "note": "labyrinth_basic / Hydrographic, scale 1.0 - X/Y varies. Do NOT infer a 'best labyrinth' from offset sorting",
+  "sources": [
+   "https://pattern.wiki/skin/sp_labyrinth3/weapon_aug/"
+  ]
+ },
+ "AUG | Death by Puppy": {
+  "status": "no_list",
+  "note": "aug_death_by_doggy / Anodized Multicolored, scale 2.2 - highly pattern-dependent texture, but no published best-character-placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/am_aug_death_by_doggy/weapon_aug/"
+  ]
+ },
+ "AUG | Midnight Lily": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/am_bloom_blue/weapon_aug/",
+   "https://www.reddit.com/r/GlobalOffensiveTrade/comments/dz5gh1"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "AUG | Navy Murano": {
+  "status": "no_list",
+  "note": "murano_glass / Spray-Paint, scale 4.6. A price check on an extremely low-float example was told it was 'nothing special' beyond float - no evidence of a pattern premium",
+  "sources": [
+   "https://pattern.wiki/skin/hy_murano_blue/weapon_aug/478",
+   "https://www.reddit.com/r/GlobalOffensiveTrade/comments/l6cvwt"
+  ],
+  "forbidden": {
+   "numbers": [
+    54
+   ],
+   "why": "ordinary Steam Market listing template"
+  }
+ },
+ "AUG | Radiation Hazard": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skins/weapon_aug/",
+   "https://www.reddit.com/r/ohnePixel/comments/1roe9ez/patern_aug_radiation_hazard/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "AWP | Pit Viper": {
+  "status": "no_list",
+  "note": "snakeskin / Spray-Paint, scale 3.5 - X/Y/rotation vary, no defensible snakeskin tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_snakeskin/weapon_awp/"
+  ],
+  "forbidden": {
+   "numbers": [
+    359,
+    393,
+    412,
+    575,
+    602,
+    636,
+    649,
+    763,
+    897
+   ],
+   "why": "pattern.wiki ROTATION extrema (359.8deg .. 0.23deg) - a mathematical sort, not rarity"
+  }
+ },
+ "AWP | Snake Camo": {
+  "status": "no_list",
+  "note": "snake / Hydrographic, scale 1.5 - no named snake-placement motif recovered",
+  "sources": [
+   "https://pattern.wiki/skin/sp_snake/weapon_awp/"
+  ]
+ },
+ "CZ75-Auto | Green Plaid": {
+  "status": "no_list",
+  "note": "tartan1 / Spray-Paint, scale 4.0 - no rare tartan tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_plaid2/weapon_cz75a/",
+   "https://swap.gg/uk/wiki/cz75-auto/green-plaid"
+  ],
+  "forbidden": {
+   "numbers": [
+    74,
+    293,
+    412,
+    606,
+    783
+   ],
+   "why": "pattern.wiki highest-Y-offset rows - offset extrema, not tiers"
+  }
+ },
+ "CZ75-Auto | Hexane": {
+  "status": "no_list",
+  "note": "hive / Spray-Paint, scale 1.5 - no best-hive placement list",
+  "sources": [
+   "https://pattern.wiki/skin/hy_bluehex/weapon_cz75a/"
+  ]
+ },
+ "CZ75-Auto | Honey Paisley": {
+  "status": "no_list",
+  "note": "seed transforms vary, but pattern.wiki currently reports Pattern: None and Pattern Scale: None for this finish despite exposing per-seed data - treat its metadata cautiously",
+  "sources": [
+   "https://pattern.wiki/skin/hye_paisley_desat/weapon_cz75a/151"
+  ],
+  "forbidden": {
+   "numbers": [
+    245,
+    736,
+    761,
+    862
+   ],
+   "why": "highest-Y-offset rows - geometry observations, not rare patterns"
+  }
+ },
+ "CZ75-Auto | Jungle Dashed": {
+  "status": "no_list",
+  "note": "camo_tape_short / Hydrographic, scale 1.5 - no rare camo-placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/sp_tape_short_jungle/weapon_cz75a/"
+  ]
+ },
+ "CZ75-Auto | Midnight Palm": {
+  "status": "no_list",
+  "note": "palm / Hydrographic, scale 1.5 - no best-palm placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/sp_palm_night/weapon_cz75a/"
+  ]
+ },
+ "CZ75-Auto | Poison Dart": {
+  "status": "no_list",
+  "note": "nitrogen_cz75 / Anodized Multicolored, scale 4.0 - no rare dart-placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/am_nitrogen/weapon_cz75a/"
+  ]
+ },
+ "CZ75-Auto | Twist": {
+  "status": "no_list",
+  "note": "gyrate_cz75 / Anodized Multicolored, scale 1.4 - no rare spiral tier",
+  "sources": [
+   "https://pattern.wiki/skin/am_gyrate/weapon_cz75a/"
+  ]
+ },
+ "Desert Eagle | Midnight Storm": {
+  "status": "no_list",
+  "note": "traded on float/stickers, not on a paint-seed premium. NOTE: it is one of the Deagle finishes hit by the old front-texture/model issue - that is a MODEL BUG, never mistake it for a rare pattern",
+  "sources": [
+   "https://www.reddit.com/r/GlobalOffensive/comments/dyrh5l"
+  ]
+ },
+ "Desert Eagle | Mint Fan": {
+  "status": "no_list",
+  "note": "no rare/best seed list strong enough to publish; do not turn ordinary pattern-template differences into tiers",
+  "sources": []
+ },
+ "Desert Eagle | Sunset Storm 弐": {
+  "status": "no_list",
+  "note": "also affected by the old Deagle front-texture/model issue - a visual defect of the model, NOT evidence of a rare seed",
+  "sources": [
+   "https://www.reddit.com/r/GlobalOffensive/comments/dyrh5l"
+  ]
+ },
+ "Desert Eagle | The Bronze": {
+  "status": "no_list",
+  "note": "no sufficiently supported rare/best ranking; keep queued rather than inventing a tier",
+  "sources": []
+ },
+ "Desert Eagle | The Daily Deagle": {
+  "status": "no_list",
+  "note": "grayscale finish with a dedicated Dispattern seed-analysis page, so the seed space is browsable - but no collector source defines rare/best seeds",
+  "sources": [
+   "https://dispattern.com/WEAPONS/DESERT%20EAGLE/DESERT_EAGLE_THE_DAILY_DEAGLE"
+  ]
+ },
+ "Desert Eagle | Urban DDPAT": {
+  "status": "no_list",
+  "note": "Digital Disruptive Pattern hydrographic; market listings expose templates but DDPAT placement has no collector evidence behind it",
+  "sources": [],
+  "forbidden": {
+   "numbers": [
+    524
+   ],
+   "why": "ordinary Steam Market listing template"
+  }
+ },
+ "Dual Berettas | Marina": {
+  "status": "negative",
+  "note": "CS.MONEY states the pattern index affects the texture overlay but that rare or special variations are ABSENT; csgoskins.gg confirms the look is pattern-affected. Texture moving is not a collectible family",
+  "sources": [
+   "https://wiki.cs.money/weapons/dual-berettas/marina",
+   "https://csgoskins.gg/items/dual-berettas-marina/souvenir-well-worn"
+  ]
+ },
+ "FAMAS | Byproduct": {
+  "status": "no_list",
+  "note": "gold burst pattern; template variation only",
+  "sources": [],
+  "forbidden": {
+   "numbers": [
+    815
+   ],
+   "why": "ordinary Steam Market listing template"
+  }
+ },
+ "FAMAS | Crypsis": {
+  "status": "no_list",
+  "note": "famas_ghost_insects / Hydrographic, scale 1.25 - no defensible insect-placement list",
+  "sources": [
+   "https://pattern.wiki/skin/sp_famas_ghost_insects/weapon_famas/",
+   "https://wiki.cs.money/weapons/famas/crypsis"
+  ]
+ },
+ "FAMAS | Doomkitty": {
+  "status": "negative",
+  "note": "UPGRADED from no_list: the pattern moves, but CS.MONEY explicitly states rare/special variations are ABSENT. Do not import random skull placements as rare seeds",
+  "sources": [
+   "https://wiki.cs.money/weapons/famas/doomkitty"
+  ]
+ },
+ "FAMAS | Hexane": {
+  "status": "no_list",
+  "note": "hive / Spray-Paint, scale 1.5 - hexagonal grid, no best-hex placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_bluehex/weapon_famas/"
+  ]
+ },
+ "FAMAS | Macabre": {
+  "status": "no_list",
+  "note": "no explicit rare/best ranking strong enough to publish; do not generate a tier from ordinary templates",
+  "sources": []
+ },
+ "FAMAS | Meltdown": {
+  "status": "no_list",
+  "note": "nuclear_pattern / Anodized Multicolored, scale 2.2 - no rare nuclear-symbol placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/am_nuclear_pattern4_famas/weapon_famas/"
+  ]
+ },
+ "FAMAS | Neural Net": {
+  "status": "no_list",
+  "note": "hundreds of listings expose differing templates - strong proof of variation, zero proof of rarity",
+  "sources": [],
+  "forbidden": {
+   "numbers": [
+    72,
+    90,
+    113,
+    136,
+    144,
+    152,
+    199,
+    212,
+    218,
+    278,
+    430,
+    432,
+    485,
+    549,
+    629,
+    729,
+    733,
+    740,
+    745,
+    853
+   ],
+   "why": "ordinary Steam Market listing templates (20 sampled)"
+  }
+ },
+ "FAMAS | Palm": {
+  "status": "no_list",
+  "note": "palm leaves used as stencils; many templates, no collector tier",
+  "sources": [],
+  "forbidden": {
+   "numbers": [
+    36,
+    164,
+    248,
+    265,
+    412
+   ],
+   "why": "ordinary Steam Market listing templates"
+  }
+ },
+ "FAMAS | Prime Conspiracy": {
+  "status": "no_list",
+  "note": "numbers_flipped / Anodized Multicolored, scale 1.2 - X/Y vary; no ranking for number placement",
+  "sources": [
+   "https://pattern.wiki/skin/am_numbers_magenta/weapon_famas/"
+  ],
+  "forbidden": {
+   "numbers": [
+    56,
+    111,
+    283,
+    527,
+    782
+   ],
+   "why": "market listing templates + one example seed page (111)"
+  }
+ },
+ "FAMAS | Sundown": {
+  "status": "no_list",
+  "note": "palm / Hydrographic, scale 1.0 - no rare sunset/palm placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/sp_palm_sunset/weapon_famas/"
+  ],
+  "forbidden": {
+   "numbers": [
+    230
+   ],
+   "why": "an example seed page, not a rare seed"
+  }
+ },
+ "Five-SeveN | Coolant": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://www.reddit.com/r/cs2/comments/1nxnzjg"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "Five-SeveN | Fraise Crane": {
+  "status": "lead",
+  "note": "LEAD: a Jan-2026 report documents the SAME item appearing with a completely different-looking pattern rather than a minor warp, so texture placement materially changes this skin. No crane-placement ranking recovered - high-priority visual motif hunt, invent nothing",
+  "sources": [
+   "https://www.reddit.com/r/cs2/comments/1qlb3hw/skin_pattern_changed/"
+  ]
+ },
+ "Five-SeveN | Midnight Paintover": {
+  "status": "no_list",
+  "note": "community discussion is about trade-up economics, supply and float - not pattern overpay or named motifs",
+  "sources": [
+   "https://www.reddit.com/r/csgomarketforum/comments/1rv4vwo/discussion_fiveseven_midnight_paintover_fn/"
+  ]
+ },
+ "G3SG1 | Green Cell": {
+  "status": "no_list",
+  "note": "wax_rub_hexagon mask / Hydrographic - the source lists per-seed X/Y/rotation transforms, which prove variation and nothing else",
+  "sources": [
+   "https://pattern.wiki/skin/sp_khaki_camo/weapon_g3sg1/"
+  ],
+  "forbidden": {
+   "numbers": [
+    0,
+    2,
+    3
+   ],
+   "why": "example seeds quoted only to show X/Y/rotation transforms vary"
+  }
+ },
+ "G3SG1 | New Roots": {
+  "status": "negative",
+  "note": "CS.MONEY states the pattern index affects the texture overlay but that rare or special variations are ABSENT. The floral/vine texture moves, but that is not a recognised rare family",
+  "sources": [
+   "https://wiki.cs.money/weapons/g3sg1/new-roots"
+  ]
+ },
+ "Five-SeveN | Nightshade": {
+  "status": "no_list",
+  "note": "guide ID, skin name and seed/motif terms were all re-searched after the author withdrew the content; no trustworthy indexed seed list surfaced. Next move is a Wayback/cache hunt or a visual scan if the old images can be recovered",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2582209904"
+  ]
+ },
+ "Huntsman Knife | Marble Fade": {
+  "status": "no_list",
+  "note": "Fire & Ice is confirmed seed-driven AND weapon-specific, but no trustworthy Huntsman table exists. Never transfer Karambit/M9/Butterfly/Flip/Gut F&I seeds",
+  "sources": [
+   "https://csuncut.com/guides/marble-fade-fire-and-ice",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3339886623"
+  ]
+ },
+ "Navaja Knife | Marble Fade": {
+  "status": "no_list",
+  "note": "red-tip and visual examples circulate, but nothing strong enough to publish a Max F&I / F&I / Fake F&I / Ice & Fire list",
+  "sources": [
+   "https://csuncut.com/guides/marble-fade-fire-and-ice"
+  ]
+ },
+ "Shadow Daggers | Marble Fade": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — the Marble Fade blade is too small for pattern variation to matter and no guide grades it. Card suppressed.",
+  "sources": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3339886623"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Classic Knife | Slaughter": {
+  "status": "no_list",
+  "note": "motif names corroborated historically; LEADS ONLY, not imported: 902 described by a 2020 owner as an Angel, 999 by a 2021 owner as a playside heart",
+  "sources": []
+ },
+ "Gut Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [
+   "https://wiki.cs.money/weapons/gut-knife/slaughter"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Kukri Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Navaja Knife | Slaughter": {
+  "status": "no_list",
+  "note": "no exact-model table. Do NOT use a generic Slaughter list unless the source proves Navaja geometry",
+  "sources": []
+ },
+ "Nomad Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [
+   "https://wiki.cs.money/weapons/nomad-knife/slaughter"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Paracord Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [
+   "https://wiki.cs.money/weapons/paracord-knife/slaughter"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Skeleton Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [
+   "https://wiki.cs.money/weapons/skeleton-knife/slaughter"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Stiletto Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [
+   "https://wiki.cs.money/weapons/stiletto-knife/slaughter"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Talon Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [
+   "https://wiki.cs.money/weapons/talon-knife/slaughter"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "Ursus Knife | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "CZ75-Auto | Crimson Web": {
+  "status": "no_list",
+  "note": "web finish is seed-based but no defensible CZ75 centred/clean/partial table; no pattern.wiki transform was converted into a web tier",
+  "sources": []
+ },
+ "Desert Eagle | Crimson Web": {
+  "status": "no_list",
+  "note": "collector-relevant, but no source maps centred/clean/partial webs to Deagle seeds",
+  "sources": []
+ },
+ "Kukri Knife | Crimson Web": {
+  "status": "lead",
+  "note": "LEAD: community posts identify seed 284 as having a CENTRED WEB. The source is explicit that 284 must NOT be imported as Tier 1 until it is visually checked against the archive's centred-web definition - so it is recorded here, not as a seed",
+  "sources": [
+   "https://pattern.wiki/skin/hy_webs/weapon_knife_kukri/"
+  ]
+ },
+ "R8 Revolver | Crimson Web": {
+  "status": "no_list",
+  "note": "webs / Spray-Paint / 0-1000 confirmed; offset and rotation extremes deliberately ignored",
+  "sources": [
+   "https://pattern.wiki/skin/hy_webs/weapon_revolver/"
+  ]
+ },
+ "SCAR-20 | Crimson Web": {
+  "status": "no_list",
+  "note": "webs / Spray-Paint / 0-1000 confirmed; no centred-web ranking recovered",
+  "sources": [
+   "https://pattern.wiki/skin/hy_webs_darker/weapon_scar20/"
+  ]
+ },
+ "Galil AR | Kami": {
+  "status": "no_list",
+  "note": "named Kami motifs are expected to exist but no indexed guide maps them to paint seeds",
+  "sources": []
+ },
+ "Hand Wraps | Cobalt Skulls": {
+  "status": "no_list",
+  "note": "target is clean skull placement; no exact seed list recovered",
+  "sources": []
+ },
+ "Zeus x27 | Earth Mandala": {
+  "status": "no_list",
+  "note": "no explicit collector-ranked seed list recovered",
+  "sources": []
+ },
+ "SCAR-20 | Jungle Slipstream": {
+  "status": "negative",
+  "note": "documentation says the pattern index changes the overlay but recognised rare/special variants are absent - same finding as PP-Bizon Jungle Slipstream",
+  "sources": []
+ },
+ "XM1014 | Blaze Orange": {
+  "status": "negative",
+  "note": "documentation says the pattern index changes the overlay but recognised rare/special variants are absent",
+  "sources": []
+ },
+ "SCAR-20 | Sirocco Script": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Aloha": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Basket Halftone": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Hypnotic": {
+  "status": "no_list",
+  "note": "no importable list. NOTE: this did NOT inherit MP9 | Hypnotic's seeds - same finish name, different weapon and paint kit, so the seeds mean nothing across them",
+  "sources": []
+ },
+ "SG 553 | Lush Ruins": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Sans Comic": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Spring Twilly": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Bamboo Shadow": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Crimson Batik": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Blaze": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Bone Pile": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Oscillator": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Frost Borre": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Quicksilver": {
+  "status": "no_list",
+  "note": "searched for dedicated guides, tier lists, named motifs and collector seed classifications; nothing importable recovered",
+  "sources": []
+ },
+ "Glock-18 | Pink DDPAT": {
+  "status": "negative",
+  "note": "pattern.wiki exposes 0-1000 and even COMPUTES pink coverage - which looks like importable ranking data - but CS.MONEY states rare/special variations are absent, so the coverage extrema are not promoted. A site being able to compute a metric is not the same as a community having established one",
+  "sources": [
+   "https://pattern.wiki/skin/hy_ddpat_pink/weapon_glock/",
+   "https://wiki.cs.money/weapons/glock-18/pink-ddpat"
+  ]
+ },
+ "Glock-18 | Synth Leaf": {
+  "status": "negative",
+  "note": "seed placement and rotation vary, but CS.MONEY states rare/special variations are absent; no leaf-position tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_leaf_blue/weapon_glock/",
+   "https://wiki.cs.money/weapons/glock-18/synth-leaf"
+  ]
+ },
+ "M4A4 | Dark Blossom": {
+  "status": "negative",
+  "note": "CS.MONEY documentation states this skin has no valuable pattern variants",
+  "sources": [
+   "https://cs.money/csgo/m4a4-dark-blossom-factory-new/"
+  ]
+ },
+ "MAC-10 | Palm": {
+  "status": "negative",
+  "note": "pattern index affects the overlay, but CS.MONEY states rare/special variations are absent",
+  "sources": [
+   "https://wiki.cs.money/weapons/mac-10/palm"
+  ]
+ },
+ "Galil AR | Grey Smoke": {
+  "status": "no_list",
+  "note": "pattern.wiki exposes individual seed renders; the indexed examples are just renders, not a ranking. No named Grey Smoke collector tier exists",
+  "sources": [
+   "https://pattern.wiki/skin/soch_blorb_bw_galilar/weapon_galilar/"
+  ],
+  "forbidden": {
+   "numbers": [
+    176,
+    672,
+    727,
+    969
+   ],
+   "why": "pattern.wiki indexed render examples - not rarity evidence"
+  }
+ },
+ "Glock-18 | Franklin": {
+  "status": "no_list",
+  "note": "the money pattern varies across 0-1000 with X/Y/rotation, but no defensible bill-placement tier was recovered",
+  "sources": [
+   "https://pattern.wiki/skin/cu_money_glock/weapon_glock/"
+  ]
+ },
+ "MAC-10 | Nuclear Garden": {
+  "status": "no_list",
+  "note": "nuclear_skulls_02 across 0-1000 with X/Y/rotation; no defensible skull-placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/am_nuclear_skulls3_mac10/weapon_mac10/"
+  ]
+ },
+ "Hand Wraps | CAUTION!": {
+  "status": "no_list",
+  "note": "trading evidence emphasises float/wear rather than pattern; no defensible named paint-seed ranking",
+  "sources": []
+ },
+ "Hand Wraps | Slaughter": {
+  "status": "negative",
+  "note": "Manually searched 2026-08-07 — no Slaughter motif list published for this knife. Only Classic Knife (Angel) and Navaja Knife (Dogbone) have sourced motifs. Card suppressed.",
+  "sources": [],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "no_list"
+ },
+ "G3SG1 | Orange Crash": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "G3SG1 | Violet Murano": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "Galil AR | Crimson Tsunami": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "Galil AR | Orange DDPAT": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "Glock-18 | Brass": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "M249 | Sleet": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "M4A1-S | Blood Tiger": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "M4A1-S | Rose Hex": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "MAC-10 | Acid Hex": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "MAC-10 | Aloha": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "MAC-10 | Lapis Gator": {
+  "status": "no_list",
+  "note": "dedicated-guide, rare-seed, named-motif and collector-ranking searches recovered nothing importable; market templates and transform extrema excluded",
+  "sources": []
+ },
+ "Sport Gloves | Violet Beadwork": {
+  "status": "lead",
+  "note": "LEAD: two visual families are community-documented - a centred DIAMOND and an X PATTERN - but no numerical Diamond-vs-X map exists. Two seeds are discussed and were explicitly NOT promoted by the source: 306 (called an X-pattern example by a commenter) and 150 (owner described it as 'Minecraft amber eyes' - an individual observation, not a tier). Next action is a visual 0-1000 split into Diamond / X, then rank centring quality",
+  "sources": [
+   "https://www.reddit.com/r/ohnePixel/comments/1rsjsen/some_rare_patterns_on_new_gloves/",
+   "https://dispattern.com/GLOVES/SPORT/SPORT_GLOVES_VIOLET_BEADWORK"
+  ]
+ },
+ "MP9 | Pandora's Box": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "P90 | Death by Kitty": {
+  "status": "no_list",
+  "note": "all 1,000 seeds are mechanically browsable, but searches returned FLOAT-rank discussion rather than a rare cat-skull placement ranking",
+  "sources": []
+ },
+ "P90 | Cocoa Rampage": {
+  "status": "no_list",
+  "note": "full 0-1000 mechanics verified, no collector tier",
+  "sources": []
+ },
+ "MAC-10 | Urban DDPAT": {
+  "status": "no_list",
+  "note": "full 0-1000 mechanics verified; the historical trading evidence is float-driven, not seed-premium evidence",
+  "sources": []
+ },
+ "MAC-10 | Red Filigree": {
+  "status": "no_list",
+  "note": "results were float / investment discussion, not a rare pattern classification",
+  "sources": []
+ },
+ "MAG-7 | Core Breach": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MAG-7 | Hazard": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MAG-7 | Rust Coat": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MAG-7 | Wildwood": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP5-SD | Lime Hex": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP7 | Asterion": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP7 | Forest DDPAT": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP7 | Impire": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP7 | Skulls": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP7 | Teal Blossom": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Bioleak": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Dark Age": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Green Plaid": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Old Roots": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Rose Iron": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Sand Scale": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Setting Sun": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Shredded": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "MP9 | Stained Glass": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Negev | Boroque Sand": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Negev | Bulkhead": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Negev | Nuclear Waste": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Negev | Palm": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Nova | Baroque Orange": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Nova | Currents": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Nova | Mandrel": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Nova | Polar Mesh": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Nova | Predator": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Nova | Rust Coat": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P2000 | Coral Halftone": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P2000 | Pulse": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P2000 | Royal Baroque": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P2000 | Space Race": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P250 | Constructivist": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P250 | Dark Filigree": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P250 | Exchanger": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P250 | Franklin": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P250 | Sedimentary": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P250 | Small Game": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P250 | Supernova": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P90 | Ancient Earth": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P90 | Baroque Red": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P90 | Blind Spot": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P90 | Cold Blooded": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "P90 | Facility Negative": {
+  "status": "no_list",
+  "note": "guide-first search for dedicated guides, tier lists, named motifs and collector rankings recovered nothing importable",
+  "sources": []
+ },
+ "Tec-9 | Toxic": {
+  "status": "negative",
+  "note": "a community thread asked directly whether a skull placement could be a desirable 'kitty'-type pattern; the answer was that there are NO desired patterns on this skin. Do not manufacture a Toxic tier without substantially stronger contrary evidence",
+  "sources": [
+   "https://www.reddit.com/r/ohnePixel/comments/1j44ijx"
+  ]
+ },
+ "Tec-9 | Phoenix Chalk": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://www.youtube.com/watch?v=j8h_YDbr1Sw"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "SCAR-20 | Poultrygeist": {
+  "status": "no_list",
+  "note": "the chickenfight Hydrographic is fully exposed 0-1000; a historical post claimed an unusual example but established no repeatable motif or ranking",
+  "sources": [
+   "https://pattern.wiki/skin/sp_scar_chickenfight/weapon_scar20/"
+  ]
+ },
+ "Specialist Gloves | Foundation": {
+  "status": "no_list",
+  "note": "market listings confirm many differing Pattern Templates, but no dedicated collector guide ranks Foundation seeds. Listing templates are not rare-pattern evidence",
+  "sources": []
+ },
+ "Tec-9 | Orange Murano": {
+  "status": "no_list",
+  "note": "murano_glass across 0-1000 with X/Y/rotation; no collector tier",
+  "sources": [
+   "https://pattern.wiki/skin/hy_murano_orange/weapon_tec9/"
+  ]
+ },
+ "UMP-45 | Green Swirl": {
+  "status": "no_list",
+  "note": "graphic_blorb across 0-1000 including X offset, rotation AND colour-ramp offset - none of which is collector evidence",
+  "sources": [
+   "https://pattern.wiki/skin/soch_hueshift_desat/weapon_ump45/"
+  ]
+ },
+ "UMP-45 | Mechanism": {
+  "status": "no_list",
+  "note": "the engine pattern across 0-1000 with X/Y/rotation; no named best-engine placement guide",
+  "sources": [
+   "https://pattern.wiki/skin/aa_engine_performance/weapon_ump45/"
+  ]
+ },
+ "P90 | Mustard Gas": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Sunset Lily": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Brass": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Breaker Box": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Rust Coat": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Wood Block Camo": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Dark Chamber": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Mauve Aside": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Brass": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Splash Jam": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Stone Mosaico": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Torn": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Zinc": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Barricade": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Bleached": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Desert Blossom": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Fallout Warning": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Pulse": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Safari Print": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Blush Pour": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Dark Water": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Grey Smoke": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Halftone Whorl": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Orange Filigree": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Sea Calico": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Tiger Tear": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Tropical Storm": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Copper": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Forest DDPAT": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Jungle Thicket": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Mosaico": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Orange DDPAT": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Rust Coat": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Snake Camo": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Bamboo Forest": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Banana Leaf": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Blast From the Past": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Garter-9": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Tiger Stencil": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Day Lily": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Labyrinth": {
+  "status": "no_list",
+  "note": "searched dedicated Steam guides, named motifs, tier lists, rare-pattern discussions and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Death Grip": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://www.youtube.com/watch?v=32W9a8jQKbw"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "P250 | Digital Architect": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://www.reddit.com/r/ohnePixel/comments/1rutvwf/the_best_pattern/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "Specialist Gloves | Marble Fade": {
+  "status": "lead",
+  "note": "HIGH-VALUE LEAD: July 2026 collector discussion explicitly advises picking a 'good pattern' on these, so quality matters and money rides on it. ⚠ A March 2026 MATERIAL CHANGE altered visible colour on at least seed #225, which makes any pre-update ranking potentially STALE — this needs a fresh post-update visual ranking, not recycled old seeds",
+  "sources": [
+   "https://pattern.wiki/skin/specialist_marble_fade/specialist_gloves/",
+   "https://www.reddit.com/r/cs2/comments/1rrr45a/specialist_gloves_marble_fade_pattern_225_color/"
+  ]
+ },
+ "Specialist Gloves | Tiger Strike": {
+  "status": "no_list",
+  "note": "price/float discussion only, no reproducible seed ranking",
+  "sources": [],
+  "forbidden": {
+   "numbers": [
+    510,
+    596
+   ],
+   "why": "ordinary market templates the source warns against promoting"
+  }
+ },
+ "Specialist Gloves | Buckshot": {
+  "status": "no_list",
+  "note": "market listings expose seed variation but no dedicated collector tier",
+  "sources": []
+ },
+ "Specialist Gloves | Mogul": {
+  "status": "no_list",
+  "note": "market listings expose seed variation but no dedicated collector tier",
+  "sources": []
+ },
+ "Driver Gloves | Plum Quill": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/glove_driver_ostrich_purple/slick_gloves/",
+   "https://dispattern.com/GLOVES/DRIVER/DRIVER_GLOVES_PLUM_QUILL"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "Driver Gloves | Seigaiha": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/glove_driver_scallop_metallic_blue/slick_gloves/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "UMP-45 | Metal Flowers": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Urban DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Orange Anolis": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Target Acquired": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Ancient Lore": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Blue Tire": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Bone Machine": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Elegant Vines": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Halftone Shift": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Slipstream": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AK-47 | Jungle Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AK-47 | Safari Mesh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AK-47 | Safety Net": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AUG | Carved Jade": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AUG | Commando Company": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AUG | Copperhead": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AUG | Random Access": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AUG | Spalted Wood": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AUG | Surveillance": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AUG | Sweeper": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AWP | Safari Mesh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Broken Fang Gloves | Needle Point": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Broken Fang Gloves | Unhinged": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Broken Fang Gloves | Yellow-banded": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Driver Gloves | Convoy": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Drift Wood": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Heist": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Oil Change": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Pyre": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Silver Pour": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Dark Water": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Faulty Wiring": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Grey Ghost": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Vendetta": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Yeti Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Five-SeveN | Autumn Thicket": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Five-SeveN | Crimson Blossom": {
+  "status": "no_list",
+  "note": "FALSE POSITIVE CHECKED: seed #307 shows up in a high-price discussion, but the replies attribute the value to the discontinued St. Marc Collection and trade-up economics, NOT to the seed. #307 is not a rare pattern",
+  "sources": [],
+  "forbidden": {
+   "numbers": [
+    307
+   ],
+   "why": "priced by collection scarcity, not by the seed"
+  }
+ },
+ "Five-SeveN | Orange Peel": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Ancient Ritual": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Desert Storm": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Safari Mesh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Galil AR | Urban Rubble": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Galil AR | VariCamo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Glock-18 | Catacombs": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Glock-18 | Death Rattle": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Glock-18 | Ocean Topo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Hand Wraps | Arboreal": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": [
+   "https://wiki.cs.money/weapons/hand-wraps/arboreal"
+  ]
+ },
+ "Hand Wraps | Badlands": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "Hand Wraps | Constrictor": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "Hand Wraps | Giraffe": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "Hand Wraps | Spruce DDPAT": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "M249 | Humidor": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M249 | Jungle DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M249 | Midnight Palm": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M249 | Sage Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M249 | Spectrogram": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A1-S | Bright Water": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT. DMarket independently states the same.",
+  "sources": []
+ },
+ "M4A1-S | Dark Water": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A4 | Desert Storm": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A4 | Faded Zebra": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A4 | Jungle Tiger": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "M4A4 | Naval Shred Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A4 | Red DDPAT": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT. CSGOCasino independently states the same.",
+  "sources": []
+ },
+ "M4A4 | Urban DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAC-10 | Carnivore": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAC-10 | Malachite": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "MAC-10 | Storm Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAC-10 | Strats": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAC-10 | Surfwood": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP5-SD | Autumn Twilly": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "MP5-SD | Dirt Drop": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP5-SD | Gold Leaf": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP7 | Akoben": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "MP7 | Army Recon": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP7 | Full Stop": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP7 | Gunsmoke": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT. DMarket independently states the same.",
+  "sources": []
+ },
+ "MP7 | Olive Plaid": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": []
+ },
+ "MP7 | Orange Peel": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT. DMarket independently states the same.",
+  "sources": []
+ },
+ "MP7 | Vault Heist": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Dizzy": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Dry Season": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Multi-Terrain": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Music Box": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Orange Peel": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Sand Dashed": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Slide": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Moto Gloves | 3rd Commando Company": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Moto Gloves | Blood Pressure": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Moto Gloves | Boom!": {
+  "status": "no_list",
+  "note": "pattern.wiki exposes the full glove seed space and per-seed offsets; no ranking",
+  "sources": [
+   "https://pattern.wiki/skin/motorcycle_mono_boom/motorcycle_gloves/"
+  ]
+ },
+ "Moto Gloves | Cool Mint": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Moto Gloves | Polygon": {
+  "status": "no_list",
+  "note": "seed-by-seed inspection exists on pattern.wiki and Dispattern, but no published collector tier",
+  "sources": [
+   "https://pattern.wiki/skin/motorcycle_trigrid_blue/motorcycle_gloves/"
+  ]
+ },
+ "Moto Gloves | Spearmint": {
+  "status": "no_list",
+  "note": "full seed browsing available; current collector discussion is overwhelmingly float/cleanliness driven rather than pattern",
+  "sources": [
+   "https://pattern.wiki/skin/motorcycle_mint_triangle/motorcycle_gloves/"
+  ]
+ },
+ "Negev | Dazzle": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Negev | Lionfish": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Negev | Phoenix Stencil": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Exo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Forest Leaves": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Ghost Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Gila": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Interlock": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Quick Sand": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P2000 | Grip Tape": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P2000 | Red FragCam": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Black & Tan": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Facility Draft": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Forest Night": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Gunsmoke": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Iron Clad": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Sleet": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Ash Wood": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Blue Tac": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Schematic": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Scorched": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Teardown": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Anolis": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Death Rattle": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Facility Sketch": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Forest Leaves": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Blaze": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Bone Mask": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Cobalt Grip": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Leafhopper": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Arctic Camo Panels": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Magna Carta": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Palm": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Gator Mesh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Wave Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Jungle Dashed": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Lichen Dashed": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Mayan Dreams": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Threat Detected": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Full Stop": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Specialist Gloves | Lt. Commander": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sport Gloves | Bronze Morph": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Citric Acid": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Cracked Opal": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Hades": {
+  "status": "no_list",
+  "note": "FALSE POSITIVE CHECKED: the famous skulls-under-helmets effect is controlled by WEAR/alpha behaviour, not by a rare seed. Do not convert it into seed data",
+  "sources": [
+   "https://pattern.wiki/skin/hy_hades/weapon_tec9/"
+  ]
+ },
+ "Tec-9 | Rust Leaf": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Urban DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Delusion": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Facility Dark": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Gunsmoke": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Bleeding Edge": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Dark Water": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Overgrowth": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Pathfinder": {
+  "status": "no_list",
+  "note": "labyrinth_basic with seed-dependent X/Y placement; no reproducible ranking",
+  "sources": [
+   "https://pattern.wiki/skin/sp_labyrinth2/weapon_usp_silencer/"
+  ]
+ },
+ "USP-S | Purple DDPAT": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://www.youtube.com/watch?v=xmkS_mPNFmg"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "USP-S | Sleeping Potion": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Banana Leaf": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Charter": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Copperflage": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Gum Wall Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Red Python": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | XoooM": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Zeus x27 | Swamp DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AK-47 | Baroque Purple": {
+  "status": "no_list",
+  "note": "FALSE POSITIVE CHECKED: interest is Canals-collection investment speculation, not special seeds",
+  "sources": []
+ },
+ "AK-47 | Predator": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AK-47 | VariCamo Grey": {
+  "status": "no_list",
+  "note": "0-1000 VariCamo seed space verified; no AK-specific rare-placement tier",
+  "sources": [
+   "https://pattern.wiki/skin/soe_varicamo/weapon_ak47/"
+  ]
+ },
+ "AUG | Ricochet": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "AWP | Graphite": {
+  "status": "no_list",
+  "note": "FALSE POSITIVE CHECKED: historical trades quote Pattern Templates, but the premium is Kato/Crown STICKER placement and float. No paint-seed tier",
+  "sources": []
+ },
+ "CZ75-Auto | Army Sheen": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "CZ75-Auto | Copper Fiber": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "CZ75-Auto | Emerald Quartz": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "CZ75-Auto | Framework": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "CZ75-Auto | Tread Plate": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Desert Eagle | Cobalt Disruption": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Desert Eagle | Golden Koi": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Desert Eagle | Meteorite": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Desert Eagle | Mudder": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Desert Eagle | Sunset Storm 壱": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/am_seastorm_blood/weapon_deagle/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "Dual Berettas | BorDeux": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Cobalt Quartz": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/am_crystallized_blue/weapon_elite/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "Dual Berettas | Hemoglobin": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Rose Nacre": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Dual Berettas | Stained": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | CaliCamo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Contrast Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Cyanospatter": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "FAMAS | Teardown": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Five-SeveN | Silver Quartz": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Arctic Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Azure Zebra": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Demeter": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Jungle Dashed": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Murky": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Polar Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | Red Jasper": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "G3SG1 | VariCamo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Galil AR | Akoben": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Galil AR | Aqua Terrace": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/am_geometric_steps/weapon_galilar/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "Galil AR | Hunting Blind": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Galil AR | Sage Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Galil AR | Shattered": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Galil AR | Winter Forest": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Glock-18 | Steel Disruption": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/am_ddpatdense_silver/weapon_glock/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "Hand Wraps | Desert Shamagh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M249 | Blizzard Marbleized": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/hy_blizzard/weapon_m249/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "M249 | Contrast Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M249 | Gator Mesh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M249 | Predator": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A1-S | Boreal Forest": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A1-S | Moss Quartz": {
+  "status": "negative",
+  "note": "CS.MONEY documents that the pattern index affects the texture overlay but that rare or special variations are ABSENT.",
+  "sources": [
+   "https://wiki.cs.money/weapons/m4a1-s/moss-quartz"
+  ]
+ },
+ "M4A4 | Global Offensive": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "M4A4 | Mainframe": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAC-10 | Gold Brick": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/am_gold_brick/weapon_mac10/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "MAG-7 | Carbon Fiber": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAG-7 | Chainmail": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAG-7 | Counter Terrace": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/hy_geometric_steps_green/weapon_mag7/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "MAG-7 | Hard Water": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAG-7 | Irradiated Alert": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAG-7 | Metallic DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAG-7 | Navy Sheen": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MAG-7 | Prism Terrace": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/hy_geometric_steps_pearl/weapon_mag7/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "MP5-SD | Bamboo Garden": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP5-SD | Co-Processor": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP5-SD | Picnic": {
+  "status": "negative",
+  "note": "STRONGER THAN THE USUAL NEGATIVE: pattern.wiki lists this finish as Pattern: None, Paint Style: Solid. The seed value shown on an item therefore moves nothing at all — there is no texture to place",
+  "sources": [
+   "https://pattern.wiki/skin/soe_red/weapon_mp5sd/"
+  ]
+ },
+ "MP7 | Motherboard": {
+  "status": "negative",
+  "note": "Manually searched by the collection owner on 2026-08-07 — no pattern guide or seed list exists for this skin. Card suppressed.",
+  "sources": [
+   "https://pattern.wiki/skin/am_circuitboard_green/weapon_mp7/"
+  ],
+  "forbidden": [],
+  "suppress": true,
+  "previous_status": "lead"
+ },
+ "MP7 | Ocean Foam": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP7 | Prey": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP7 | Scorched": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP7 | Tall Grass": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Army Sheen": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "MP9 | Pine": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Moto Gloves | Finish Line": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Moto Gloves | Transport": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Negev | Army Sheen": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Negev | CaliCamo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Army Sheen": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Caged Steel": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Graphite": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Marsh Grass": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Nova | Red Quartz": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P2000 | Chainmail": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P2000 | Granite Marbleized": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P2000 | Grassland Leaves": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P2000 | Panther Camo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P2000 | Pathfinder": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Bone Mask": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Boreal Forest": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Facets": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Hive": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Metallic DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P250 | Steel Disruption": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Desert DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Desert Halftone": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "P90 | Sand Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Carbon Fiber": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Irradiated Alert": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Night Ops": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Sand Dashed": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "PP-Bizon | Urban Dashed": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Canal Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "R8 Revolver | Desert Brush": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Army Sheen": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Carbon Fiber": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SCAR-20 | Sand Mesh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Army Sheen": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SG 553 | Waves Perforated": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Carbon Fiber": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "SSG 08 | Prey": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Irradiated Alert": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sawed-Off | Sage Spray": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Specialist Gloves | Forest DDPAT": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Sport Gloves | Scarlet Shamagh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Army Mesh": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Brass": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Ossified": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Red Quartz": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Safety Net": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | Terrace": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "Tec-9 | VariCamo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Carbon Fiber": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Full Stop": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Houndstooth": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Mudder": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "UMP-45 | Scorched": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Blood Tiger": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Check Engine": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Forest Leaves": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Night Ops": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "USP-S | Serum": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Blue Steel": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | CaliCamo": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Canvas Cloud": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | Urban Perforated": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ },
+ "XM1014 | VariCamo Blue": {
+  "status": "no_list",
+  "note": "deep-research sweep of the remaining queue: searched dedicated guides, tier lists, named motifs and collector rankings; nothing importable recovered",
+  "sources": []
+ }
+}

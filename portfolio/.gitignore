@@ -1,0 +1,19 @@
+# Data and secrets never leave this machine
+data/
+secrets/
+*.db
+*.db-wal
+*.db-shm
+.env
+catalog.json
+steam_auth.json
+profiles.json
+*.xlsx
+.steam_auth_capture/
+
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+app.lock

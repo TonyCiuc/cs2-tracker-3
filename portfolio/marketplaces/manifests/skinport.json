@@ -1,0 +1,155 @@
+{
+  "id": "skinport",
+  "title": "Skinport",
+  "homepage": "https://skinport.com",
+  "docs_url": "https://docs.skinport.com/",
+  "documented": true,
+  "checked": "2026-10-01",
+  "logo": {
+    "bundled": "skinport.png",
+    "fallback_letter": "S",
+    "color": "#fa490a"
+  },
+  "auth": {
+    "style": "basic",
+    "fields": [
+      {
+        "name": "client_id",
+        "label": "Client ID"
+      },
+      {
+        "name": "client_secret",
+        "label": "Client secret"
+      }
+    ],
+    "header": "Authorization",
+    "format": "Basic base64(client_id:client_secret)",
+    "source": "https://docs.skinport.com/introduction/authentication",
+    "key_shape": {
+      "parts": 2,
+      "hint": "a client ID and a client secret"
+    }
+  },
+  "base_url": "https://api.skinport.com",
+  "requires": {
+    "accept_encoding": "br",
+    "source": "https://docs.skinport.com/items"
+  },
+  "rate_limits": [
+    {
+      "scope": "/v1/items",
+      "requests": 8,
+      "per_s": 300,
+      "source": "https://docs.skinport.com/items"
+    },
+    {
+      "scope": "/v1/sales/history",
+      "requests": 8,
+      "per_s": 300,
+      "source": "https://docs.skinport.com/sales/history"
+    }
+  ],
+  "retry_after": "not documented; honoured if sent",
+  "fees": [],
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/v1/items",
+      "auth": false,
+      "bulk": true,
+      "params": {
+        "app_id": "730",
+        "currency": "{currency}",
+        "tradable": "true"
+      },
+      "cache_s": 300,
+      "source": "https://docs.skinport.com/items",
+      "mapping": {
+        "rows": "",
+        "item_key": "market_hash_name",
+        "points": [
+          {
+            "kind": "ask",
+            "price": "min_price",
+            "currency": "currency",
+            "quantity": "quantity"
+          }
+        ]
+      }
+    },
+    "sales_history": {
+      "method": "GET",
+      "path": "/v1/sales/history",
+      "auth": false,
+      "bulk": true,
+      "params": {
+        "app_id": "730",
+        "currency": "{currency}"
+      },
+      "cache_s": 300,
+      "source": "https://docs.skinport.com/sales/history",
+      "mapping": {
+        "rows": "",
+        "item_key": "market_hash_name",
+        "points": [
+          {
+            "kind": "sale_agg",
+            "window": "7d",
+            "price": "last_7_days.median",
+            "volume": "last_7_days.volume",
+            "currency": "currency"
+          },
+          {
+            "kind": "sale_agg",
+            "window": "30d",
+            "price": "last_30_days.median",
+            "volume": "last_30_days.volume",
+            "currency": "currency"
+          },
+          {
+            "kind": "sale_agg",
+            "window": "90d",
+            "price": "last_90_days.median",
+            "volume": "last_90_days.volume",
+            "currency": "currency"
+          }
+        ]
+      }
+    },
+    "listings": null,
+    "whoami": {
+      "method": "GET",
+      "path": "/v1/account/transactions",
+      "auth": true,
+      "params": {
+        "page": "1",
+        "limit": "1"
+      },
+      "source": "https://docs.skinport.com/account/transactions"
+    },
+    "trades": {
+      "method": "GET",
+      "path": "/v1/account/transactions",
+      "auth": true,
+      "params": {
+        "page": "{page}",
+        "limit": "100",
+        "order": "desc"
+      },
+      "own_limit": {
+        "requests": 1,
+        "per_s": 60,
+        "documented": false,
+        "why": "Skinport's transactions page shows no rate limit (docs.skinport.com/account/transactions, read 2026-10-02). Our own cautious limit: one page a minute, at most 3 pages an hour, newest first, stopping at the first transaction already stored. Skinport's documented 8 per 5 minutes still applies to every request."
+      },
+      "why": "Your Skinport transactions: type purchase (bought), credit (read as a sale: an inference, flagged, the docs don't say so), withdraw (not a trade: listed, not matched). Each item carries its Steam asset_id.",
+      "source": "https://docs.skinport.com/account/transactions"
+    },
+    "purchases": null
+  },
+  "missing": {
+    "listings": "Skinport's docs have no per-listing endpoint.",
+    "fees": "No fee endpoint: the app's fee model has Skinport's fees from skinport.com's FAQ (8%, 6% over EUR 1,000).",
+    "purchases": "Skinport's purchases come in its transactions (Your trades)."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "steam",
+  "engine": "steam",
+  "title": "Steam Market (not officially documented)",
+  "short_title": "Steam Market",
+  "homepage": "https://steamcommunity.com/market/",
+  "docs_url": "https://partner.steamgames.com/doc/webapi",
+  "documented": false,
+  "documented_why": "Steam publishes no price API for the Community Market (its Web API docs at partner.steamgames.com list none; read 2026-10-02, docs/marketplace-history-research.md). The two JSON endpoints below are the ones Steam's own Market pages load. They could change or be refused at any time; the app then turns Steam prices off and says so in the Price sources strip.",
+  "checked": "2026-10-02",
+  "logo": {
+    "bundled": "steam.png",
+    "fallback_letter": "S",
+    "color": "#1b2838"
+  },
+  "auth": null,
+  "base_url": "https://steamcommunity.com",
+  "rate_limits": [
+    {
+      "scope": "Steam price reads (our own limit)",
+      "requests": 6,
+      "per_s": 3600,
+      "documented": false,
+      "why": "Steam documents no limit. At most 6 price reads an hour, only from the hour's spare Steam budget (core/budget.py), after Conserve's line and one Market history pass are kept back; held in Conserve and Steam-off; off by itself after 3 refusals in a row.",
+      "source": "https://partner.steamgames.com/doc/webapi"
+    }
+  ],
+  "fees": [],
+  "fees_note": "Steam's own fee rule (5% Steam Transaction Fee + 10% CS2 fee, each at least 1 cent), worked out by marketplaces/fees.py exactly as Steam's sell dialog does.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/market/priceoverview/",
+      "auth": false,
+      "params": {
+        "appid": "730",
+        "currency": "{steam_currency}",
+        "market_hash_name": "{name}"
+      },
+      "documented": false,
+      "why": "Current lowest listing and median sale price of one item. Not in Steam's docs; the shape (success, lowest_price, median_price, volume as localised strings) is the one Track2 already reads (providers/steam_provider.py at 977c688). Needs no sign-in.",
+      "source": "https://partner.steamgames.com/doc/webapi",
+      "mapping": {
+        "points": [
+          {
+            "kind": "ask",
+            "price": "lowest_price"
+          },
+          {
+            "kind": "sale_agg",
+            "window": "24h",
+            "price": "median_price",
+            "volume": "volume"
+          }
+        ]
+      }
+    },
+    "sales_history": {
+      "method": "GET",
+      "path": "/market/pricehistory/",
+      "auth": true,
+      "params": {
+        "appid": "730",
+        "market_hash_name": "{name}"
+      },
+      "documented": false,
+      "why": "Every day's median sale price since the item came out (success, price_prefix, price_suffix, prices [[date, price, volume]]). Not in Steam's docs. Needs your Steam sign-in cookie (Steam refuses it signed out), so it goes through steam/authfetch.py; prices come in your Steam wallet's currency.",
+      "source": "https://partner.steamgames.com/doc/webapi"
+    },
+    "listings": null,
+    "fees": null,
+    "whoami": null,
+    "trades": {
+      "method": "GET",
+      "base_url": "https://api.steampowered.com",
+      "path": "/IEconService/GetTradeHistory/v1/",
+      "auth": true,
+      "params": {
+        "max_trades": "100",
+        "start_after_time": "{since}",
+        "get_descriptions": "0",
+        "include_failed": "0"
+      },
+      "documented": false,
+      "why": "Optional, off unless you paste your own Steam Web API key. The endpoint and its parameters are documented (partner.steamgames.com/doc/webapi/IEconService, read 2026-10-02), but its reply fields are NOT listed there: the app reads response.trades[] {tradeid, time_init, status, assets_given / assets_received [{assetid, new_assetid}]} as built from a sample (tests/fixtures/steam/trade_history.json), so the fields are marked not documented. Used only for each traded copy's exact trade time and the new asset id a delivered copy got. Read at most once every 6 hours, from the last stored trade time on; the key goes in the documented `key` parameter and is hidden in every log line (core/redact.py).",
+      "source": "https://partner.steamgames.com/doc/webapi/IEconService"
+    },
+    "purchases": null
+  },
+  "missing": {
+    "listings": "Not needed to value holdings.",
+    "fees": "Steam's fee is a fixed rule, worked out in marketplaces/fees.py.",
+    "whoami": "Steam needs no key: priceoverview is read signed out, pricehistory with your Steam sign-in.",
+    "purchases": "Not needed: bought copies are matched through capabilities.trades."
+  }
+}

@@ -1,0 +1,31 @@
+╔══════════════════════════════════════════════════════════╗
+║   CS2 TRACKER — QUICK START (3 steps)                      ║
+╚══════════════════════════════════════════════════════════╝
+
+1) INSTALL PYTHON
+   Get Python 3 from https://python.org/downloads
+   During install, TICK "Add Python to PATH".
+
+2) START THE APP
+   Double-click  start.bat
+   Your browser opens at  http://localhost:5000
+   (To stop later: press Ctrl+C in the black window.)
+
+3) ADD YOUR ITEMS
+   Open  "CS2 Inventory Book.xlsx"  in Excel.
+   On the matching sheet (Skins & Knives, Stickers, Charms,
+   Containers, Sticker Capsules) type each item's:
+       Item Name   ·   Quantity   ·   Buy Price (£)
+   Save the file, then refresh the web page.
+
+
+─ OPTIONAL: LIVE PRICES ────────────────────────────────────
+   To see live CSFloat prices:
+     • Make a copy of  ".env.example"  and name it  ".env"
+     • Open it and paste your key:  CSFLOAT_API_KEY=your_key
+       (get one at CSFloat → Profile → Developer / API)
+     • Restart start.bat
+   The app still works without a key — prices just show
+   "unavailable" until you add one.
+
+That's it. Everything runs on your PC; nothing is uploaded.

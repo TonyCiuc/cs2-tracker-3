@@ -1,0 +1,2 @@
+# Track2-Portfolio runs on the Python standard library only.
+# Optional extras are in requirements-optional.txt (start.bat / start.sh try them).

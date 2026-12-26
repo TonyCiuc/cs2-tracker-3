@@ -1,0 +1,7 @@
+[
+  {"date": "2026-09-18", "base": "USD", "quote": "EUR", "rate": 0.8531,
+   "providers": [{"key": "ECB", "date": "2026-09-18", "rate": 0.853}, {"key": "BOC", "date": "2026-09-18", "rate": 0.8533}]},
+  {"date": "2026-09-18", "base": "USD", "quote": "GBP", "rate": 0.7462,
+   "providers": [{"key": "ECB", "date": "2026-09-18", "rate": 0.746}, {"key": "BOE", "date": "2026-09-17", "rate": 0.7465, "excluded": true}]},
+  {"date": "2026-09-18", "base": "USD", "quote": "USD", "rate": 1}
+]

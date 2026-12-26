@@ -1,0 +1,810 @@
+{
+ "M9 Bayonet": {
+  "confidence": "verified",
+  "note": "All 1,000 indexes were classified; ~45 genuine triple webs exist. A different guide also lists 114, 375, 513, 646 and 944 as Tier 1 triples — they are absent from this classification, so they are not recorded here. Double Web T2/T3 (260 patterns) are deliberately omitted as not collector-relevant.",
+  "tiers": [
+   {
+    "label": "Triple Web — Tier 1 (best alignment; #718 is the headline seed)",
+    "seeds": [
+     718,
+     423,
+     72,
+     153,
+     133,
+     297,
+     756,
+     469,
+     441,
+     145,
+     13,
+     459,
+     857
+    ]
+   },
+   {
+    "label": "Triple Web — Tier 2",
+    "seeds": [
+     38,
+     181,
+     260,
+     349,
+     490,
+     525,
+     590,
+     725,
+     759,
+     785,
+     962
+    ]
+   },
+   {
+    "label": "Triple Web — Tier 3 (obstructed / cut-off centres)",
+    "seeds": [
+     39,
+     51,
+     64,
+     77,
+     85,
+     90,
+     121,
+     153,
+     156,
+     229,
+     231,
+     329,
+     371,
+     488,
+     516,
+     533,
+     536,
+     553,
+     609,
+     638,
+     665,
+     797,
+     861,
+     870
+    ]
+   },
+   {
+    "label": "Double Web — Tier 1 (#146 and #180 are the best aligned)",
+    "seeds": [
+     0,
+     1,
+     16,
+     146,
+     173,
+     180,
+     241,
+     268,
+     344,
+     381,
+     393,
+     420,
+     488,
+     553,
+     575,
+     602,
+     611,
+     665,
+     697,
+     704,
+     778,
+     853,
+     858,
+     937,
+     972,
+     994
+    ]
+   },
+   {
+    "label": "Single Web — Tier 1 (strongest placements)",
+    "seeds": [
+     8,
+     53,
+     138,
+     150,
+     167,
+     188,
+     224,
+     256,
+     281,
+     325,
+     378,
+     396,
+     405,
+     453,
+     489,
+     518,
+     528,
+     531,
+     604,
+     614,
+     642,
+     658,
+     667,
+     687,
+     701,
+     709,
+     716,
+     717,
+     723,
+     745,
+     755,
+     773,
+     800,
+     808,
+     826,
+     832,
+     872,
+     879,
+     931,
+     938,
+     952,
+     953,
+     955,
+     958
+    ]
+   }
+  ]
+ },
+ "Butterfly Knife": {
+  "confidence": "sourced",
+  "note": "Only 15 of the 1,000 seeds are Triple Web.",
+  "tiers": [
+   {
+    "label": "Triple Web — BEST",
+    "seeds": [
+     165,
+     346,
+     347,
+     830
+    ]
+   },
+   {
+    "label": "Triple Web — other documented",
+    "seeds": [
+     171,
+     525,
+     526,
+     568,
+     591,
+     686,
+     857,
+     868,
+     887,
+     935,
+     977
+    ]
+   },
+   {
+    "label": "Double Web — BEST",
+    "seeds": [
+     295,
+     467,
+     490,
+     692,
+     799
+    ]
+   },
+   {
+    "label": "Double Web — other documented",
+    "seeds": [
+     5,
+     41,
+     52,
+     76,
+     82,
+     91,
+     98,
+     101,
+     102,
+     115,
+     118,
+     148,
+     158,
+     166,
+     201,
+     213,
+     215,
+     226,
+     234,
+     236,
+     249,
+     253,
+     259,
+     261,
+     270,
+     280,
+     291,
+     311,
+     312,
+     326,
+     335,
+     338,
+     340,
+     341,
+     342,
+     354,
+     358,
+     359,
+     363,
+     365,
+     370,
+     374,
+     385,
+     386,
+     389,
+     399,
+     423,
+     424,
+     430,
+     435,
+     436,
+     449,
+     459,
+     464,
+     470,
+     472,
+     476,
+     482,
+     491,
+     495,
+     496,
+     520,
+     523,
+     527,
+     539,
+     540,
+     547,
+     549,
+     551,
+     564,
+     567,
+     587,
+     590,
+     595,
+     597,
+     600,
+     603,
+     606,
+     627,
+     629,
+     633,
+     648,
+     649,
+     664,
+     677,
+     686,
+     688,
+     696,
+     700,
+     714,
+     715,
+     722,
+     729,
+     730,
+     739,
+     756,
+     790,
+     793,
+     812,
+     813,
+     817,
+     818,
+     819,
+     830,
+     836,
+     838,
+     844,
+     848,
+     866,
+     877,
+     879,
+     889,
+     892,
+     896,
+     902,
+     908,
+     915,
+     916,
+     917,
+     940,
+     946,
+     957,
+     970,
+     981,
+     982,
+     997
+    ]
+   }
+  ]
+ },
+ "Flip Knife": {
+  "confidence": "sourced",
+  "note": "This classification counts playside webbing only, which keeps it consistent.",
+  "tiers": [
+   {
+    "label": "Triple Web — UNIQUE, the only one on the playside",
+    "seeds": [
+     525
+    ]
+   },
+   {
+    "label": "Double Web — Tier 1 (#659 = two aligned centred webs)",
+    "seeds": [
+     287,
+     372,
+     613,
+     659,
+     742,
+     810,
+     830,
+     839,
+     850,
+     899
+    ]
+   },
+   {
+    "label": "Double Web — Tier 2",
+    "seeds": [
+     63,
+     78,
+     109,
+     116,
+     163,
+     209,
+     286,
+     365,
+     430,
+     509,
+     536,
+     570,
+     572,
+     632,
+     637,
+     671,
+     681,
+     720,
+     748,
+     763,
+     819,
+     881,
+     885,
+     900,
+     924,
+     999
+    ]
+   },
+   {
+    "label": "Double Web — Tier 3",
+    "seeds": [
+     9,
+     12,
+     13,
+     41,
+     55,
+     57,
+     80,
+     89,
+     91,
+     106,
+     107,
+     115,
+     138,
+     169,
+     183,
+     212,
+     213,
+     290,
+     312,
+     326,
+     339,
+     347,
+     358,
+     359,
+     360,
+     370,
+     437,
+     438,
+     449,
+     456,
+     458,
+     463,
+     464,
+     482,
+     494,
+     505,
+     531,
+     546,
+     547,
+     548,
+     559,
+     562,
+     566,
+     589,
+     635,
+     638,
+     646,
+     663,
+     672,
+     719,
+     727,
+     743,
+     753,
+     759,
+     760,
+     809,
+     838,
+     848,
+     858,
+     887,
+     905,
+     969,
+     974
+    ]
+   },
+   {
+    "label": "Notable — #280, famous for web placement (not a triple)",
+    "seeds": [
+     280
+    ]
+   }
+  ]
+ },
+ "Karambit": {
+  "confidence": "verified",
+  "note": "The small blade means no true Triple Web exists, and only 12 Doubles. Because the blade is cramped, a large perfectly centred SINGLE web is often more desirable than a Double. One table prints 44 where the dedicated classification gives 441 — 441 is correct.",
+  "tiers": [
+   {
+    "label": "Double Web — all 12 known seeds",
+    "seeds": [
+     76,
+     103,
+     171,
+     441,
+     608,
+     640,
+     676,
+     722,
+     725,
+     726,
+     930,
+     960
+    ]
+   },
+   {
+    "label": "Centred Single Web — Tier 1 (often preferred over a cramped double)",
+    "seeds": [
+     10,
+     21,
+     59,
+     60,
+     86,
+     92,
+     112,
+     148,
+     162,
+     172,
+     189,
+     235,
+     251,
+     257,
+     309,
+     310,
+     324,
+     334,
+     377,
+     390,
+     411,
+     453,
+     460,
+     461,
+     515,
+     526,
+     532,
+     571,
+     629,
+     689,
+     779,
+     786,
+     803,
+     813,
+     842,
+     904,
+     911,
+     958,
+     964,
+     977,
+     983
+    ]
+   }
+  ]
+ },
+ "Nomad Knife": {
+  "confidence": "sourced",
+  "note": "All 1,000 patterns were inspected; ~400 show a mostly visible web and no Triple Web configuration is possible. The source printed #831 twice — counted once. Collector-observed: #125 = big centred web playside, none on the back. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Double Web — Tier 1 (#178 is the reference example)",
+    "seeds": [
+     178,
+     209,
+     286,
+     613,
+     831
+    ]
+   },
+   {
+    "label": "Centred Web — collector-observed example",
+    "seeds": [
+     125
+    ]
+   }
+  ]
+ },
+ "Classic Knife": {
+  "confidence": "sourced",
+  "note": "No universally accepted tier system exists for Classic yet, so these are recorded as documented premium seeds rather than a complete hierarchy. Collector-observed: #194 = two massive webs playside, empty back. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Triple Web — #130, three clear hubs across the blade",
+    "seeds": [
+     130
+    ]
+   },
+   {
+    "label": "Double Web — #19, two prominent centres well placed",
+    "seeds": [
+     19
+    ]
+   },
+   {
+    "label": "Double Web — collector-observed example",
+    "seeds": [
+     194
+    ]
+   }
+  ]
+ },
+ "Bayonet": {
+  "confidence": "community",
+  "note": "One of the original Crimson Web knives; the blade is long enough for 3+ web centres. Collector-observed: #839 = 4 webs on the playside; #632 = 3 webs. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "3+ Web — collector-observed examples",
+    "seeds": [
+     839,
+     632
+    ]
+   }
+  ],
+  "hierarchy": [
+   {
+    "label": "Triple+ Web — rarest",
+    "premium": "extreme"
+   },
+   {
+    "label": "Double Web — rare",
+    "premium": "very high"
+   },
+   {
+    "label": "Centred Single Web — premium",
+    "premium": "high"
+   }
+  ]
+ },
+ "Huntsman Knife": {
+  "confidence": "community",
+  "note": "The very large blade makes multiple real web centres both possible and visually significant. Collector-observed: #214 called one of the nicest 3x-webbed Huntsmans; #741 = 3 webs; #78 has an extra web on the handle spine. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "3 Web — collector-observed examples",
+    "seeds": [
+     214,
+     741,
+     78
+    ]
+   }
+  ],
+  "hierarchy": [
+   {
+    "label": "Triple Web — collector",
+    "premium": "extreme"
+   },
+   {
+    "label": "Double Web — collector",
+    "premium": "very high"
+   },
+   {
+    "label": "Centred Single Web — premium",
+    "premium": "high"
+   }
+  ]
+ },
+ "Bowie Knife": {
+  "confidence": "community",
+  "note": "The huge blade makes Bowie particularly capable of showing multiple web centres. Collector-observed: #423 = 3 aligned webs (slightly awkward angle). (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "3+ Web — collector-observed example",
+    "seeds": [
+     423
+    ]
+   }
+  ],
+  "hierarchy": [
+   {
+    "label": "Triple+ Web",
+    "premium": "extreme"
+   },
+   {
+    "label": "Double Web",
+    "premium": "very high"
+   },
+   {
+    "label": "Large centred Single Web",
+    "premium": "high"
+   }
+  ]
+ },
+ "Paracord Knife": {
+  "confidence": "community",
+  "note": "Fully classified in 2025 with a special 'Fake Triple Web' category — two real webs plus a partial one that lines up to look like a third. The indexed guide doesn't expose the seed tables, so no numbers are recorded. Collector-observed: #19 = 2 real webs playside plus a fake web on the back — exactly the 'Fake Triple Web' category this knife's guide describes. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Fake Triple Web — collector-observed example",
+    "seeds": [
+     19
+    ]
+   }
+  ],
+  "hierarchy": [
+   {
+    "label": "Double Web — Tier 1",
+    "premium": "extreme"
+   },
+   {
+    "label": "Double Web — Tier 2",
+    "premium": "very high"
+   },
+   {
+    "label": "Double Web — Tier 3",
+    "premium": "high"
+   },
+   {
+    "label": "Fake Triple Web — special collector category",
+    "premium": "high"
+   },
+   {
+    "label": "Centred Web — Tier 1",
+    "premium": "high"
+   },
+   {
+    "label": "Centred Web — Tier 2",
+    "premium": "medium"
+   },
+   {
+    "label": "Single Web — Tier 1",
+    "premium": "medium"
+   },
+   {
+    "label": "Single Web — Tier 2",
+    "premium": "low"
+   }
+  ]
+ },
+ "Gut Knife": {
+  "confidence": "community",
+  "note": "Blade is large enough for multi-web configurations, but no modern exhaustive classification exists. M9/Bayonet seeds must NOT be reused here. Collector-observed: #40 described as having absurd webbing. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Heavy webbing — collector-observed example",
+    "seeds": [
+     40
+    ]
+   }
+  ]
+ },
+ "Falchion Knife": {
+  "confidence": "community",
+  "note": "Multi-web configurations occur, but no exhaustive modern seed list could be substantiated. Collector-observed: #877 = 4 webs (one hidden by a nametag); #11 = double web. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Multi-Web — collector-observed examples",
+    "seeds": [
+     877,
+     11
+    ]
+   }
+  ]
+ },
+ "Shadow Daggers": {
+  "confidence": "community",
+  "note": "Needs special treatment — desirable configurations depend on the relationship between BOTH blades, not hub count on one. Collector-observed: #757 = twelve webs spread evenly over both sides of both blades. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Multi-Web — collector-observed example",
+    "seeds": [
+     757
+    ]
+   }
+  ]
+ },
+ "Ursus Knife": {
+  "confidence": "community",
+  "note": "The broad blade shows web hubs well, but no defensible all-1,000 classification was found. Collector-observed: #320 = two webs playside, one on the back. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Double Web — collector-observed example",
+    "seeds": [
+     320
+    ]
+   }
+  ]
+ },
+ "Navaja Knife": {
+  "confidence": "community",
+  "note": "The small blade limits multi-web value, so prominent centred webs matter more than hub count. No trustworthy table found. Collector-observed: #519 = one web on the blade, one on the playside handle, one on the back. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Multi-Web — collector-observed example",
+    "seeds": [
+     519
+    ]
+   }
+  ]
+ },
+ "Stiletto Knife": {
+  "confidence": "community",
+  "note": "Every seed can be inspected individually, but no collector-reviewed classification into Double/Single/Centred tiers exists. Collector-observed: #858 = centre web playside, small tip web, centred handle web on the back. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Centred Web — collector-observed example",
+    "seeds": [
+     858
+    ]
+   }
+  ]
+ },
+ "Talon Knife": {
+  "confidence": "community",
+  "note": "Like Karambit, blade geometry means position and completeness outweigh raw web count. No exhaustive classification found. Collector-observed: #225 = huge centred web playside, fake web on the back. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Centred Web — collector-observed example",
+    "seeds": [
+     225
+    ]
+   }
+  ]
+ },
+ "Survival Knife": {
+  "confidence": "community",
+  "note": "The large blade allows multiple web centres, but no reliable exhaustive classification was found. Collector-observed: #623 = two webs playside, one on the back. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Double Web — collector-observed example",
+    "seeds": [
+     623
+    ]
+   }
+  ]
+ },
+ "Skeleton Knife": {
+  "confidence": "community",
+  "note": "The central cut-out can interrupt a hub, complicating classification. No trustworthy seed table found. Collector-observed: #360 = two clean webs on the playside. (single-collector showcase, not a full classification.)",
+  "tiers": [
+   {
+    "label": "Double Web — collector-observed example",
+    "seeds": [
+     360
+    ]
+   }
+  ]
+ },
+ "Kukri Knife": {
+  "confidence": "seeds_pending",
+  "note": "Newer than the original Crimson Web knives, so no mature collector-reviewed all-seed classification exists yet."
+ }
+}

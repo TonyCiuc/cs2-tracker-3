@@ -1,0 +1,35 @@
+{
+  "archive": "CS2 Pattern Archive",
+  "schema_version": "1.0",
+  "generated": "2026-08-09T13:34:44Z",
+  "catalog_source": "catalog.json (csfloat.com/api/v1/schema)",
+  "confidence_levels": {
+    "verified": "cross-referenced across 2+ independent sources",
+    "sourced": "from an authoritative source, cited",
+    "community": "community consensus / subjective grading",
+    "seeds_pending": "tiers defined, exact seeds to be sourced — never fabricated"
+  },
+  "wear_bands": {
+    "FN": [
+      0.0,
+      0.07
+    ],
+    "MW": [
+      0.07,
+      0.15
+    ],
+    "FT": [
+      0.15,
+      0.38
+    ],
+    "WW": [
+      0.38,
+      0.45
+    ],
+    "BS": [
+      0.45,
+      1.0
+    ]
+  },
+  "notes": "Blue-gem seeds are weapon-specific. Doppler/Gamma phases are identified by paint_index, per knife (e.g. Butterfly Black Pearl=617)."
+}

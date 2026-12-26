@@ -1,0 +1,100 @@
+{
+  "id": "csdeals",
+  "title": "CS.DEALS",
+  "short_title": "CS.DEALS",
+  "homepage": "https://cs.deals",
+  "docs_url": "https://cs.deals/docs",
+  "documented": true,
+  "checked": "2026-11-01",
+  "logo": {
+    "fallback_letter": "C",
+    "color": "#9a5a00"
+  },
+  "auth": {
+    "style": "header",
+    "header": "Authorization",
+    "prefix": "Bearer ",
+    "fields": [
+      {
+        "name": "api_key",
+        "label": "API key"
+      }
+    ],
+    "format": "Send it as a bearer token on every request: Authorization: Bearer csd_your_key_here",
+    "source": "https://cs.deals/docs",
+    "key_shape": {
+      "parts": 1,
+      "hint": "one key, starting csd_ (Settings, API on cs.deals)",
+      "source": "https://cs.deals/docs"
+    }
+  },
+  "base_url": "https://api.cs.deals",
+  "requires": {
+    "accept_encoding": "gzip",
+    "source": "https://cs.deals/docs"
+  },
+  "rate_limits": [
+    {
+      "scope": "GET /public/v1/prices/all",
+      "requests": 30,
+      "per_s": 60,
+      "source": "https://cs.deals/docs"
+    },
+    {
+      "scope": "GET /public/v1/user",
+      "requests": 60,
+      "per_s": 60,
+      "source": "https://cs.deals/docs"
+    }
+  ],
+  "retry_after": "documented: a 429 RATE_LIMITED carries Retry-After",
+  "fees": [],
+  "fees_note": "CS.DEALS' API docs read 1 Nov 2026 give no sale-fee figure (review sites say 2%). If you sell there, type its fee in Settings, Marketplaces.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/public/v1/prices/all",
+      "auth": true,
+      "bulk": true,
+      "cache_s": 300,
+      "params": {
+        "app_id": "730"
+      },
+      "why_cache": "CS.DEALS builds it once a minute (its docs); the app reads it every 10 minutes.",
+      "history": "tracked",
+      "why_history": "1 Nov 2026: a history only for the items you hold or watch; every other item keeps its latest price (Market Search, Browse), so the database stays small.",
+      "units_check": true,
+      "source": "https://cs.deals/docs/reference/market-data/prices-all",
+      "why": "'Every item price in one response': lowest_listing_price, 'the cheapest live CS Deals listing for that item' (null when none), in cents ('4250 means $42.50'), and stock, the units listed.",
+      "mapping": {
+        "rows": "prices",
+        "item_key": "market_hash_name",
+        "points": [
+          {
+            "kind": "ask",
+            "price": "lowest_listing_price",
+            "transform": "cents_to_units",
+            "currency_fixed": "USD",
+            "quantity": "stock"
+          }
+        ]
+      }
+    },
+    "sales_history": null,
+    "listings": null,
+    "fees": null,
+    "whoami": {
+      "method": "GET",
+      "path": "/public/v1/user",
+      "auth": true,
+      "source": "https://cs.deals/docs/reference/account/user",
+      "why": "Account snapshot: CS Deals user id, linked steam_id, display name, and balance in cents."
+    },
+    "trades": null,
+    "purchases": null
+  },
+  "missing": {
+    "sales_history": "Its sales averages are not used yet.",
+    "fees": "No fee endpoint or published figure in its API docs."
+  }
+}

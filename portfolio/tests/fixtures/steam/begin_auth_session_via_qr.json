@@ -1,0 +1,18 @@
+{
+  "_note": "Shape of a real BeginAuthSessionViaQR reply, recorded redacted by Track2's STEAM_AUTH_CAPTURE on 2026-09-15 (field names, types, string lengths, interval, allowed_confirmations, version). Every value that was redacted is replaced with a fake of the same length.",
+  "response": {
+    "client_id": "12345678901234567890",
+    "challenge_url": "https://s.team/q/1/12345678901234567890",
+    "request_id": "AAECAwQFBgcICQoLDA0ODw==",
+    "interval": 5,
+    "allowed_confirmations": [
+      {
+        "confirmation_type": 4
+      },
+      {
+        "confirmation_type": 3
+      }
+    ],
+    "version": 1
+  }
+}

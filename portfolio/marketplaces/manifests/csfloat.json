@@ -1,0 +1,108 @@
+{
+  "id": "csfloat",
+  "title": "CSFloat",
+  "homepage": "https://csfloat.com",
+  "docs_url": "https://docs.csfloat.com/",
+  "documented": true,
+  "checked": "2026-10-02",
+  "logo": {
+    "bundled": "csfloat.png",
+    "fallback_letter": "C",
+    "color": "#2f6bff"
+  },
+  "auth": {
+    "style": "header",
+    "header": "Authorization",
+    "fields": [
+      {
+        "name": "api_key",
+        "label": "API key"
+      }
+    ],
+    "format": "\"The authorization header should look like the following: Authorization: <API-KEY>\" (the key is on your CSFloat profile's developer tab).",
+    "source": "https://docs.csfloat.com/",
+    "key_shape": {
+      "parts": 1,
+      "hint": "one key (CSFloat's docs don't give its length or characters)",
+      "source": "https://docs.csfloat.com/"
+    }
+  },
+  "base_url": "https://csfloat.com",
+  "rate_limits": [
+    {
+      "scope": "Every request (our own limit)",
+      "requests": 1,
+      "per_s": 10,
+      "documented": false,
+      "why": "CSFloat's docs give no rate limit (docs.csfloat.com read 2026-10-02). One request per 10 s is our own cautious limit, as for Waxpeer: listings are read one held item at a time, a few items every 10 minutes, each item at most every 12 hours.",
+      "source": "https://docs.csfloat.com/"
+    }
+  ],
+  "retry_after": "not documented; honoured if sent. A 429 starts the usual wait.",
+  "fees": [],
+  "fees_note": "CSFloat's 2% sale fee (csfloat.com/faq), worked out by marketplaces/fees.py; that is the CSFloat balance, before CSFloat's withdrawal fee.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/api/v1/listings",
+      "auth": true,
+      "per_item": true,
+      "params": {
+        "market_hash_name": "{name}",
+        "sort_by": "lowest_price",
+        "limit": "1",
+        "type": "buy_now"
+      },
+      "every_s": 43200,
+      "why": "The documented listings search, one held item at a time: its lowest buy-now listing. Prices are in US cents (the docs' example \"price\": 260000).",
+      "source": "https://docs.csfloat.com/",
+      "mapping": {
+        "rows": ["data", ""],
+        "item_key": "item.market_hash_name",
+        "points": [
+          {
+            "kind": "ask",
+            "price": "price",
+            "transform": "cents_to_units",
+            "currency_fixed": "USD"
+          }
+        ]
+      }
+    },
+    "sales_history": null,
+    "listings": {
+      "method": "GET",
+      "path": "/api/v1/listings",
+      "auth": true,
+      "per_item": true,
+      "params": {
+        "market_hash_name": "{name}",
+        "sort_by": "lowest_price",
+        "limit": "50",
+        "type": "buy_now"
+      },
+      "why": "Snipes (full build, 19 Oct 2026): the same documented listings search, one Snipe target at a time: its cheapest buy-now listings, up to 50, inside the target's float window (min_float / max_float, documented filters). Each listing's own float_value, paint_seed, def_index and paint_index are matched on the Pi: the docs give no seed or price filter, so none is sent. Prices are in US cents.",
+      "source": "https://docs.csfloat.com/"
+    },
+    "fees": null,
+    "whoami": {
+      "method": "GET",
+      "path": "/api/v1/listings",
+      "auth": true,
+      "params": {
+        "limit": "1"
+      },
+      "why": "CSFloat documents no account endpoint, so the key check is one documented listings request sent with your key: a refused key answers 401/403.",
+      "source": "https://docs.csfloat.com/"
+    },
+    "trades": null,
+    "purchases": null
+  },
+  "missing": {
+    "sales_history": "CSFloat's docs list no price-history or sales endpoint. Its site draws a sales graph from JSON that isn't in its docs, and its shape could not be confirmed from its public pages, so it is not read (docs/marketplace-history-research.md).",
+    "fees": "CSFloat's fee is a published figure (2%), worked out in marketplaces/fees.py.",
+    "trades": "CSFloat doesn't publish your sales history: its docs list no trades or sales endpoint. Confirm CSFloat sales in Changes (\"Sold on CSFloat?\"), typed or from a sales CSV.",
+    "purchases": "CSFloat doesn't publish your sales history: its docs list no trades or sales endpoint. Confirm CSFloat sales in Changes (\"Sold on CSFloat?\"), typed or from a sales CSV."
+  },
+  "manual_trades": true
+}

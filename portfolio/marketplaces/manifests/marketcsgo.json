@@ -1,0 +1,70 @@
+{
+  "id": "marketcsgo",
+  "title": "Market.CSGO",
+  "short_title": "Market.CSGO",
+  "homepage": "https://market.csgo.com",
+  "docs_url": "https://market.csgo.com/en/api",
+  "documented": true,
+  "checked": "2026-11-01",
+  "logo": {
+    "fallback_letter": "M",
+    "color": "#1f68c8"
+  },
+  "auth": null,
+  "base_url": "https://market.csgo.com",
+  "requires": {
+    "accept_encoding": "gzip",
+    "source": "https://market.csgo.com/en/api"
+  },
+  "rate_limits": [
+    {
+      "scope": "Every request",
+      "requests": 5,
+      "per_s": 1,
+      "source": "https://market.csgo.com/en/api",
+      "quote": "If you send more than 5 requests per second to our server, your key will be deleted."
+    }
+  ],
+  "retry_after": "not documented; honoured if sent",
+  "fees": [],
+  "fees_note": "Market.CSGO's own pages read 1 Nov 2026 give no sale-fee figure (review sites say 5%). If you sell there, type its fee in Settings, Marketplaces.",
+  "capabilities": {
+    "prices": {
+      "method": "GET",
+      "path": "/api/v2/prices/USD.json",
+      "auth": false,
+      "bulk": true,
+      "cache_s": 300,
+      "why_cache": "Our own: Market.CSGO documents no caching; one bulk read is reused for 5 minutes.",
+      "history": "tracked",
+      "why_history": "1 Nov 2026: a history only for the items you hold or watch; every other item keeps its latest price (Market Search, Browse), so the database stays small.",
+      "units_check": true,
+      "source": "https://market.csgo.com/en/api",
+      "why": "Price list (best offers): 'Price list in json format', request example https://market.csgo.com/api/v2/prices/USD.json, no key. Each item's best offer as text in dollars ('price': '12.875') with 'volume', the listed count; read 1 Nov 2026.",
+      "mapping": {
+        "rows": "items",
+        "item_key": "market_hash_name",
+        "points": [
+          {
+            "kind": "ask",
+            "price": "price",
+            "transform": "str_to_float",
+            "currency_fixed": "USD",
+            "quantity": "volume"
+          }
+        ]
+      }
+    },
+    "sales_history": null,
+    "listings": null,
+    "fees": null,
+    "whoami": null,
+    "trades": null,
+    "purchases": null
+  },
+  "missing": {
+    "sales_history": "Its full-history files are one request per item: not used yet.",
+    "whoami": "Prices need no key; the app keeps none for Market.CSGO.",
+    "fees": "No fee endpoint or published figure on its own pages."
+  }
+}

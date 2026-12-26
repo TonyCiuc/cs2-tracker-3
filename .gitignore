@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+
+# Local database & caches
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Added when this folder was put under git (2026-10-08)
+data/secrets/
+data/portfolio/
+backups/
+.scratch/
+*.xlsx
+*.dpapi
+.claude/settings.local.json*
+
+# Full build: the Storage Units helper's packages (npm ci --ignore-scripts)
+portfolio/gc/node_modules/

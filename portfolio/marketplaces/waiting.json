@@ -1,0 +1,88 @@
+{
+  "checked": "2026-10-02",
+  "about": "Marketplaces and price sources whose own docs were read but did not confirm every fact a manifest needs (base URL, auth, a key check, a price endpoint with its units, a documented rate limit). Listed in Settings as 'not supported yet'; no manifest, no endpoints. Details and sources: docs/marketplaces-research.md.",
+  "waiting": [
+    {
+      "id": "skinbaron",
+      "title": "SkinBaron",
+      "docs_url": "https://skinbaron.de/misc/apidoc/",
+      "reason": "Its docs give no rate limits or price currency, and the API needs SkinBaron's approval."
+    },
+    {
+      "id": "pricempire",
+      "title": "Pricempire",
+      "docs_url": "https://pricempire.com/docs",
+      "reason": "A paid price source: its docs have no key-check endpoint, no rate limits, and don't say the price units."
+    },
+    {
+      "id": "csgoskins_gg",
+      "title": "CSGOSkins.gg",
+      "docs_url": "https://csgoskins.gg/docs/",
+      "reason": "A paid price source: its docs have no key-check endpoint and don't say the price currency or units."
+    }
+  ],
+  "unavailable_checked": "2026-11-01",
+  "unavailable_about": "Marketplaces owner asked about, or widely used, that can't be added: no public API, or closed. Listed in Settings, Marketplaces, with why. Details: docs/portfolio/marketplaces-research.md.",
+  "unavailable": [
+    {
+      "id": "csmoney",
+      "title": "CS.MONEY",
+      "homepage": "https://cs.money",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "skinswap",
+      "title": "SkinSwap",
+      "homepage": "https://skinswap.com",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "buff163",
+      "title": "Buff163",
+      "homepage": "https://buff.163.com",
+      "reason": "It publishes no API for others. Its past prices can come through SteamApis (paid, optional: Settings, Keys)."
+    },
+    {
+      "id": "youpin",
+      "title": "YouPin898",
+      "homepage": "https://www.youpin898.com",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "tradeit",
+      "title": "Tradeit.gg",
+      "homepage": "https://tradeit.gg",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "skinbid",
+      "title": "Skinbid",
+      "homepage": "https://skinbid.com",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "haloskins",
+      "title": "HaloSkins",
+      "homepage": "https://www.haloskins.com",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "gamerpay",
+      "title": "GamerPay",
+      "homepage": "https://gamerpay.gg",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "avanmarket",
+      "title": "Avan.market",
+      "homepage": "https://avan.market",
+      "reason": "It publishes no API: its prices are only on its own website, and this app doesn't read a site's private pages. Only paid price services carry its prices."
+    },
+    {
+      "id": "bitskins",
+      "title": "BitSkins",
+      "homepage": "https://bitskins.com",
+      "reason": "Closed: it stopped trading on 30 June 2026."
+    }
+  ]
+}

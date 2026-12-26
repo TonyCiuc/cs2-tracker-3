@@ -1,0 +1,93 @@
+/* palettes.css -- the colour schemes a viewer can pick in Settings → Colours
+   (UI redesign 2, ticket 01). Loaded by the tracker page and by the framed
+   Portfolio app. The choice is stored in the viewer's own browser
+   (localStorage cs2t_palette) and set as <html data-palette="…">; no
+   attribute (or "classic") keeps app.css's own colours.
+
+   Each scheme sets the shared tokens (tokens.css) for dark and light. The
+   framed Portfolio app follows through kit.css, which points its own token
+   names at the shared ones. Meaning colours other than up/down (warn, info, violet), the
+   rarity colours and the tiers stay as app.css has them. */
+
+/* ── 1 Graphite & Teal ── */
+:root[data-palette="teal"]:not([data-theme="light"]) {
+  --s0: #0e1116; --s1: #11151b; --s2: #161b22; --s3: #1e242d; --s4: #262d37;
+  --line: #262d36; --line2: #323a45; --glass: rgba(17, 21, 27, .82);
+  --t0: #e6eaf0; --t1: #c2c9d3; --t2: #9aa4b2; --t3: #848c9a;
+  --acc: #2bb3a3; --acc-2: #5fd3c5; --acc-ink: #04201d;
+  --acc-soft: rgba(43, 179, 163, .14); --acc-line: rgba(43, 179, 163, .40);
+  --up: #4acb7a; --up-soft: rgba(74, 203, 122, .14);
+  --down: #f2726e; --down-soft: rgba(242, 114, 110, .14);
+  --ring: 0 0 0 3px rgba(43, 179, 163, .28);
+  --wear-dead: #323a45;
+}
+:root[data-palette="teal"][data-theme="light"] {
+  --s0: #f6f8fa; --s1: #ffffff; --s2: #ffffff; --s3: #eef1f4; --s4: #e3e7ec;
+  --line: #d9dee4; --line2: #c5ccd5; --glass: rgba(255, 255, 255, .85);
+  --t0: #11161c; --t1: #343b46; --t2: #586170; --t3: #656d7b;
+  --acc: #0b6a5f; --acc-2: #095a51; --acc-ink: #ffffff;
+  --acc-soft: rgba(14, 124, 112, .10); --acc-line: rgba(14, 124, 112, .38);
+  --up: #1a7d36; --up-soft: rgba(26, 127, 55, .10);
+  --down: #c2342f; --down-soft: rgba(194, 52, 47, .10);
+  --ring: 0 0 0 3px rgba(14, 124, 112, .22);
+  --wear-dead: #d9dee4;
+}
+
+/* ── 2 Midnight & Amber ── */
+:root[data-palette="amber"]:not([data-theme="light"]) {
+  --s0: #0f1420; --s1: #121828; --s2: #171e2e; --s3: #202839; --s4: #2a3346;
+  --line: #273147; --line2: #34405a; --glass: rgba(18, 24, 40, .82);
+  --t0: #edf1f7; --t1: #c6cedc; --t2: #9aa6bc; --t3: #8891a3;
+  --acc: #f5a524; --acc-2: #f8bc57; --acc-ink: #1f1403;
+  --acc-soft: rgba(245, 165, 36, .14); --acc-line: rgba(245, 165, 36, .40);
+  --up: #4cc38a; --up-soft: rgba(76, 195, 138, .14);
+  --down: #ff7b7b; --down-soft: rgba(255, 123, 123, .14);
+  --ring: 0 0 0 3px rgba(245, 165, 36, .28);
+  --wear-dead: #34405a;
+}
+:root[data-palette="amber"][data-theme="light"] {
+  --s0: #f7f5f0; --s1: #fffdf8; --s2: #ffffff; --s3: #f0ece2; --s4: #e6e1d5;
+  --line: #e2ded3; --line2: #cfc9ba; --glass: rgba(255, 253, 248, .85);
+  --t0: #1a1f2b; --t1: #3a4150; --t2: #5a6070; --t3: #636978;
+  --acc: #995900; --acc-2: #874e00; --acc-ink: #ffffff;
+  --acc-soft: rgba(194, 116, 0, .11); --acc-line: rgba(194, 116, 0, .38);
+  --up: #1e784c; --up-soft: rgba(31, 122, 77, .10);
+  --down: #b8322a; --down-soft: rgba(184, 50, 42, .10);
+  --ring: 0 0 0 3px rgba(194, 116, 0, .22);
+  --wear-dead: #e2ded3;
+}
+
+/* ── 3 Slate & Indigo ── */
+:root[data-palette="indigo"]:not([data-theme="light"]) {
+  --s0: #111318; --s1: #14161c; --s2: #1a1d24; --s3: #23262f; --s4: #2c303b;
+  --line: #2a2e38; --line2: #373c48; --glass: rgba(20, 22, 28, .82);
+  --t0: #ecedf2; --t1: #c7c9d3; --t2: #a0a4b2; --t3: #8a8e9c;
+  --acc: #979eff; --acc-2: #b0b5ff; --acc-ink: #0d0f2a;
+  --acc-soft: rgba(139, 147, 255, .15); --acc-line: rgba(139, 147, 255, .42);
+  --up: #5bd69a; --up-soft: rgba(91, 214, 154, .14);
+  --down: #ff8089; --down-soft: rgba(255, 128, 137, .14);
+  --ring: 0 0 0 3px rgba(139, 147, 255, .30);
+  --wear-dead: #373c48;
+}
+:root[data-palette="indigo"][data-theme="light"] {
+  --s0: #f4f5f9; --s1: #ffffff; --s2: #ffffff; --s3: #eceef4; --s4: #e1e4ed;
+  --line: #dde0ea; --line2: #c9cdda; --glass: rgba(255, 255, 255, .85);
+  --t0: #14161d; --t1: #363a47; --t2: #5a5f6e; --t3: #64697a;
+  --acc: #4f46e5; --acc-2: #4338ca; --acc-ink: #ffffff;
+  --acc-soft: rgba(79, 70, 229, .10); --acc-line: rgba(79, 70, 229, .38);
+  --up: #16794a; --up-soft: rgba(22, 121, 74, .10);
+  --down: #c42b3a; --down-soft: rgba(196, 43, 58, .10);
+  --ring: 0 0 0 3px rgba(79, 70, 229, .22);
+  --wear-dead: #dde0ea;
+}
+
+/* ── Settings → Colours: one button per scheme, with its swatches ── */
+.pal-pick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.pal-btn { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 10px;
+  border-radius: var(--rad-sm); border: 1px solid var(--line); background: var(--s3);
+  color: var(--t1); font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.pal-btn:hover { border-color: var(--line2); }
+.pal-btn.on { border-color: var(--acc); background: var(--acc-soft); color: var(--t0); font-weight: 600; }
+.pal-btn:focus-visible { outline: none; box-shadow: var(--ring); }
+.pal-sw { display: inline-flex; flex-shrink: 0; border-radius: 6px; overflow: hidden; border: 1px solid var(--line2); }
+.pal-sw i { display: block; width: 10px; height: 22px; }

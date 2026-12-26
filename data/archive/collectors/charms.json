@@ -1,0 +1,215 @@
+{
+  "finish_family": "charms",
+  "description": "Notable charms (gem / gold variants). Charm pattern/position grading is a newer, sparser area.",
+  "count": 16,
+  "entries": [
+    {
+      "id": "charm-charm-die-cast-ak",
+      "finish_family": "charms",
+      "name": "Charm | Die-cast AK",
+      "keychain_index": 18,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Die-cast%20AK",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=18"
+      }
+    },
+    {
+      "id": "charm-charm-hot-howl",
+      "finish_family": "charms",
+      "name": "Charm | Hot Howl",
+      "keychain_index": 7,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Hot%20Howl",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=7"
+      }
+    },
+    {
+      "id": "charm-charm-semi-precious",
+      "finish_family": "charms",
+      "name": "Charm | Semi-Precious",
+      "keychain_index": 29,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Semi-Precious",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=29"
+      }
+    },
+    {
+      "id": "charm-charm-baby-karat-t",
+      "finish_family": "charms",
+      "name": "Charm | Baby Karat T",
+      "keychain_index": 30,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Baby%20Karat%20T",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=30"
+      }
+    },
+    {
+      "id": "charm-charm-baby-karat-ct",
+      "finish_family": "charms",
+      "name": "Charm | Baby Karat CT",
+      "keychain_index": 21,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Baby%20Karat%20CT",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=21"
+      }
+    },
+    {
+      "id": "charm-charm-diamond-dog",
+      "finish_family": "charms",
+      "name": "Charm | Diamond Dog",
+      "keychain_index": 11,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Diamond%20Dog",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=11"
+      }
+    },
+    {
+      "id": "charm-charm-lil-squirt",
+      "finish_family": "charms",
+      "name": "Charm | Lil' Squirt",
+      "keychain_index": 24,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Lil%27%20Squirt",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=24"
+      }
+    },
+    {
+      "id": "charm-charm-pocket-awp",
+      "finish_family": "charms",
+      "name": "Charm | Pocket AWP",
+      "keychain_index": 19,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Pocket%20AWP",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=19"
+      }
+    },
+    {
+      "id": "charm-charm-titeenium-awp",
+      "finish_family": "charms",
+      "name": "Charm | Titeenium AWP",
+      "keychain_index": 20,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Titeenium%20AWP",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=20"
+      }
+    },
+    {
+      "id": "charm-charm-glamour-shot",
+      "finish_family": "charms",
+      "name": "Charm | Glamour Shot",
+      "keychain_index": 31,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Glamour%20Shot",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=31"
+      }
+    },
+    {
+      "id": "charm-charm-that-s-bananas",
+      "finish_family": "charms",
+      "name": "Charm | That's Bananas",
+      "keychain_index": 2,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20That%27s%20Bananas",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=2"
+      }
+    },
+    {
+      "id": "charm-charm-disco-mac",
+      "finish_family": "charms",
+      "name": "Charm | Disco MAC",
+      "keychain_index": 25,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Disco%20MAC",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=25"
+      }
+    },
+    {
+      "id": "charm-charm-whittle-knife",
+      "finish_family": "charms",
+      "name": "Charm | Whittle Knife",
+      "keychain_index": 22,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Whittle%20Knife",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=22"
+      }
+    },
+    {
+      "id": "charm-charm-stitch-loaded",
+      "finish_family": "charms",
+      "name": "Charm | Stitch-Loaded",
+      "keychain_index": 32,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Stitch-Loaded",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=32"
+      }
+    },
+    {
+      "id": "charm-charm-backsplash",
+      "finish_family": "charms",
+      "name": "Charm | Backsplash",
+      "keychain_index": 26,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Backsplash",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=26"
+      }
+    },
+    {
+      "id": "charm-charm-big-kev",
+      "finish_family": "charms",
+      "name": "Charm | Big Kev",
+      "keychain_index": 8,
+      "category": "charm",
+      "confidence": "community",
+      "note": "Collectible charm — value varies by colourway / gem-tone variant and pattern position.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Charm%20Big%20Kev",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&keychain_index=8"
+      }
+    }
+  ]
+}

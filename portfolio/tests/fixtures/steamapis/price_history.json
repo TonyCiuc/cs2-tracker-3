@@ -1,0 +1,11 @@
+{
+  "name": "AK-47 | Redline (Field-Tested)",
+  "marketplace": "Buff163",
+  "game": "CS2",
+  "history": [
+    {"timestamp": 1789776000, "priceUSD": 15.10, "priceEUR": 12.90, "priceCNY": 108.0, "priceRUB": 1400.0},
+    {"timestamp": 1789862400, "priceUSD": 15.40, "priceEUR": 13.10, "priceCNY": 110.0, "priceRUB": 1420.0},
+    {"timestamp": 1789948800, "priceUSD": null, "priceEUR": 13.00, "priceCNY": 109.0, "priceRUB": 1410.0},
+    {"timestamp": 1789948800, "priceUSD": 15.20, "priceEUR": 13.00, "priceCNY": 109.0, "priceRUB": 1410.0}
+  ]
+}

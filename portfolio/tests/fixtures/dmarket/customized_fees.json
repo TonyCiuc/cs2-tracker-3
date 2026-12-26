@@ -1,0 +1,7 @@
+{
+  "defaultFee": {"fraction": "0.1", "minAmount": 2},
+  "reducedFees": [
+    {"title": "Kilowatt Case", "fraction": "0.02", "minPrice": 10, "maxPrice": 5000, "expiresAt": 1790500000},
+    {"title": "Sticker | Not Held (Holo)", "fraction": "0.03", "minPrice": 10, "maxPrice": 5000, "expiresAt": 1790500000}
+  ]
+}

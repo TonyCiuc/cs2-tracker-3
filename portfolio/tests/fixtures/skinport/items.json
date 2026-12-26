@@ -1,0 +1,72 @@
+[
+ {
+  "market_hash_name": "AK-47 | Redline (Field-Tested)",
+  "currency": "GBP",
+  "suggested_price": 14.2,
+  "item_page": "https://skinport.com/item/fake-ak",
+  "market_page": "https://skinport.com/market/fake-ak",
+  "min_price": 12.34,
+  "max_price": 30.0,
+  "mean_price": 15.1,
+  "median_price": 14.0,
+  "quantity": 120,
+  "created_at": 1700000000,
+  "updated_at": 1790000000
+ },
+ {
+  "market_hash_name": "AWP | Asiimov (Battle-Scarred)",
+  "currency": "GBP",
+  "suggested_price": 60.0,
+  "item_page": "https://skinport.com/item/fake-awp",
+  "market_page": "https://skinport.com/market/fake-awp",
+  "min_price": 55.5,
+  "max_price": 90.0,
+  "mean_price": 61.0,
+  "median_price": 60.0,
+  "quantity": 40,
+  "created_at": 1700000000,
+  "updated_at": 1790000000
+ },
+ {
+  "market_hash_name": "Kilowatt Case",
+  "currency": "GBP",
+  "suggested_price": 0.5,
+  "item_page": "https://skinport.com/item/fake-kw",
+  "market_page": "https://skinport.com/market/fake-kw",
+  "min_price": 0.41,
+  "max_price": 1.0,
+  "mean_price": 0.45,
+  "median_price": 0.44,
+  "quantity": 9000,
+  "created_at": 1700000000,
+  "updated_at": 1790000000
+ },
+ {
+  "market_hash_name": "Revolution Case",
+  "currency": "GBP",
+  "suggested_price": 0.9,
+  "item_page": "https://skinport.com/item/fake-rev",
+  "market_page": "https://skinport.com/market/fake-rev",
+  "min_price": null,
+  "max_price": null,
+  "mean_price": null,
+  "median_price": null,
+  "quantity": 0,
+  "created_at": 1700000000,
+  "updated_at": 1790000000
+ },
+ {
+  "market_hash_name": "Not Held | Anything (Factory New)",
+  "currency": "GBP",
+  "suggested_price": 1.0,
+  "item_page": "https://skinport.com/item/x",
+  "market_page": "https://skinport.com/market/x",
+  "min_price": 1.0,
+  "max_price": 1.0,
+  "mean_price": 1.0,
+  "median_price": 1.0,
+  "quantity": 1,
+  "created_at": 1700000000,
+  "updated_at": 1790000000
+ }
+]

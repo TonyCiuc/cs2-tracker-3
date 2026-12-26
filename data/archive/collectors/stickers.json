@@ -1,0 +1,124 @@
+{
+  "finish_family": "stickers",
+  "description": "Notable high-value stickers (Katowice 2014 holos, Crown/Howl foil). Sticker index links straight to CSFloat.",
+  "count": 9,
+  "entries": [
+    {
+      "id": "sticker-sticker-katowice-2014-holo",
+      "finish_family": "stickers",
+      "name": "Sticker | Katowice 2014 (Holo)",
+      "sticker_index": "C425",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "Event holo from the birthplace of stickers — legendary, extremely valuable unscraped.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20Katowice%202014%20%28Holo%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C425"
+      }
+    },
+    {
+      "id": "sticker-sticker-katowice-2014-foil",
+      "finish_family": "stickers",
+      "name": "Sticker | Katowice 2014 (Foil)",
+      "sticker_index": "C409",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "Kato 2014 foil — top-tier collector sticker.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20Katowice%202014%20%28Foil%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C409"
+      }
+    },
+    {
+      "id": "sticker-sticker-katowice-2014",
+      "finish_family": "stickers",
+      "name": "Sticker | Katowice 2014",
+      "sticker_index": "C393",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "Kato 2014 paper — still highly prized.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20Katowice%202014",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C393"
+      }
+    },
+    {
+      "id": "sticker-sticker-katowice-2015-holo",
+      "finish_family": "stickers",
+      "name": "Sticker | Katowice 2015 (Holo)",
+      "sticker_index": "C809",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "Kato 2015 holo — elite collector tier.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20Katowice%202015%20%28Holo%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C809"
+      }
+    },
+    {
+      "id": "sticker-sticker-katowice-2019-holo",
+      "finish_family": "stickers",
+      "name": "Sticker | Katowice 2019 (Holo)",
+      "sticker_index": "C1961",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "Kato 2019 holo — modern classic.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20Katowice%202019%20%28Holo%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C1961"
+      }
+    },
+    {
+      "id": "sticker-sticker-titan-gold",
+      "finish_family": "stickers",
+      "name": "Sticker | Titan (Gold)",
+      "sticker_index": "C3491",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "Titan — disbanded team, one of the most sought sticker brands.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20Titan%20%28Gold%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C3491"
+      }
+    },
+    {
+      "id": "sticker-sticker-ibuypower-gold",
+      "finish_family": "stickers",
+      "name": "Sticker | iBUYPOWER (Gold)",
+      "sticker_index": "C675",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "iBUYPOWER — banned team; iconic and rare.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20iBUYPOWER%20%28Gold%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C675"
+      }
+    },
+    {
+      "id": "sticker-sticker-vitality-holo",
+      "finish_family": "stickers",
+      "name": "Sticker | Vitality (Holo)",
+      "sticker_index": "C11435",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "Popular modern holo.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20Vitality%20%28Holo%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C11435"
+      }
+    },
+    {
+      "id": "sticker-sticker-dreamhack-2014-gold",
+      "finish_family": "stickers",
+      "name": "Sticker | DreamHack 2014 (Gold)",
+      "sticker_index": "C673",
+      "category": "sticker",
+      "confidence": "community",
+      "note": "DreamHack 2014 — early, scarce.",
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Sticker%20DreamHack%202014%20%28Gold%29",
+        "csfloat_search": "https://csfloat.com/search?type=buy_now&sticker_index=C673"
+      }
+    }
+  ]
+}

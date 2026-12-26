@@ -1,0 +1,552 @@
+{
+ "Bayonet": {
+  "confidence": "verified",
+  "tiers": [
+   {
+    "label": "Diamond + Double Heart — Tier 1 (diamond dead-centre)",
+    "seeds": [
+     2,
+     32,
+     566,
+     753,
+     765,
+     916,
+     996
+    ]
+   },
+   {
+    "label": "Diamond + Double Heart — Tier 2",
+    "seeds": [
+     129,
+     285,
+     303,
+     592,
+     754,
+     828
+    ]
+   },
+   {
+    "label": "Diamond + Heart — Tier 1",
+    "seeds": [
+     37,
+     120,
+     290,
+     335,
+     402,
+     666,
+     693,
+     727,
+     881
+    ]
+   },
+   {
+    "label": "Diamond + Heart — Tier 2",
+    "seeds": [
+     7,
+     9,
+     97,
+     291,
+     294,
+     386,
+     515,
+     647,
+     698,
+     842,
+     955,
+     969
+    ]
+   },
+   {
+    "label": "Double Diamond — Tier 1",
+    "seeds": [
+     90,
+     124,
+     652
+    ]
+   },
+   {
+    "label": "Double Diamond — Tier 2",
+    "seeds": [
+     216,
+     280,
+     331,
+     385,
+     447,
+     699,
+     846,
+     959
+    ]
+   },
+   {
+    "label": "Dogbone — notable collector pattern",
+    "seeds": [
+     19
+    ]
+   }
+  ]
+ },
+ "Flip Knife": {
+  "confidence": "verified",
+  "tiers": [
+   {
+    "label": "Diamond + Heart (Legendary) — ranked #1-#6",
+    "seeds": [
+     72,
+     483,
+     931,
+     551,
+     152,
+     724
+    ]
+   },
+   {
+    "label": "Lozenge Diamond (Rare) — ranked #1-#5",
+    "seeds": [
+     293,
+     217,
+     412,
+     74,
+     606
+    ]
+   },
+   {
+    "label": "Diamond (Rare) — best centred, ranked #1-#6",
+    "seeds": [
+     37,
+     753,
+     765,
+     2,
+     566,
+     32
+    ]
+   },
+   {
+    "label": "Diamond (Rare) — all documented (mostly off-centre)",
+    "seeds": [
+     2,
+     6,
+     7,
+     9,
+     32,
+     37,
+     52,
+     92,
+     93,
+     129,
+     208,
+     223,
+     241,
+     242,
+     285,
+     308,
+     348,
+     420,
+     448,
+     459,
+     461,
+     498,
+     504,
+     516,
+     520,
+     528,
+     561,
+     566,
+     571,
+     587,
+     592,
+     627,
+     656,
+     684,
+     695,
+     718,
+     721,
+     722,
+     753,
+     765,
+     769,
+     779,
+     788,
+     828,
+     866,
+     867,
+     892,
+     898,
+     906,
+     915,
+     965
+    ]
+   },
+   {
+    "label": "Heart (Uncommon) — genuine hearts only, not teardrops",
+    "seeds": [
+     102,
+     108,
+     115,
+     116,
+     185,
+     209,
+     240,
+     241,
+     294,
+     331,
+     386,
+     436,
+     447,
+     577,
+     613,
+     652,
+     666,
+     669,
+     692,
+     700,
+     846,
+     958,
+     959,
+     969
+    ]
+   },
+   {
+    "label": "Older guide — Tier 1 (additional)",
+    "seeds": [
+     2,
+     32,
+     37,
+     72,
+     483,
+     498,
+     566,
+     571,
+     753,
+     765,
+     875,
+     906,
+     916,
+     931,
+     953,
+     996
+    ]
+   },
+   {
+    "label": "Older guide — Tier 2 (additional)",
+    "seeds": [
+     120,
+     215,
+     238,
+     551,
+     561,
+     592,
+     647,
+     656,
+     724,
+     727,
+     754,
+     842,
+     914
+    ]
+   }
+  ]
+ },
+ "Karambit": {
+  "confidence": "sourced",
+  "note": "A second source lists 13, 33, 105, 225, 349, 948 as its best centred Diamonds; only 349 and 948 appear in both, so the narrower hierarchy above is used.",
+  "tiers": [
+   {
+    "label": "Diamond — Tier 1",
+    "seeds": [
+     229,
+     349,
+     355,
+     948
+    ]
+   },
+   {
+    "label": "Diamond — Tier 2",
+    "seeds": [
+     333,
+     422,
+     470,
+     677,
+     806,
+     815,
+     930
+    ]
+   },
+   {
+    "label": "Diamond — Tier 3 / partial",
+    "seeds": [
+     367,
+     434,
+     451,
+     539,
+     790,
+     836,
+     863,
+     925,
+     986,
+     995,
+     997
+    ]
+   },
+   {
+    "label": "Diamond + Heart",
+    "seeds": [
+     174,
+     199,
+     616,
+     845,
+     885,
+     909,
+     979
+    ]
+   },
+   {
+    "label": "Heart — Tier 1",
+    "seeds": [
+     466,
+     585,
+     655,
+     689,
+     912,
+     973
+    ]
+   },
+   {
+    "label": "Heart — Tier 2",
+    "seeds": [
+     159,
+     297,
+     310,
+     330,
+     341,
+     479,
+     602,
+     734,
+     979
+    ]
+   },
+   {
+    "label": "Heart — smaller placements",
+    "seeds": [
+     85,
+     147,
+     167,
+     188,
+     507,
+     532,
+     537,
+     541,
+     554,
+     603,
+     710,
+     721,
+     854
+    ]
+   }
+  ]
+ },
+ "Butterfly Knife": {
+  "confidence": "sourced",
+  "note": "#734 Heart is the seed collectors specifically single out on the Butterfly.",
+  "tiers": [
+   {
+    "label": "Named patterns (narrow blade — full motifs are hard to place)",
+    "seeds": [
+     734,
+     22,
+     12,
+     91,
+     486,
+     393
+    ]
+   }
+  ],
+  "named": {
+   "734": "Heart",
+   "22": "Diamond",
+   "12": "Half Diamond",
+   "91": "Reverse Angel",
+   "486": "Helmet",
+   "393": "Butterfly"
+  }
+ },
+ "Falchion Knife": {
+  "confidence": "sourced",
+  "tiers": [
+   {
+    "label": "Diamond — documented high tier",
+    "seeds": [
+     66,
+     302,
+     744,
+     919,
+     995
+    ]
+   }
+  ]
+ },
+ "Huntsman Knife": {
+  "confidence": "sourced",
+  "note": "Huntsman #19 is used as the Angel reference in the current Slaughter guide.",
+  "tiers": [
+   {
+    "label": "Angel — reference pattern",
+    "seeds": [
+     19
+    ]
+   }
+  ]
+ },
+ "Bowie Knife": {
+  "confidence": "sourced",
+  "note": "Bowie #175 is the Phoenix reference pattern.",
+  "tiers": [
+   {
+    "label": "Phoenix — reference pattern",
+    "seeds": [
+     175
+    ]
+   }
+  ]
+ },
+ "Shadow Daggers": {
+  "confidence": "sourced",
+  "note": "Shadow Daggers #940 is the Heart reference pattern.",
+  "tiers": [
+   {
+    "label": "Heart — reference pattern",
+    "seeds": [
+     940
+    ]
+   }
+  ]
+ },
+ "Survival Knife": {
+  "confidence": "community",
+  "note": "Seed 44 comes from a comment on an older Diamond guide, not a classified database — treat as a lead, not a confirmed Diamond.",
+  "tiers": [
+   {
+    "label": "Diamond — CANDIDATE, unverified",
+    "seeds": [
+     44
+    ]
+   }
+  ]
+ },
+ "Stiletto Knife": {
+  "confidence": "seeds_pending",
+  "hierarchy": [
+   {
+    "label": "Diamond / Diamond + Heart — rarest",
+    "premium": "extreme"
+   },
+   {
+    "label": "Heart — second rarest",
+    "premium": "very high"
+   },
+   {
+    "label": "Dogbone / Angel — lower-tier motifs",
+    "premium": "medium"
+   }
+  ]
+ },
+ "Paracord Knife": {
+  "confidence": "seeds_pending",
+  "hierarchy": [
+   {
+    "label": "Diamond / Diamond + Heart — rarest",
+    "premium": "extreme"
+   },
+   {
+    "label": "Heart — second rarest",
+    "premium": "very high"
+   },
+   {
+    "label": "Dogbone / Phoenix — lower-tier motifs",
+    "premium": "medium"
+   }
+  ]
+ },
+ "Classic Knife": {
+  "confidence": "seeds_pending",
+  "hierarchy": [
+   {
+    "label": "Diamond / Diamond + Heart — rarest",
+    "premium": "extreme"
+   },
+   {
+    "label": "Heart — second rarest",
+    "premium": "very high"
+   },
+   {
+    "label": "Dogbone / Angel — lower-tier motifs",
+    "premium": "medium"
+   }
+  ]
+ },
+ "M9 Bayonet": {
+  "confidence": "sourced",
+  "note": "The Diamond trio 70 / 389 / 772 is externally confirmed as the sought-after M9 Slaughter Diamond set; the other motifs come from the same collector table. Still no exhaustive all-1,000 M9 classification exists.",
+  "tiers": [
+   {
+    "label": "Diamond + Angel — combined motif",
+    "seeds": [
+     358
+    ]
+   },
+   {
+    "label": "Double Diamond",
+    "seeds": [
+     29
+    ]
+   },
+   {
+    "label": "Diamond",
+    "seeds": [
+     70,
+     389,
+     772
+    ]
+   },
+   {
+    "label": "Heart",
+    "seeds": [
+     55
+    ]
+   },
+   {
+    "label": "Angel",
+    "seeds": [
+     25
+    ]
+   }
+  ]
+ },
+ "Ursus Knife": {
+  "confidence": "seeds_pending",
+  "note": "Phoenix placements are actively argued over — 468 and 504 have been floated — but the classification is disputed, so no seeds are recorded here."
+ },
+ "Talon Knife": {
+  "confidence": "seeds_pending",
+  "note": "Hearts are documented on Talon Slaughters, but no comprehensive Diamond/Heart table exists."
+ },
+ "Gut Knife": {
+  "confidence": "seeds_pending",
+  "note": "Supports the same motifs, but no defensible seed-by-seed list was found."
+ },
+ "Navaja Knife": {
+  "confidence": "seeds_pending",
+  "note": "No reliable collector seed table found."
+ },
+ "Nomad Knife": {
+  "confidence": "seeds_pending",
+  "note": "No trustworthy exhaustive classification found."
+ },
+ "Skeleton Knife": {
+  "confidence": "seeds_pending",
+  "note": "No reliable exhaustive classification found."
+ },
+ "Kukri Knife": {
+  "confidence": "seeds_pending",
+  "note": "No reliable exhaustive classification found."
+ }
+}

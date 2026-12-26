@@ -1,0 +1,27 @@
+{
+ "success": true,
+ "time": 1793503431,
+ "currency": "USD",
+ "items": [
+  {
+   "market_hash_name": "AK-47 | Redline (Field-Tested)",
+   "volume": "371",
+   "price": "16.250"
+  },
+  {
+   "market_hash_name": "Kilowatt Case",
+   "volume": "10231",
+   "price": "0.540"
+  },
+  {
+   "market_hash_name": "AWP | Asiimov (Battle-Scarred)",
+   "volume": "12",
+   "price": "71.900"
+  },
+  {
+   "market_hash_name": "Sticker | Titan (Holo) | Katowice 2014",
+   "volume": "2",
+   "price": "512.000"
+  }
+ ]
+}

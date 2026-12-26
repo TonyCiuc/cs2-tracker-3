@@ -1,0 +1,2593 @@
+{
+  "finish_family": "case_hardened",
+  "finish": "Case Hardened",
+  "pattern_basis": "paint_seed",
+  "description": "Case Hardened 'Blue Gem' patterns. Blue vs gold coverage on the play side is set by the paint seed. Seeds are weapon-specific.",
+  "seed_url_template": "https://csfloat.com/search?category=1&type=buy_now&def_index={def_index}&paint_index={paint_index}&paint_seed={seed}",
+  "count": 23,
+  "entries": [
+    {
+      "id": "case-hardened-ak-47",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "AK-47",
+      "def_index": 7,
+      "paint_index": 44,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 661,
+      "coverage": "full",
+      "description": "AK-47 Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 — 661 (Blue Top / crown)",
+          "seeds": [
+            661
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            151,
+            179,
+            321,
+            387,
+            670,
+            955
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3",
+          "seeds": [
+            4,
+            13,
+            168,
+            429,
+            592,
+            905
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Tier 4",
+          "seeds": [
+            11,
+            74,
+            82,
+            92,
+            103,
+            112,
+            139,
+            147,
+            172,
+            189,
+            228,
+            236,
+            278,
+            310,
+            322,
+            363,
+            375,
+            426,
+            430,
+            434,
+            442,
+            450,
+            463,
+            497,
+            512,
+            555,
+            690,
+            695,
+            698,
+            708,
+            711,
+            713,
+            721,
+            733,
+            750,
+            760,
+            782,
+            791,
+            823,
+            828,
+            844,
+            849,
+            862,
+            868,
+            887,
+            917,
+            950,
+            961,
+            969,
+            978,
+            996
+          ],
+          "count": 51,
+          "seeds_complete": true,
+          "premium": "medium"
+        },
+        {
+          "rank": 5,
+          "label": "Tier 5",
+          "seeds": [
+            2,
+            28,
+            32,
+            34,
+            65,
+            73,
+            126,
+            130,
+            169,
+            178,
+            182,
+            194,
+            200,
+            205,
+            209,
+            230,
+            242,
+            248,
+            256,
+            269,
+            296,
+            306,
+            325,
+            341,
+            344,
+            381,
+            397,
+            407,
+            418,
+            420,
+            428,
+            431,
+            447,
+            453,
+            456,
+            458,
+            468,
+            470,
+            479,
+            481,
+            493,
+            494,
+            507,
+            522,
+            525,
+            526,
+            532,
+            541,
+            557,
+            575,
+            577,
+            605,
+            622,
+            627,
+            648,
+            664,
+            681,
+            685,
+            689,
+            694,
+            715,
+            724,
+            770,
+            775,
+            788,
+            795,
+            798,
+            803,
+            809,
+            842,
+            847,
+            872,
+            878,
+            879,
+            888,
+            891,
+            922,
+            927,
+            935,
+            965,
+            985,
+            1000
+          ],
+          "count": 82,
+          "seeds_complete": true,
+          "premium": "low"
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Arms Deal Collection"
+        ],
+        "crates": [
+          "CS:GO Weapon Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=AK-47%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=7&paint_index=44"
+      },
+      "confidence": "verified",
+      "sources": [
+        "https://www.hotspawn.com/counter-strike/news/cs2-ak-47-case-hardened-blue-gem-patterns-tiers",
+        "https://csgoskins.gg/blog/ak-47-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-five-seven",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Five-SeveN",
+      "def_index": 3,
+      "paint_index": 44,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 278,
+      "coverage": "full",
+      "description": "Five-SeveN Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 — 278 (best)",
+          "seeds": [
+            278,
+            690,
+            868,
+            363,
+            670,
+            768
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            823,
+            321,
+            879,
+            770,
+            555,
+            661,
+            387,
+            13,
+            905,
+            927,
+            844,
+            126,
+            103,
+            955,
+            434,
+            557,
+            468,
+            151,
+            872,
+            344,
+            273,
+            592,
+            396
+          ],
+          "count": 23,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3",
+          "seeds": [
+            325,
+            381,
+            888,
+            532,
+            795,
+            724,
+            632,
+            187,
+            526,
+            685,
+            689,
+            902,
+            828,
+            791,
+            935,
+            628,
+            112,
+            577,
+            809,
+            428,
+            168,
+            497,
+            179,
+            447,
+            174,
+            430,
+            180,
+            429,
+            627,
+            512,
+            426,
+            985,
+            14,
+            262,
+            887,
+            648,
+            948,
+            61,
+            969,
+            862,
+            849,
+            922,
+            4,
+            874,
+            215,
+            456,
+            189,
+            413,
+            383,
+            715,
+            750,
+            414,
+            700,
+            333
+          ],
+          "count": 54,
+          "seeds_complete": true,
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Tier 4 (partial — large low tier)",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The Arms Deal 2 Collection"
+        ],
+        "crates": [
+          "CS:GO Weapon Case 2"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Five-SeveN%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=3&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/five-seven-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-mac-10",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "MAC-10",
+      "def_index": 17,
+      "paint_index": 44,
+      "category": "gun",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 667,
+      "coverage": "full",
+      "description": "MAC-10 Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1",
+          "seeds": [
+            667,
+            114,
+            406,
+            18,
+            546,
+            587,
+            222,
+            95,
+            239,
+            898,
+            315
+          ],
+          "count": 11,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            503,
+            959,
+            924,
+            29,
+            147,
+            414,
+            311,
+            195,
+            328,
+            652,
+            251,
+            570,
+            379,
+            964,
+            400,
+            598,
+            199,
+            807,
+            885,
+            788,
+            475,
+            899,
+            285,
+            889,
+            6,
+            972,
+            358,
+            381,
+            182,
+            345,
+            629,
+            292,
+            80,
+            144
+          ],
+          "count": 34,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3",
+          "seeds": [
+            34,
+            831,
+            808,
+            346,
+            41,
+            295,
+            811,
+            208,
+            309,
+            644,
+            436,
+            933,
+            108,
+            464,
+            657,
+            58,
+            72,
+            705,
+            960,
+            528,
+            858,
+            376,
+            378,
+            561,
+            19,
+            119,
+            553,
+            944,
+            241,
+            801,
+            153,
+            76,
+            523,
+            501,
+            313,
+            566,
+            349,
+            871,
+            458,
+            214,
+            525,
+            880,
+            699,
+            602,
+            669,
+            369,
+            138,
+            748,
+            402,
+            390,
+            434,
+            835,
+            579,
+            633,
+            720,
+            111,
+            127,
+            604,
+            473,
+            156,
+            107,
+            658,
+            457,
+            8,
+            242,
+            10,
+            190,
+            707,
+            573,
+            185,
+            716,
+            502,
+            735,
+            117,
+            453,
+            255,
+            399,
+            751,
+            881,
+            424,
+            403
+          ],
+          "count": 81,
+          "seeds_complete": true,
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Tier 4 (partial — large low tier)",
+          "seeds": [],
+          "count": 0,
+          "seeds_complete": false,
+          "premium": "medium"
+        }
+      ],
+      "origin": {
+        "collections": [
+          "The 2021 Dust 2 Collection"
+        ],
+        "crates": [
+          "Stockholm 2021 Dust II Souvenir Package",
+          "Antwerp 2022 Dust II Souvenir Package",
+          "Rio 2022 Dust II Souvenir Package"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=MAC-10%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=17&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/mac-10-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-bayonet",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Bayonet",
+      "def_index": 500,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 555,
+      "coverage": "full",
+      "description": "Bayonet Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 — 555 (best)",
+          "seeds": [
+            555,
+            592,
+            670,
+            151,
+            179
+          ],
+          "count": 5,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            695,
+            955,
+            321,
+            661,
+            228,
+            969,
+            828,
+            168,
+            209,
+            387
+          ],
+          "count": 10,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3",
+          "seeds": [
+            760,
+            868,
+            905,
+            844,
+            750,
+            103,
+            325,
+            922,
+            137,
+            996,
+            617,
+            512,
+            363,
+            13,
+            823,
+            733,
+            532,
+            678,
+            894,
+            82,
+            791,
+            202,
+            797,
+            790,
+            887,
+            493,
+            4,
+            112,
+            537,
+            710,
+            872,
+            430,
+            281,
+            715
+          ],
+          "count": 34,
+          "seeds_complete": true,
+          "premium": "high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Bayonet%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=500&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/bayonet-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-bowie-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Bowie Knife",
+      "def_index": 514,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 182,
+      "coverage": "crown+tier1",
+      "description": "Bowie Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #182)",
+          "seeds": [
+            182,
+            398
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Operation Wildfire Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Bowie%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=514&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-butterfly-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Butterfly Knife",
+      "def_index": 515,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 182,
+      "coverage": "full",
+      "description": "Butterfly Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (best — #182)",
+          "seeds": [
+            182,
+            652,
+            398,
+            838,
+            29,
+            494
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            371,
+            881,
+            721,
+            638,
+            283,
+            330,
+            868,
+            891,
+            917,
+            749,
+            839,
+            214,
+            147,
+            919,
+            73
+          ],
+          "count": 15,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3 (partial)",
+          "seeds": [
+            798,
+            358,
+            664,
+            424,
+            618,
+            458,
+            928,
+            858,
+            130,
+            112
+          ],
+          "count": 10,
+          "seeds_complete": false,
+          "premium": "high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Operation Breakout Weapon Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Butterfly%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=515&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/butterfly-knife-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-classic-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Classic Knife",
+      "def_index": 503,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 403,
+      "coverage": "crown+tier1",
+      "description": "Classic Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #403)",
+          "seeds": [
+            403,
+            58,
+            681
+          ],
+          "count": 3,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS20 Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Classic%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=503&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-falchion-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Falchion Knife",
+      "def_index": 512,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 494,
+      "coverage": "crown+tier1",
+      "description": "Falchion Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #494)",
+          "seeds": [
+            494,
+            838,
+            638
+          ],
+          "count": 3,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Falchion Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Falchion%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=512&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-flip-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Flip Knife",
+      "def_index": 505,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 670,
+      "coverage": "crown+tier1",
+      "description": "Flip Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #670)",
+          "seeds": [
+            670,
+            321
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Flip%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=505&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-gut-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Gut Knife",
+      "def_index": 506,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 567,
+      "coverage": "crown+tier1",
+      "description": "Gut Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #567)",
+          "seeds": [
+            567,
+            962
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Gut%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=506&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-huntsman-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Huntsman Knife",
+      "def_index": 509,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 618,
+      "coverage": "crown+tier1",
+      "description": "Huntsman Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #618)",
+          "seeds": [
+            618,
+            652
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Huntsman Weapon Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Huntsman%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=509&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-karambit",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Karambit",
+      "def_index": 507,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 387,
+      "coverage": "full",
+      "description": "Karambit Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "God Tier — 387 (full blue play side)",
+          "seeds": [
+            387
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 1",
+          "seeds": [
+            442,
+            269,
+            321,
+            73,
+            955,
+            853,
+            902,
+            507,
+            776
+          ],
+          "count": 9,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 2",
+          "seeds": [
+            905,
+            698,
+            670,
+            130,
+            375,
+            664,
+            828,
+            74,
+            282,
+            453,
+            868,
+            377,
+            891,
+            798,
+            341,
+            541,
+            713,
+            661,
+            494,
+            4,
+            182,
+            823,
+            273,
+            838,
+            917,
+            82,
+            721,
+            510,
+            809,
+            470,
+            179
+          ],
+          "count": 31,
+          "seeds_complete": true,
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Tier 3",
+          "seeds": [
+            262,
+            322,
+            30,
+            256,
+            139,
+            782,
+            989,
+            888,
+            11,
+            844,
+            92,
+            919,
+            112,
+            770,
+            330,
+            463,
+            306,
+            34,
+            429,
+            965,
+            811,
+            522,
+            803,
+            20,
+            575,
+            638,
+            914,
+            580,
+            236,
+            310,
+            916,
+            515,
+            631,
+            407,
+            371,
+            841,
+            555,
+            711,
+            632,
+            398,
+            598,
+            420,
+            283,
+            856,
+            202
+          ],
+          "count": 45,
+          "seeds_complete": true,
+          "premium": "medium"
+        },
+        {
+          "rank": 5,
+          "label": "Tier 4",
+          "seeds": [
+            25,
+            38,
+            335,
+            694,
+            424,
+            852,
+            849,
+            152,
+            727,
+            468,
+            106,
+            265,
+            194,
+            961,
+            138,
+            708,
+            942,
+            323,
+            325,
+            652,
+            749,
+            622,
+            334,
+            187,
+            974,
+            615,
+            405,
+            499,
+            432,
+            450,
+            643,
+            800,
+            381,
+            509,
+            426,
+            244,
+            935,
+            793,
+            913,
+            185,
+            945,
+            116,
+            434,
+            695,
+            151,
+            32,
+            177,
+            103,
+            588,
+            797,
+            401,
+            879,
+            839,
+            28,
+            497,
+            690,
+            363,
+            689,
+            875,
+            278,
+            775,
+            418,
+            259,
+            284,
+            595,
+            490,
+            286,
+            928,
+            985,
+            655,
+            953,
+            791
+          ],
+          "count": 72,
+          "seeds_complete": true,
+          "premium": "low"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Karambit%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=507&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/karambit-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-kukri-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Kukri Knife",
+      "def_index": 526,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 494,
+      "coverage": "full",
+      "description": "Kukri Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 — 494 (the #1 Kukri Blue Gem)",
+          "seeds": [
+            494
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 1 — #2",
+          "seeds": [
+            575,
+            770
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 1 — remainder",
+          "seeds": [
+            652,
+            618,
+            917,
+            844,
+            112,
+            891,
+            838,
+            868,
+            510,
+            330,
+            631,
+            985,
+            808
+          ],
+          "count": 13,
+          "seeds_complete": true,
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Tier 2",
+          "seeds": [
+            130,
+            283,
+            335,
+            721,
+            798,
+            702,
+            841,
+            371,
+            38,
+            881,
+            638,
+            811,
+            643,
+            682,
+            61
+          ],
+          "count": 15,
+          "seeds_complete": true,
+          "premium": "medium"
+        },
+        {
+          "rank": 5,
+          "label": "Tier 3",
+          "seeds": [
+            664,
+            858,
+            907,
+            576,
+            248,
+            182,
+            749,
+            528,
+            854,
+            961,
+            73,
+            505,
+            334,
+            306,
+            989,
+            823,
+            630,
+            116,
+            56,
+            426,
+            916,
+            612,
+            411,
+            547,
+            375,
+            883,
+            657,
+            282,
+            14,
+            188,
+            442,
+            919,
+            658,
+            902,
+            776,
+            522,
+            108,
+            853,
+            347,
+            414,
+            256,
+            642,
+            305
+          ],
+          "count": 43,
+          "seeds_complete": true,
+          "premium": "low"
+        },
+        {
+          "rank": 6,
+          "label": "Tier 4",
+          "seeds": [
+            107,
+            150,
+            253,
+            349,
+            354,
+            406,
+            417,
+            449,
+            503,
+            517,
+            523,
+            550,
+            585,
+            634,
+            675,
+            897,
+            946,
+            21,
+            91,
+            117,
+            166,
+            167,
+            202,
+            224,
+            269,
+            281,
+            288,
+            336,
+            346,
+            355,
+            366,
+            430,
+            613,
+            628,
+            715,
+            793,
+            813,
+            867,
+            880,
+            4,
+            41,
+            59,
+            88,
+            124,
+            141,
+            157,
+            173,
+            204,
+            210,
+            227,
+            229,
+            243,
+            249,
+            286,
+            293,
+            295,
+            298,
+            319,
+            345,
+            356,
+            372,
+            393,
+            476,
+            490,
+            525,
+            529,
+            533,
+            546,
+            553,
+            598,
+            610,
+            790,
+            821,
+            837,
+            859,
+            866,
+            887,
+            908,
+            910,
+            915,
+            933,
+            959
+          ],
+          "count": 82,
+          "seeds_complete": true,
+          "premium": "low"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Kilowatt Case",
+          "Gallery Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Kukri%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=526&paint_index=44"
+      },
+      "confidence": "verified",
+      "sources": [
+        "https://pricempire.com/guides/kukri-case-hardened-guide",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3229119705"
+      ]
+    },
+    {
+      "id": "case-hardened-m9-bayonet",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "M9 Bayonet",
+      "def_index": 508,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 601,
+      "coverage": "full",
+      "description": "M9 Bayonet Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (best — #601)",
+          "seeds": [
+            601,
+            417
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            58,
+            503,
+            523,
+            406,
+            349,
+            403
+          ],
+          "count": 6,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3",
+          "seeds": [
+            239,
+            107,
+            150,
+            897,
+            837,
+            715,
+            345,
+            224,
+            346,
+            281,
+            915,
+            430,
+            610,
+            202,
+            698,
+            585,
+            750,
+            59,
+            449,
+            959,
+            113
+          ],
+          "count": 21,
+          "seeds_complete": true,
+          "premium": "high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "CS:GO Weapon Case",
+          "eSports 2013 Case",
+          "Operation Bravo Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=M9%20Bayonet%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=508&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/m9-bayonet-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-navaja-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Navaja Knife",
+      "def_index": 520,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 398,
+      "coverage": "crown+tier1",
+      "description": "Navaja Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #398)",
+          "seeds": [
+            398,
+            407,
+            838
+          ],
+          "count": 3,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Horizon Case",
+          "Danger Zone Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Navaja%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=520&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-nomad-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Nomad Knife",
+      "def_index": 521,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 456,
+      "coverage": "crown+tier1",
+      "description": "Nomad Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #456)",
+          "seeds": [
+            456,
+            577,
+            169
+          ],
+          "count": 3,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Nomad%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=521&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-paracord-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Paracord Knife",
+      "def_index": 517,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 403,
+      "coverage": "crown+tier1",
+      "description": "Paracord Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #403)",
+          "seeds": [
+            403,
+            316
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Paracord%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=517&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-shadow-daggers",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Shadow Daggers",
+      "def_index": 516,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 56,
+      "coverage": "crown+tier1",
+      "description": "Shadow Daggers Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #56)",
+          "seeds": [
+            56,
+            505
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shadow Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Shadow%20Daggers%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=516&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-skeleton-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Skeleton Knife",
+      "def_index": 525,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 403,
+      "coverage": "full",
+      "description": "Skeleton Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 — 403 (best)",
+          "seeds": [
+            403,
+            456,
+            169,
+            681,
+            316,
+            577,
+            58
+          ],
+          "count": 7,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            704,
+            55,
+            281,
+            922,
+            668,
+            449,
+            556,
+            351,
+            447,
+            583,
+            262,
+            180,
+            880,
+            210,
+            345,
+            850
+          ],
+          "count": 16,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3",
+          "seeds": [
+            634,
+            601,
+            496,
+            170,
+            915,
+            585,
+            916,
+            67,
+            628,
+            383,
+            239,
+            698,
+            372,
+            533,
+            336,
+            588,
+            442,
+            202,
+            837,
+            166,
+            116,
+            700,
+            954,
+            187,
+            797,
+            429,
+            632,
+            529,
+            516,
+            157,
+            547,
+            14,
+            294,
+            103,
+            525,
+            624,
+            503
+          ],
+          "count": 37,
+          "seeds_complete": true,
+          "premium": "high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Skeleton%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=525&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/skeleton-knife-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-stiletto-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Stiletto Knife",
+      "def_index": 522,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 182,
+      "coverage": "full",
+      "description": "Stiletto Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 — 182 (the ultimate Stiletto Blue Gem)",
+          "seeds": [
+            182
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 1 — #2",
+          "seeds": [
+            398,
+            928
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 1 — remainder",
+          "seeds": [
+            407,
+            965,
+            838,
+            371,
+            749,
+            214,
+            283,
+            330,
+            913,
+            494
+          ],
+          "count": 10,
+          "seeds_complete": true,
+          "premium": "high"
+        },
+        {
+          "rank": 4,
+          "label": "Tier 2",
+          "seeds": [
+            74,
+            713,
+            917,
+            868,
+            92,
+            453,
+            322,
+            112,
+            798,
+            891,
+            664
+          ],
+          "count": 11,
+          "seeds_complete": true,
+          "premium": "medium"
+        },
+        {
+          "rank": 5,
+          "label": "Tier 3",
+          "seeds": [
+            263,
+            721,
+            321,
+            139,
+            488,
+            905,
+            522,
+            803,
+            387,
+            269,
+            638,
+            147,
+            420,
+            73,
+            463,
+            256,
+            809,
+            29,
+            510,
+            782,
+            442,
+            130,
+            375,
+            853,
+            964,
+            273,
+            839,
+            208,
+            242,
+            335,
+            244,
+            776,
+            788,
+            507,
+            11,
+            919,
+            82,
+            282,
+            470,
+            358,
+            332,
+            341,
+            670,
+            694,
+            194,
+            248,
+            811,
+            842,
+            770,
+            632,
+            720,
+            478,
+            846
+          ],
+          "count": 53,
+          "seeds_complete": true,
+          "premium": "low"
+        },
+        {
+          "rank": 6,
+          "label": "Tier 4",
+          "seeds": [
+            661,
+            690,
+            902,
+            881,
+            541,
+            955,
+            655,
+            773,
+            306,
+            652,
+            401,
+            698,
+            34,
+            978,
+            598,
+            885,
+            823,
+            695,
+            4,
+            466,
+            612,
+            30,
+            888,
+            67,
+            515,
+            727,
+            499,
+            377,
+            849,
+            418,
+            575,
+            800,
+            989,
+            426,
+            32,
+            547,
+            630,
+            622,
+            717,
+            877,
+            631,
+            72,
+            711,
+            555,
+            179,
+            974,
+            767,
+            450,
+            768,
+            914,
+            942,
+            414,
+            856,
+            924,
+            889,
+            236,
+            136,
+            797,
+            151,
+            405,
+            429,
+            975,
+            808,
+            27,
+            458,
+            61,
+            310,
+            411,
+            799,
+            424,
+            884,
+            265,
+            775,
+            254,
+            228,
+            38,
+            950,
+            648,
+            13,
+            216,
+            844,
+            172,
+            642,
+            42,
+            841,
+            138,
+            658,
+            205,
+            497,
+            858,
+            592,
+            323,
+            262,
+            230,
+            457,
+            708,
+            517,
+            793,
+            135,
+            852
+          ],
+          "count": 100,
+          "seeds_complete": true,
+          "premium": "low"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Horizon Case",
+          "Danger Zone Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Stiletto%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=522&paint_index=44"
+      },
+      "confidence": "verified",
+      "sources": [
+        "https://csgoskins.gg/blog/stiletto-knife-case-hardened-blue-gem-seed-patterns",
+        "https://www.hotspawn.com/counter-strike/news/cs2-stiletto-knife-case-hardened-blue-gem-patterns-tiers"
+      ]
+    },
+    {
+      "id": "case-hardened-survival-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Survival Knife",
+      "def_index": 518,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 403,
+      "coverage": "crown+tier1",
+      "description": "Survival Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #403)",
+          "seeds": [
+            403,
+            456
+          ],
+          "count": 2,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Shattered Web Case",
+          "Fracture Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Survival%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=518&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    },
+    {
+      "id": "case-hardened-talon-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Talon Knife",
+      "def_index": 523,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 55,
+      "coverage": "full",
+      "description": "Talon Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 — 55 (best)",
+          "seeds": [
+            55,
+            923,
+            241,
+            602,
+            899,
+            316,
+            180,
+            222,
+            528,
+            10,
+            837
+          ],
+          "count": 11,
+          "seeds_complete": true,
+          "premium": "extreme"
+        },
+        {
+          "rank": 2,
+          "label": "Tier 2",
+          "seeds": [
+            185,
+            3,
+            14,
+            80,
+            114,
+            351,
+            866,
+            311,
+            176,
+            170,
+            199,
+            805,
+            819,
+            299,
+            357,
+            56,
+            609,
+            501,
+            707,
+            468,
+            657,
+            379,
+            365,
+            345,
+            583,
+            283,
+            807,
+            506,
+            576,
+            116,
+            570
+          ],
+          "count": 31,
+          "seeds_complete": true,
+          "premium": "very high"
+        },
+        {
+          "rank": 3,
+          "label": "Tier 3",
+          "seeds": [
+            873,
+            95,
+            203,
+            891,
+            367,
+            19,
+            533,
+            941,
+            693,
+            473,
+            374,
+            658,
+            18,
+            111,
+            976,
+            130,
+            137,
+            291,
+            516,
+            456,
+            621,
+            186,
+            505,
+            669,
+            660,
+            883,
+            599,
+            328,
+            749,
+            488,
+            491,
+            815,
+            761,
+            798,
+            960,
+            58,
+            46,
+            830
+          ],
+          "count": 38,
+          "seeds_complete": true,
+          "premium": "high"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Horizon Case",
+          "Danger Zone Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Talon%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=523&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/talon-knife-case-hardened-blue-gem-seed-patterns"
+      ]
+    },
+    {
+      "id": "case-hardened-ursus-knife",
+      "finish": "Case Hardened",
+      "finish_family": "case_hardened",
+      "weapon": "Ursus Knife",
+      "def_index": 519,
+      "paint_index": 44,
+      "category": "knife",
+      "float_caps": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "wears": [
+        "FN",
+        "MW",
+        "FT",
+        "WW",
+        "BS"
+      ],
+      "pattern_basis": "paint_seed",
+      "crown_seed": 494,
+      "coverage": "crown+tier1",
+      "description": "Ursus Knife Case Hardened 'Blue Gem' — blue vs gold coverage is set by the paint seed (1-1000); more blue on the play side = higher tier.",
+      "tiers": [
+        {
+          "rank": 1,
+          "label": "Tier 1 (top — #494)",
+          "seeds": [
+            494
+          ],
+          "count": 1,
+          "seeds_complete": true,
+          "premium": "extreme"
+        }
+      ],
+      "origin": {
+        "collections": [],
+        "crates": [
+          "Horizon Case",
+          "Danger Zone Case"
+        ]
+      },
+      "links": {
+        "steam_search": "https://steamcommunity.com/market/search?appid=730&q=Ursus%20Knife%20Case%20Hardened",
+        "csfloat_search": "https://csfloat.com/search?category=1&type=buy_now&def_index=519&paint_index=44"
+      },
+      "confidence": "sourced",
+      "sources": [
+        "https://csgoskins.gg/blog/ultimate-blue-gem-guide-best-patterns-for-all-cs2-skins"
+      ]
+    }
+  ]
+}

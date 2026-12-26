@@ -1,0 +1,27 @@
+{
+  "archive": "CS2 Pattern Archive",
+  "schema_version": "1.0",
+  "generated": "2026-08-09T13:34:44Z",
+  "bundle": "archive.json",
+  "entry_count": 910,
+  "counts": {
+    "case_hardened": 23,
+    "fade": 27,
+    "marble_fade": 16,
+    "slaughter": 18,
+    "crimson_web": 21,
+    "heat_treated": 2,
+    "aphrodite": 1,
+    "kami": 1,
+    "float_sensitive": 12,
+    "gloves": 0,
+    "stickers": 9,
+    "charms": 16,
+    "guide_patterns": 146,
+    "doppler_seeds": 143,
+    "pattern_index": 505,
+    "souvenir": 0,
+    "armory": 0,
+    "crafts": 0
+  }
+}

@@ -1,0 +1,125 @@
+{
+ "assets": [
+  {
+   "appid": 730,
+   "contextid": "2",
+   "assetid": "40000000001",
+   "classid": "5001",
+   "instanceid": "0",
+   "amount": "1"
+  },
+  {
+   "appid": 730,
+   "contextid": "2",
+   "assetid": "40000000002",
+   "classid": "5001",
+   "instanceid": "0",
+   "amount": "1"
+  }
+ ],
+ "descriptions": [
+  {
+   "appid": 730,
+   "classid": "5001",
+   "instanceid": "0",
+   "currency": 0,
+   "background_color": "",
+   "tradable": 1,
+   "name": "AK-47 | Redline",
+   "name_color": "D2D2D2",
+   "type": "Classified Rifle",
+   "market_name": "AK-47 | Redline (Field-Tested)",
+   "market_hash_name": "AK-47 | Redline (Field-Tested)",
+   "commodity": 0,
+   "market_tradable_restriction": 7,
+   "marketable": 1,
+   "tags": [
+    {
+     "category": "Type",
+     "internal_name": "Rifle",
+     "localized_category_name": "Type",
+     "localized_tag_name": "Rifle"
+    },
+    {
+     "category": "Weapon",
+     "internal_name": "AK-47",
+     "localized_category_name": "Weapon",
+     "localized_tag_name": "AK-47"
+    },
+    {
+     "category": "Exterior",
+     "internal_name": "Field-Tested",
+     "localized_category_name": "Exterior",
+     "localized_tag_name": "Field-Tested"
+    },
+    {
+     "category": "Quality",
+     "internal_name": "Normal",
+     "localized_category_name": "Quality",
+     "localized_tag_name": "Normal"
+    },
+    {
+     "category": "Rarity",
+     "internal_name": "Classified",
+     "localized_category_name": "Rarity",
+     "localized_tag_name": "Classified",
+     "color": "d32ce6"
+    }
+   ],
+   "descriptions": [
+    {
+     "type": "html",
+     "value": " ",
+     "name": "blank"
+    }
+   ],
+   "actions": [
+    {
+     "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S%owner_steamid%A%assetid%D1234567890123456789",
+     "name": "Inspect in Game..."
+    }
+   ]
+  }
+ ],
+ "asset_properties": [
+  {
+   "appid": 730,
+   "contextid": "2",
+   "assetid": "40000000001",
+   "asset_properties": [
+    {
+     "propertyid": 2,
+     "float_value": "0.2512345678",
+     "name": "Wear Rating"
+    },
+    {
+     "propertyid": 1,
+     "int_value": "661",
+     "name": "Pattern Template"
+    }
+   ]
+  },
+  {
+   "appid": 730,
+   "contextid": "2",
+   "assetid": "40000000002",
+   "asset_properties": [
+    {
+     "propertyid": 2,
+     "float_value": "0.1803456789",
+     "name": "Wear Rating"
+    },
+    {
+     "propertyid": 1,
+     "int_value": "12",
+     "name": "Pattern Template"
+    }
+   ]
+  }
+ ],
+ "total_inventory_count": 9,
+ "success": 1,
+ "rwgrsn": -2,
+ "more_items": 1,
+ "last_assetid": "40000000002"
+}

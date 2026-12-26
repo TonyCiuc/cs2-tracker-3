@@ -1,0 +1,15 @@
+{
+  "name": "cs2tracker-gc-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reads Storage Units through CS2's Game Coordinator for cs2tracker (read-only). Run by steam/storage_read.py.",
+  "main": "read_storage.js",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "globaloffensive": "3.3.0",
+    "steam-user": "5.3.0"
+  }
+}

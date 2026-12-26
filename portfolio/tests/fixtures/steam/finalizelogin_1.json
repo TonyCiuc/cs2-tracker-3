@@ -1,0 +1,27 @@
+{
+  "steamID": "76561190000000001",
+  "redir": "https://steamcommunity.com/login/home/?goto=",
+  "transfer_info": [
+    {
+      "url": "https://steamcommunity.com/login/settoken",
+      "params": {
+        "nonce": "fake-nonce-community-1",
+        "auth": "fake-auth-community-1"
+      }
+    },
+    {
+      "url": "https://store.steampowered.com/login/settoken",
+      "params": {
+        "nonce": "fake-nonce-store-1",
+        "auth": "fake-auth-store-1"
+      }
+    },
+    {
+      "url": "https://evil.example.com/login/settoken",
+      "params": {
+        "nonce": "must-never-be-sent"
+      }
+    }
+  ],
+  "primary_domain": "steamcommunity.com"
+}

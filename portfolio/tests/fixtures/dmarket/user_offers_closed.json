@@ -1,0 +1,8 @@
+{"Trades": [
+  {"OfferID": "off-1", "AssetID": "3", "Price": {"Currency": "USD", "Amount": 14.5}, "Title": "AK-47 | Redline (Field-Tested)",
+   "OfferCreatedAt": 1758000000, "OfferClosedAt": 1758400000, "Status": "successful",
+   "Fee": {"Currency": "USD", "Amount": 0.73}, "FinalizationTime": 1759000000},
+  {"OfferID": "off-2", "AssetID": "777", "Price": {"Currency": "USD", "Amount": 2.0}, "Title": "Fracture Case",
+   "OfferCreatedAt": 1758000000, "OfferClosedAt": 1758500000, "Status": "reverted",
+   "Fee": {"Currency": "USD", "Amount": 0.1}, "FinalizationTime": 0}
+], "Total": "2"}
