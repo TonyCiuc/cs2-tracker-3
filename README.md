@@ -2,7 +2,7 @@
 
 **Know what your Counter-Strike 2 skins are worth, what you paid, and what you actually made, without handing your account to anyone.**
 
-CS2 Tracker is a self-hosted web app that runs on your own computer or Raspberry Pi. It reads your Steam inventory, prices every item across several marketplaces, and keeps a full record of what you bought, sold, traded and opened. Nothing is uploaded anywhere. Everyone who downloads it runs their own copy, adds their own accounts, and starts with an empty book.
+CS2 Tracker is a self-hosted web app that runs on your own computer. It reads your Steam inventory, prices every item across several marketplaces, and keeps a full record of what you bought, sold, traded and opened. Nothing is uploaded anywhere. Everyone who downloads it runs their own copy, adds their own accounts, and starts with an empty book.
 
 ## What it does
 
